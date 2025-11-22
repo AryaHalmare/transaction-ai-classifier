@@ -82,6 +82,37 @@ Open your browser and go to [http://localhost:3000](http://localhost:3000)
 
 ---
 
+## Screenshots
+
+### Upload Pages
+
+#### Upload Page - Main Interface
+![Upload Page 1](Screenshot/Upload_Page_1.png)
+
+#### Upload Page - File Selection
+![Upload Page 2](Screenshot/Upload_Page_2.png)
+
+### Transaction Display
+
+#### Display Transactions - View 1
+![Display Transaction 1](Screenshot/Display_Transaction_1.png)
+
+#### Display Transactions - View 2
+![Display Transaction 2](Screenshot/Display_Transaction_2.png)
+
+#### Display Transactions - View 3
+![Display Transaction 3](Screenshot/Display_transaction_3.png)
+
+### Transaction Editing
+
+#### Edit Transaction - View 1
+![Edit Transaction 1](Screenshot/Edit_Transaction_1.png)
+
+#### Edit Transaction - View 2
+![Edit Transaction 2](Screenshot/Edit_transaction_2.png)
+
+---
+
 ## Detailed Component Breakdown
 
 ### 1️. **Training Pipeline** (`training/`)
