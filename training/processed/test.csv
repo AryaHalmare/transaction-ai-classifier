@@ -1,0 +1,5001 @@
+description,weak_label,label
+POS/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/UPI to Priya/Paytm,Person Transfer,7
+POS/Ola/PhonePe,Travel,11
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/UPI to Priya/Paytm,Person Transfer,7
+ATM/Adani Electricity/Paytm,Bills & Utilities,0
+IMPS/IRCTC/Paytm,Travel,11
+POS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+UPI/Adani Electricity/Paytm,Bills & Utilities,0
+UPI/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Netmeds/PhonePe,Medical,5
+NEFT/Amazon/Google Pay,Shopping,10
+POS/DMart/Google Pay,Groceries,4
+NEFT/McDonalds/PhonePe,Food Delivery,2
+IMPS/Spotify/Paytm,Entertainment,1
+ATM/Uber/Paytm,Travel,11
+IMPS/More Supermarket/Google Pay,Groceries,4
+POS/Airtel/PhonePe,Bills & Utilities,0
+NEFT/HPCL/Paytm,Fuel,3
+UPI/Hotstar/Paytm,Entertainment,1
+NEFT/Misc Payment/Paytm,Other,6
+IMPS/UPI to Neha/PhonePe,Person Transfer,7
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/Tata Power/Google Pay,Bills & Utilities,0
+IMPS/Spotify/PhonePe,Entertainment,1
+ATM/Tata Power/Paytm,Bills & Utilities,0
+IMPS/KFC/Google Pay,Food Delivery,2
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+IMPS/House Rent/Paytm,Rent,8
+ATM/IOCL/PhonePe,Fuel,3
+POS/UPI to Priya/Google Pay,Person Transfer,7
+NEFT/UPI to Neha/Paytm,Person Transfer,7
+IMPS/Adani Electricity/Paytm,Bills & Utilities,0
+UPI/McDonalds/Paytm,Food Delivery,2
+POS/Spotify/Google Pay,Entertainment,1
+NEFT/McDonalds/PhonePe,Food Delivery,2
+ATM/DMart/Google Pay,Groceries,4
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/HPCL/Paytm,Fuel,3
+AUTO-DEBIT/Shell/Paytm,Fuel,3
+UPI/BookMyShow/Google Pay,Entertainment,1
+IMPS/Zomato/Google Pay,Food Delivery,2
+UPI/Ola/PhonePe,Travel,11
+NEFT/Ola/Google Pay,Travel,11
+ATM/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+UPI/House Rent/PhonePe,Rent,8
+NEFT/Ola/PhonePe,Travel,11
+IMPS/DMart/Paytm,Groceries,4
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+UPI/Flipkart/Google Pay,Shopping,10
+POS/McDonalds/Google Pay,Food Delivery,2
+POS/BPCL/Google Pay,Fuel,3
+POS/1mg/Paytm,Medical,5
+AUTO-DEBIT/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+UPI/Misc Payment/PhonePe,Other,6
+UPI/More Supermarket/Paytm,Groceries,4
+UPI/Amazon/PhonePe,Shopping,10
+IMPS/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Netflix/PhonePe,Entertainment,1
+IMPS/Myntra/Google Pay,Shopping,10
+NEFT/UPI to Priya/Google Pay,Person Transfer,7
+POS/Tata Power/Paytm,Bills & Utilities,0
+UPI/Faasos/PhonePe,Food Delivery,2
+ATM/Misc Payment/Google Pay,Other,6
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+POS/Amazon/PhonePe,Shopping,10
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/House Rent/PhonePe,Rent,8
+IMPS/IOCL/PhonePe,Fuel,3
+NEFT/IOCL/Paytm,Fuel,3
+IMPS/DMart/Paytm,Groceries,4
+IMPS/House Rent/PhonePe,Rent,8
+ATM/UPI to Amit/PhonePe,Person Transfer,7
+UPI/Shell/Paytm,Fuel,3
+IMPS/Ola/Google Pay,Travel,11
+POS/Myntra/PhonePe,Shopping,10
+ATM/Jio Fiber/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+NEFT/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+POS/Misc Payment/Google Pay,Other,6
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/Salary from Employer/Paytm,Salary,9
+ATM/Salary from Employer/PhonePe,Salary,9
+POS/Redbus/Google Pay,Travel,11
+IMPS/BPCL/PhonePe,Fuel,3
+ATM/UPI to Priya/Paytm,Person Transfer,7
+NEFT/Zomato/Google Pay,Food Delivery,2
+ATM/Apollo Pharmacy/Paytm,Medical,5
+IMPS/BookMyShow/Paytm,Entertainment,1
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/House Rent/PhonePe,Rent,8
+ATM/House Rent/Paytm,Rent,8
+UPI/Swiggy/PhonePe,Food Delivery,2
+POS/HPCL/Paytm,Fuel,3
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/More Supermarket/Google Pay,Groceries,4
+AUTO-DEBIT/Zomato/Paytm,Food Delivery,2
+POS/Dominos/Google Pay,Food Delivery,2
+POS/UPI to Neha/Google Pay,Person Transfer,7
+NEFT/House Rent/Google Pay,Rent,8
+IMPS/UPI to Rahul/Paytm,Person Transfer,7
+UPI/IRCTC/Paytm,Travel,11
+NEFT/Salary from Employer/Paytm,Salary,9
+ATM/House Rent/PhonePe,Rent,8
+IMPS/Vodafone Idea/Google Pay,Bills & Utilities,0
+ATM/1mg/Paytm,Medical,5
+IMPS/Salary from Employer/PhonePe,Salary,9
+ATM/Uber/Paytm,Travel,11
+ATM/UPI to Priya/Google Pay,Person Transfer,7
+UPI/KFC/Paytm,Food Delivery,2
+ATM/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+ATM/Ola/PhonePe,Travel,11
+IMPS/Salary from Employer/Google Pay,Salary,9
+ATM/IRCTC/PhonePe,Travel,11
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+UPI/MedPlus/Paytm,Medical,5
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/House Rent/PhonePe,Rent,8
+UPI/Reliance Fresh/PhonePe,Groceries,4
+POS/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+UPI/BookMyShow/Paytm,Entertainment,1
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+ATM/Flipkart/Paytm,Shopping,10
+NEFT/McDonalds/PhonePe,Food Delivery,2
+UPI/Amazon/Google Pay,Shopping,10
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/Ola/Paytm,Travel,11
+NEFT/Misc Payment/Paytm,Other,6
+IMPS/House Rent/PhonePe,Rent,8
+NEFT/Redbus/Paytm,Travel,11
+IMPS/Amazon/PhonePe,Shopping,10
+POS/Netmeds/Paytm,Medical,5
+POS/Salary from Employer/Google Pay,Salary,9
+POS/Shell/Google Pay,Fuel,3
+UPI/Misc Payment/Paytm,Other,6
+NEFT/BPCL/Paytm,Fuel,3
+UPI/House Rent/Paytm,Rent,8
+POS/MedPlus/Paytm,Medical,5
+POS/Amazon/PhonePe,Shopping,10
+IMPS/House Rent/Paytm,Rent,8
+UPI/House Rent/PhonePe,Rent,8
+ATM/Vodafone Idea/Google Pay,Bills & Utilities,0
+ATM/Netflix/PhonePe,Entertainment,1
+NEFT/House Rent/Paytm,Rent,8
+POS/House Rent/Paytm,Rent,8
+POS/Ola/PhonePe,Travel,11
+UPI/MedPlus/Google Pay,Medical,5
+UPI/Salary from Employer/PhonePe,Salary,9
+ATM/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/Misc Payment/Google Pay,Other,6
+NEFT/Misc Payment/Paytm,Other,6
+ATM/Misc Payment/Google Pay,Other,6
+NEFT/UPI to Amit/Paytm,Person Transfer,7
+AUTO-DEBIT/BPCL/Google Pay,Fuel,3
+IMPS/Salary from Employer/Google Pay,Salary,9
+NEFT/Apollo Pharmacy/Google Pay,Medical,5
+POS/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+ATM/Shell/Google Pay,Fuel,3
+AUTO-DEBIT/Amazon/PhonePe,Shopping,10
+UPI/Flipkart/Paytm,Shopping,10
+NEFT/Spotify/Google Pay,Entertainment,1
+NEFT/Ajio/Google Pay,Shopping,10
+NEFT/Uber/Paytm,Travel,11
+IMPS/Misc Payment/Google Pay,Other,6
+POS/DMart/Paytm,Groceries,4
+IMPS/Hotstar/Google Pay,Entertainment,1
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+POS/House Rent/Google Pay,Rent,8
+ATM/Redbus/PhonePe,Travel,11
+IMPS/Airtel/PhonePe,Bills & Utilities,0
+UPI/Misc Payment/Paytm,Other,6
+UPI/House Rent/PhonePe,Rent,8
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+POS/KFC/Paytm,Food Delivery,2
+IMPS/Myntra/Google Pay,Shopping,10
+UPI/House Rent/Google Pay,Rent,8
+ATM/Meesho/Google Pay,Shopping,10
+ATM/Ajio/PhonePe,Shopping,10
+UPI/Netflix/Google Pay,Entertainment,1
+UPI/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+AUTO-DEBIT/Big Bazaar/PhonePe,Groceries,4
+NEFT/Big Bazaar/Paytm,Groceries,4
+ATM/Misc Payment/PhonePe,Other,6
+POS/IRCTC/Google Pay,Travel,11
+AUTO-DEBIT/UPI to Rohan/PhonePe,Person Transfer,7
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+AUTO-DEBIT/Vodafone Idea/Google Pay,Bills & Utilities,0
+ATM/Flipkart/Google Pay,Shopping,10
+NEFT/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+IMPS/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/HPCL/Paytm,Fuel,3
+UPI/House Rent/PhonePe,Rent,8
+UPI/IOCL/Google Pay,Fuel,3
+NEFT/HPCL/PhonePe,Fuel,3
+UPI/DMart/Paytm,Groceries,4
+ATM/MedPlus/Google Pay,Medical,5
+ATM/UPI to Neha/Paytm,Person Transfer,7
+ATM/House Rent/PhonePe,Rent,8
+ATM/Salary from Employer/PhonePe,Salary,9
+IMPS/Airtel/Paytm,Bills & Utilities,0
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+NEFT/Salary from Employer/PhonePe,Salary,9
+IMPS/Tata Power/PhonePe,Bills & Utilities,0
+ATM/Hotstar/Paytm,Entertainment,1
+NEFT/More Supermarket/Paytm,Groceries,4
+ATM/Jio Fiber/Paytm,Bills & Utilities,0
+IMPS/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+POS/BPCL/Google Pay,Fuel,3
+ATM/Dominos/Paytm,Food Delivery,2
+AUTO-DEBIT/1mg/Paytm,Medical,5
+POS/Salary from Employer/Paytm,Salary,9
+POS/Uber/PhonePe,Travel,11
+POS/House Rent/Paytm,Rent,8
+ATM/Netmeds/Google Pay,Medical,5
+UPI/Misc Payment/Paytm,Other,6
+ATM/House Rent/Paytm,Rent,8
+NEFT/BPCL/Google Pay,Fuel,3
+UPI/Misc Payment/PhonePe,Other,6
+UPI/Reliance Fresh/PhonePe,Groceries,4
+POS/BPCL/PhonePe,Fuel,3
+ATM/Spotify/Paytm,Entertainment,1
+UPI/Misc Payment/Paytm,Other,6
+IMPS/Redbus/Paytm,Travel,11
+POS/IRCTC/PhonePe,Travel,11
+POS/Faasos/Paytm,Food Delivery,2
+POS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/KFC/Google Pay,Food Delivery,2
+ATM/Netmeds/Paytm,Medical,5
+NEFT/Salary from Employer/PhonePe,Salary,9
+NEFT/Misc Payment/Google Pay,Other,6
+IMPS/Big Bazaar/Paytm,Groceries,4
+UPI/Big Bazaar/Google Pay,Groceries,4
+POS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+ATM/Uber/Google Pay,Travel,11
+UPI/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/UPI to Rohan/PhonePe,Person Transfer,7
+UPI/Misc Payment/Paytm,Other,6
+NEFT/Redbus/PhonePe,Travel,11
+NEFT/Uber/PhonePe,Travel,11
+NEFT/Flipkart/Google Pay,Shopping,10
+POS/Salary from Employer/Google Pay,Salary,9
+ATM/House Rent/PhonePe,Rent,8
+UPI/IOCL/Google Pay,Fuel,3
+NEFT/Vodafone Idea/Google Pay,Bills & Utilities,0
+IMPS/Zomato/PhonePe,Food Delivery,2
+IMPS/IRCTC/Paytm,Travel,11
+POS/Redbus/Paytm,Travel,11
+UPI/House Rent/PhonePe,Rent,8
+POS/Uber/PhonePe,Travel,11
+UPI/More Supermarket/Google Pay,Groceries,4
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+NEFT/KFC/Google Pay,Food Delivery,2
+UPI/Ajio/PhonePe,Shopping,10
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/1mg/Paytm,Medical,5
+POS/BookMyShow/Google Pay,Entertainment,1
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/Tata Power/Paytm,Bills & Utilities,0
+IMPS/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/Salary from Employer/Google Pay,Salary,9
+IMPS/UPI to Priya/Paytm,Person Transfer,7
+ATM/BPCL/Paytm,Fuel,3
+POS/BookMyShow/Paytm,Entertainment,1
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+POS/Flipkart/Paytm,Shopping,10
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/House Rent/PhonePe,Rent,8
+POS/Netflix/PhonePe,Entertainment,1
+ATM/Swiggy/PhonePe,Food Delivery,2
+UPI/Misc Payment/Paytm,Other,6
+IMPS/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Zomato/Google Pay,Food Delivery,2
+POS/Shell/PhonePe,Fuel,3
+POS/UPI to Neha/Google Pay,Person Transfer,7
+POS/More Supermarket/Google Pay,Groceries,4
+IMPS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+UPI/Hotstar/Google Pay,Entertainment,1
+UPI/Tata Power/Paytm,Bills & Utilities,0
+UPI/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/UPI to Neha/Google Pay,Person Transfer,7
+NEFT/UPI to Neha/PhonePe,Person Transfer,7
+UPI/McDonalds/Paytm,Food Delivery,2
+ATM/House Rent/Paytm,Rent,8
+UPI/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/IOCL/Paytm,Fuel,3
+ATM/House Rent/Paytm,Rent,8
+ATM/Amazon/Paytm,Shopping,10
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/Ajio/PhonePe,Shopping,10
+UPI/Salary from Employer/PhonePe,Salary,9
+UPI/1mg/Google Pay,Medical,5
+NEFT/HPCL/PhonePe,Fuel,3
+POS/Misc Payment/Paytm,Other,6
+POS/Myntra/PhonePe,Shopping,10
+ATM/House Rent/PhonePe,Rent,8
+NEFT/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/DMart/PhonePe,Groceries,4
+NEFT/BPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+POS/Misc Payment/PhonePe,Other,6
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+UPI/Salary from Employer/PhonePe,Salary,9
+NEFT/House Rent/Paytm,Rent,8
+NEFT/Dominos/Google Pay,Food Delivery,2
+ATM/UPI to Neha/Paytm,Person Transfer,7
+IMPS/Ajio/PhonePe,Shopping,10
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+POS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/BookMyShow/Google Pay,Entertainment,1
+AUTO-DEBIT/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/Amazon/Paytm,Shopping,10
+UPI/Shell/PhonePe,Fuel,3
+IMPS/Ajio/PhonePe,Shopping,10
+UPI/House Rent/Google Pay,Rent,8
+UPI/IOCL/Google Pay,Fuel,3
+NEFT/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Misc Payment/Paytm,Other,6
+UPI/Netmeds/Google Pay,Medical,5
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+NEFT/BPCL/Paytm,Fuel,3
+AUTO-DEBIT/Myntra/PhonePe,Shopping,10
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/Misc Payment/Paytm,Other,6
+IMPS/BookMyShow/PhonePe,Entertainment,1
+NEFT/BookMyShow/PhonePe,Entertainment,1
+IMPS/Big Bazaar/Google Pay,Groceries,4
+IMPS/UPI to Rahul/PhonePe,Person Transfer,7
+NEFT/Hotstar/PhonePe,Entertainment,1
+IMPS/BPCL/Google Pay,Fuel,3
+POS/Tata Power/Paytm,Bills & Utilities,0
+UPI/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/Misc Payment/Google Pay,Other,6
+NEFT/McDonalds/PhonePe,Food Delivery,2
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+AUTO-DEBIT/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Uber/PhonePe,Travel,11
+ATM/Airtel/PhonePe,Bills & Utilities,0
+UPI/Misc Payment/Paytm,Other,6
+UPI/Shell/Google Pay,Fuel,3
+NEFT/Meesho/Google Pay,Shopping,10
+IMPS/Ola/Paytm,Travel,11
+IMPS/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+NEFT/Misc Payment/Google Pay,Other,6
+NEFT/Myntra/Paytm,Shopping,10
+ATM/Airtel/PhonePe,Bills & Utilities,0
+POS/Shell/Paytm,Fuel,3
+AUTO-DEBIT/Netmeds/PhonePe,Medical,5
+UPI/MedPlus/PhonePe,Medical,5
+ATM/IOCL/Google Pay,Fuel,3
+IMPS/Tata Power/Google Pay,Bills & Utilities,0
+UPI/DMart/Paytm,Groceries,4
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/Shell/PhonePe,Fuel,3
+POS/1mg/PhonePe,Medical,5
+POS/Ajio/Paytm,Shopping,10
+POS/UPI to Neha/PhonePe,Person Transfer,7
+UPI/KFC/Google Pay,Food Delivery,2
+ATM/Flipkart/Google Pay,Shopping,10
+UPI/Netmeds/PhonePe,Medical,5
+NEFT/Misc Payment/Google Pay,Other,6
+UPI/House Rent/Paytm,Rent,8
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+ATM/Myntra/Paytm,Shopping,10
+AUTO-DEBIT/Myntra/Google Pay,Shopping,10
+UPI/Zomato/Paytm,Food Delivery,2
+IMPS/Uber/PhonePe,Travel,11
+IMPS/UPI to Priya/Google Pay,Person Transfer,7
+POS/BookMyShow/Paytm,Entertainment,1
+NEFT/IOCL/Google Pay,Fuel,3
+ATM/Misc Payment/PhonePe,Other,6
+UPI/IRCTC/Paytm,Travel,11
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+POS/Salary from Employer/Paytm,Salary,9
+ATM/Apollo Pharmacy/PhonePe,Medical,5
+UPI/Misc Payment/Paytm,Other,6
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/1mg/PhonePe,Medical,5
+ATM/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/Ola/Google Pay,Travel,11
+UPI/UPI to Rohan/PhonePe,Person Transfer,7
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/Vodafone Idea/Google Pay,Bills & Utilities,0
+ATM/Misc Payment/PhonePe,Other,6
+ATM/IRCTC/PhonePe,Travel,11
+ATM/Big Bazaar/Google Pay,Groceries,4
+ATM/Flipkart/PhonePe,Shopping,10
+UPI/Meesho/Paytm,Shopping,10
+UPI/House Rent/Paytm,Rent,8
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+POS/Amazon/PhonePe,Shopping,10
+POS/Flipkart/Paytm,Shopping,10
+ATM/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+NEFT/BookMyShow/PhonePe,Entertainment,1
+UPI/Big Bazaar/Google Pay,Groceries,4
+UPI/Misc Payment/Google Pay,Other,6
+POS/Netmeds/Google Pay,Medical,5
+NEFT/UPI to Neha/Google Pay,Person Transfer,7
+IMPS/Shell/Paytm,Fuel,3
+POS/Misc Payment/Paytm,Other,6
+POS/House Rent/PhonePe,Rent,8
+ATM/Netmeds/Google Pay,Medical,5
+NEFT/IRCTC/Google Pay,Travel,11
+NEFT/Faasos/Google Pay,Food Delivery,2
+UPI/IRCTC/Google Pay,Travel,11
+POS/UPI to Priya/PhonePe,Person Transfer,7
+POS/Meesho/Google Pay,Shopping,10
+POS/UPI to Amit/Paytm,Person Transfer,7
+POS/House Rent/Paytm,Rent,8
+NEFT/DMart/Paytm,Groceries,4
+IMPS/HPCL/Paytm,Fuel,3
+ATM/Myntra/Paytm,Shopping,10
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+NEFT/MedPlus/PhonePe,Medical,5
+IMPS/DMart/Paytm,Groceries,4
+NEFT/Salary from Employer/Google Pay,Salary,9
+ATM/HPCL/PhonePe,Fuel,3
+IMPS/IRCTC/Paytm,Travel,11
+POS/BookMyShow/PhonePe,Entertainment,1
+POS/Meesho/Google Pay,Shopping,10
+ATM/Hotstar/Google Pay,Entertainment,1
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Misc Payment/PhonePe,Other,6
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/More Supermarket/PhonePe,Groceries,4
+NEFT/Ajio/Google Pay,Shopping,10
+ATM/Reliance Fresh/Paytm,Groceries,4
+ATM/Misc Payment/PhonePe,Other,6
+UPI/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+NEFT/HPCL/Google Pay,Fuel,3
+POS/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/Netmeds/PhonePe,Medical,5
+ATM/DMart/Google Pay,Groceries,4
+POS/Zomato/Google Pay,Food Delivery,2
+ATM/Ola/Google Pay,Travel,11
+IMPS/House Rent/Paytm,Rent,8
+AUTO-DEBIT/UPI to Neha/Paytm,Person Transfer,7
+UPI/Misc Payment/Paytm,Other,6
+NEFT/Shell/Paytm,Fuel,3
+IMPS/House Rent/Paytm,Rent,8
+NEFT/1mg/Paytm,Medical,5
+NEFT/HPCL/Paytm,Fuel,3
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+AUTO-DEBIT/Ajio/Google Pay,Shopping,10
+ATM/Misc Payment/PhonePe,Other,6
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+UPI/HPCL/Paytm,Fuel,3
+UPI/DMart/Paytm,Groceries,4
+UPI/UPI to Rahul/Google Pay,Person Transfer,7
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+POS/UPI to Amit/Google Pay,Person Transfer,7
+ATM/1mg/Paytm,Medical,5
+UPI/Big Bazaar/PhonePe,Groceries,4
+ATM/Spotify/Google Pay,Entertainment,1
+POS/Big Bazaar/Google Pay,Groceries,4
+UPI/House Rent/PhonePe,Rent,8
+UPI/Faasos/Google Pay,Food Delivery,2
+IMPS/Redbus/PhonePe,Travel,11
+ATM/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+IMPS/House Rent/Google Pay,Rent,8
+UPI/House Rent/Paytm,Rent,8
+NEFT/Tata Power/Paytm,Bills & Utilities,0
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+ATM/More Supermarket/Paytm,Groceries,4
+UPI/UPI to Neha/Google Pay,Person Transfer,7
+IMPS/House Rent/PhonePe,Rent,8
+UPI/IOCL/Paytm,Fuel,3
+ATM/UPI to Rohan/PhonePe,Person Transfer,7
+NEFT/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+IMPS/Myntra/Paytm,Shopping,10
+IMPS/Salary from Employer/PhonePe,Salary,9
+NEFT/IOCL/Paytm,Fuel,3
+NEFT/Uber/Paytm,Travel,11
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Dominos/PhonePe,Food Delivery,2
+UPI/Salary from Employer/Google Pay,Salary,9
+IMPS/Faasos/PhonePe,Food Delivery,2
+POS/MedPlus/Paytm,Medical,5
+ATM/1mg/Google Pay,Medical,5
+ATM/McDonalds/Paytm,Food Delivery,2
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/HPCL/PhonePe,Fuel,3
+NEFT/Meesho/Paytm,Shopping,10
+POS/Misc Payment/Paytm,Other,6
+IMPS/Flipkart/PhonePe,Shopping,10
+ATM/Hotstar/Paytm,Entertainment,1
+ATM/Hotstar/Google Pay,Entertainment,1
+NEFT/House Rent/Paytm,Rent,8
+IMPS/Spotify/Google Pay,Entertainment,1
+IMPS/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/KFC/Paytm,Food Delivery,2
+IMPS/Tata Power/PhonePe,Bills & Utilities,0
+ATM/Big Bazaar/PhonePe,Groceries,4
+POS/Uber/Paytm,Travel,11
+AUTO-DEBIT/Spotify/PhonePe,Entertainment,1
+NEFT/Ajio/PhonePe,Shopping,10
+UPI/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+IMPS/UPI to Rohan/Google Pay,Person Transfer,7
+IMPS/KFC/Paytm,Food Delivery,2
+IMPS/Misc Payment/Paytm,Other,6
+ATM/Spotify/Paytm,Entertainment,1
+POS/Ola/PhonePe,Travel,11
+IMPS/Salary from Employer/Paytm,Salary,9
+POS/McDonalds/Google Pay,Food Delivery,2
+NEFT/Myntra/Paytm,Shopping,10
+ATM/1mg/PhonePe,Medical,5
+UPI/Shell/PhonePe,Fuel,3
+POS/UPI to Rahul/PhonePe,Person Transfer,7
+ATM/Flipkart/Paytm,Shopping,10
+ATM/Misc Payment/Google Pay,Other,6
+POS/UPI to Amit/PhonePe,Person Transfer,7
+NEFT/IRCTC/Google Pay,Travel,11
+POS/Salary from Employer/Paytm,Salary,9
+ATM/Salary from Employer/Google Pay,Salary,9
+POS/Misc Payment/Paytm,Other,6
+UPI/BPCL/Paytm,Fuel,3
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+ATM/Salary from Employer/Paytm,Salary,9
+ATM/BPCL/Paytm,Fuel,3
+NEFT/Salary from Employer/Google Pay,Salary,9
+POS/IRCTC/Paytm,Travel,11
+NEFT/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+IMPS/Big Bazaar/PhonePe,Groceries,4
+POS/Tata Power/Google Pay,Bills & Utilities,0
+NEFT/IRCTC/Google Pay,Travel,11
+POS/Misc Payment/PhonePe,Other,6
+NEFT/Misc Payment/PhonePe,Other,6
+POS/Misc Payment/Google Pay,Other,6
+IMPS/House Rent/Google Pay,Rent,8
+NEFT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+POS/Big Bazaar/Paytm,Groceries,4
+POS/Uber/Google Pay,Travel,11
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/Spotify/Paytm,Entertainment,1
+NEFT/IRCTC/Paytm,Travel,11
+ATM/Misc Payment/PhonePe,Other,6
+IMPS/Meesho/PhonePe,Shopping,10
+AUTO-DEBIT/Ajio/Google Pay,Shopping,10
+NEFT/House Rent/Google Pay,Rent,8
+IMPS/Misc Payment/Paytm,Other,6
+POS/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Airtel/Google Pay,Bills & Utilities,0
+IMPS/UPI to Rahul/PhonePe,Person Transfer,7
+ATM/UPI to Neha/PhonePe,Person Transfer,7
+IMPS/Myntra/PhonePe,Shopping,10
+IMPS/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/House Rent/PhonePe,Rent,8
+UPI/Netflix/PhonePe,Entertainment,1
+ATM/Ajio/Paytm,Shopping,10
+IMPS/IRCTC/PhonePe,Travel,11
+POS/UPI to Rahul/Paytm,Person Transfer,7
+ATM/Tata Power/Paytm,Bills & Utilities,0
+UPI/Swiggy/PhonePe,Food Delivery,2
+UPI/Shell/Google Pay,Fuel,3
+NEFT/Ola/Google Pay,Travel,11
+UPI/Netmeds/PhonePe,Medical,5
+NEFT/Vodafone Idea/Google Pay,Bills & Utilities,0
+IMPS/Netflix/PhonePe,Entertainment,1
+IMPS/Netflix/Paytm,Entertainment,1
+ATM/Airtel/Paytm,Bills & Utilities,0
+NEFT/Salary from Employer/PhonePe,Salary,9
+POS/Misc Payment/Paytm,Other,6
+POS/House Rent/PhonePe,Rent,8
+ATM/Flipkart/Google Pay,Shopping,10
+POS/HPCL/Google Pay,Fuel,3
+UPI/KFC/Google Pay,Food Delivery,2
+POS/Netmeds/Google Pay,Medical,5
+POS/UPI to Rahul/Paytm,Person Transfer,7
+UPI/Netmeds/Paytm,Medical,5
+IMPS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+IMPS/Hotstar/Paytm,Entertainment,1
+UPI/UPI to Rohan/Paytm,Person Transfer,7
+AUTO-DEBIT/Big Bazaar/PhonePe,Groceries,4
+IMPS/HPCL/PhonePe,Fuel,3
+ATM/Myntra/PhonePe,Shopping,10
+POS/Misc Payment/Google Pay,Other,6
+ATM/1mg/Paytm,Medical,5
+POS/IOCL/Paytm,Fuel,3
+POS/Redbus/PhonePe,Travel,11
+POS/IOCL/PhonePe,Fuel,3
+IMPS/IRCTC/PhonePe,Travel,11
+ATM/KFC/PhonePe,Food Delivery,2
+POS/Salary from Employer/Paytm,Salary,9
+POS/Ola/Paytm,Travel,11
+IMPS/UPI to Neha/PhonePe,Person Transfer,7
+IMPS/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/Faasos/Google Pay,Food Delivery,2
+IMPS/Flipkart/PhonePe,Shopping,10
+IMPS/House Rent/Paytm,Rent,8
+NEFT/Tata Power/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/IOCL/PhonePe,Fuel,3
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+IMPS/UPI to Amit/Google Pay,Person Transfer,7
+ATM/Uber/Google Pay,Travel,11
+ATM/UPI to Priya/Google Pay,Person Transfer,7
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+POS/Amazon/Paytm,Shopping,10
+IMPS/House Rent/Google Pay,Rent,8
+UPI/McDonalds/Google Pay,Food Delivery,2
+IMPS/Shell/Paytm,Fuel,3
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+IMPS/UPI to Neha/PhonePe,Person Transfer,7
+UPI/Meesho/Google Pay,Shopping,10
+POS/BPCL/Paytm,Fuel,3
+NEFT/KFC/Paytm,Food Delivery,2
+POS/Big Bazaar/Paytm,Groceries,4
+NEFT/Salary from Employer/PhonePe,Salary,9
+NEFT/Spotify/Paytm,Entertainment,1
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/UPI to Rahul/Google Pay,Person Transfer,7
+UPI/BPCL/Google Pay,Fuel,3
+UPI/Big Bazaar/Google Pay,Groceries,4
+UPI/More Supermarket/PhonePe,Groceries,4
+UPI/KFC/PhonePe,Food Delivery,2
+ATM/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+NEFT/House Rent/Google Pay,Rent,8
+NEFT/Ajio/Paytm,Shopping,10
+ATM/1mg/Google Pay,Medical,5
+NEFT/Myntra/Paytm,Shopping,10
+ATM/Ola/Paytm,Travel,11
+POS/Misc Payment/Google Pay,Other,6
+UPI/Salary from Employer/Paytm,Salary,9
+IMPS/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Meesho/Paytm,Shopping,10
+UPI/Shell/PhonePe,Fuel,3
+ATM/Netflix/Paytm,Entertainment,1
+UPI/House Rent/Paytm,Rent,8
+POS/Apollo Pharmacy/PhonePe,Medical,5
+POS/DMart/Google Pay,Groceries,4
+ATM/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+UPI/HPCL/Paytm,Fuel,3
+POS/BPCL/Paytm,Fuel,3
+POS/House Rent/Paytm,Rent,8
+ATM/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+AUTO-DEBIT/Ola/Google Pay,Travel,11
+AUTO-DEBIT/Netflix/PhonePe,Entertainment,1
+NEFT/Hotstar/Paytm,Entertainment,1
+POS/Faasos/PhonePe,Food Delivery,2
+IMPS/Misc Payment/Google Pay,Other,6
+NEFT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/Shell/Google Pay,Fuel,3
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+NEFT/Faasos/Paytm,Food Delivery,2
+ATM/Tata Power/Google Pay,Bills & Utilities,0
+UPI/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/KFC/Paytm,Food Delivery,2
+ATM/Dominos/Google Pay,Food Delivery,2
+UPI/Shell/Paytm,Fuel,3
+NEFT/UPI to Priya/PhonePe,Person Transfer,7
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Swiggy/Google Pay,Food Delivery,2
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Reliance Fresh/Paytm,Groceries,4
+UPI/Faasos/Google Pay,Food Delivery,2
+UPI/Salary from Employer/PhonePe,Salary,9
+POS/Myntra/Google Pay,Shopping,10
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+NEFT/Faasos/Paytm,Food Delivery,2
+IMPS/House Rent/PhonePe,Rent,8
+NEFT/Salary from Employer/Google Pay,Salary,9
+POS/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/Netmeds/Paytm,Medical,5
+NEFT/Misc Payment/PhonePe,Other,6
+IMPS/Netmeds/Paytm,Medical,5
+POS/Misc Payment/Paytm,Other,6
+POS/Reliance Fresh/Paytm,Groceries,4
+ATM/House Rent/Paytm,Rent,8
+UPI/Big Bazaar/Paytm,Groceries,4
+UPI/MedPlus/PhonePe,Medical,5
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+ATM/Ola/Google Pay,Travel,11
+ATM/House Rent/Paytm,Rent,8
+UPI/Meesho/Google Pay,Shopping,10
+POS/Redbus/Paytm,Travel,11
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+IMPS/Shell/Paytm,Fuel,3
+NEFT/Flipkart/Google Pay,Shopping,10
+ATM/Ajio/Google Pay,Shopping,10
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+IMPS/Salary from Employer/Paytm,Salary,9
+POS/Netflix/Google Pay,Entertainment,1
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+ATM/Shell/PhonePe,Fuel,3
+ATM/Misc Payment/Paytm,Other,6
+UPI/Salary from Employer/Google Pay,Salary,9
+IMPS/Dominos/Paytm,Food Delivery,2
+ATM/MedPlus/PhonePe,Medical,5
+POS/UPI to Neha/Paytm,Person Transfer,7
+UPI/Tata Power/Paytm,Bills & Utilities,0
+ATM/Reliance Fresh/PhonePe,Groceries,4
+NEFT/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/Spotify/Paytm,Entertainment,1
+NEFT/MedPlus/Paytm,Medical,5
+UPI/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+UPI/DMart/Google Pay,Groceries,4
+POS/Hotstar/PhonePe,Entertainment,1
+POS/UPI to Neha/PhonePe,Person Transfer,7
+NEFT/Netmeds/PhonePe,Medical,5
+POS/Myntra/Google Pay,Shopping,10
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+NEFT/BookMyShow/Google Pay,Entertainment,1
+UPI/Misc Payment/Google Pay,Other,6
+UPI/BPCL/PhonePe,Fuel,3
+POS/IRCTC/Google Pay,Travel,11
+ATM/Myntra/Google Pay,Shopping,10
+NEFT/BPCL/PhonePe,Fuel,3
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+ATM/Airtel/Google Pay,Bills & Utilities,0
+POS/Dominos/Google Pay,Food Delivery,2
+POS/Airtel/Google Pay,Bills & Utilities,0
+IMPS/Airtel/Paytm,Bills & Utilities,0
+POS/Salary from Employer/Paytm,Salary,9
+ATM/House Rent/PhonePe,Rent,8
+POS/Misc Payment/Google Pay,Other,6
+NEFT/Apollo Pharmacy/Google Pay,Medical,5
+IMPS/BPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+ATM/More Supermarket/Paytm,Groceries,4
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/House Rent/Paytm,Rent,8
+UPI/Zomato/Google Pay,Food Delivery,2
+ATM/Uber/Paytm,Travel,11
+POS/Redbus/PhonePe,Travel,11
+ATM/KFC/PhonePe,Food Delivery,2
+UPI/Spotify/PhonePe,Entertainment,1
+ATM/Uber/Google Pay,Travel,11
+ATM/Swiggy/Google Pay,Food Delivery,2
+IMPS/Apollo Pharmacy/Google Pay,Medical,5
+POS/UPI to Amit/Paytm,Person Transfer,7
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+IMPS/Spotify/Google Pay,Entertainment,1
+POS/Misc Payment/PhonePe,Other,6
+IMPS/BookMyShow/PhonePe,Entertainment,1
+ATM/MedPlus/Google Pay,Medical,5
+UPI/Spotify/PhonePe,Entertainment,1
+UPI/Redbus/PhonePe,Travel,11
+IMPS/Redbus/Google Pay,Travel,11
+UPI/Meesho/Paytm,Shopping,10
+IMPS/House Rent/Google Pay,Rent,8
+IMPS/BPCL/Paytm,Fuel,3
+POS/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/More Supermarket/Google Pay,Groceries,4
+NEFT/BPCL/Paytm,Fuel,3
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+UPI/Salary from Employer/PhonePe,Salary,9
+UPI/BookMyShow/Paytm,Entertainment,1
+ATM/Amazon/PhonePe,Shopping,10
+POS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Myntra/Google Pay,Shopping,10
+UPI/Airtel/Google Pay,Bills & Utilities,0
+UPI/Salary from Employer/PhonePe,Salary,9
+NEFT/Salary from Employer/PhonePe,Salary,9
+NEFT/IRCTC/Paytm,Travel,11
+UPI/Salary from Employer/Paytm,Salary,9
+ATM/MedPlus/Paytm,Medical,5
+UPI/UPI to Rahul/Paytm,Person Transfer,7
+POS/Jio Fiber/Google Pay,Bills & Utilities,0
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+NEFT/More Supermarket/Google Pay,Groceries,4
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+NEFT/Salary from Employer/Google Pay,Salary,9
+ATM/McDonalds/PhonePe,Food Delivery,2
+UPI/Zomato/Paytm,Food Delivery,2
+NEFT/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+IMPS/Faasos/PhonePe,Food Delivery,2
+NEFT/Swiggy/Google Pay,Food Delivery,2
+UPI/House Rent/Paytm,Rent,8
+NEFT/1mg/PhonePe,Medical,5
+POS/Hotstar/PhonePe,Entertainment,1
+UPI/House Rent/PhonePe,Rent,8
+POS/UPI to Rahul/Paytm,Person Transfer,7
+AUTO-DEBIT/Zomato/Google Pay,Food Delivery,2
+UPI/Jio Fiber/Google Pay,Bills & Utilities,0
+UPI/Vodafone Idea/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/DMart/PhonePe,Groceries,4
+POS/Faasos/Google Pay,Food Delivery,2
+NEFT/Meesho/Google Pay,Shopping,10
+AUTO-DEBIT/Amazon/PhonePe,Shopping,10
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+POS/Misc Payment/Google Pay,Other,6
+NEFT/Misc Payment/Google Pay,Other,6
+POS/Misc Payment/Google Pay,Other,6
+NEFT/MedPlus/PhonePe,Medical,5
+NEFT/McDonalds/Paytm,Food Delivery,2
+IMPS/Ajio/PhonePe,Shopping,10
+IMPS/Big Bazaar/Google Pay,Groceries,4
+POS/Redbus/PhonePe,Travel,11
+POS/Ajio/Google Pay,Shopping,10
+IMPS/Redbus/PhonePe,Travel,11
+POS/Spotify/Google Pay,Entertainment,1
+NEFT/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+UPI/Misc Payment/Google Pay,Other,6
+ATM/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/UPI to Rohan/Google Pay,Person Transfer,7
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+UPI/Myntra/Paytm,Shopping,10
+NEFT/Vodafone Idea/Paytm,Bills & Utilities,0
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+UPI/Ola/Google Pay,Travel,11
+UPI/Myntra/Paytm,Shopping,10
+POS/House Rent/PhonePe,Rent,8
+POS/Meesho/Google Pay,Shopping,10
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+IMPS/Shell/PhonePe,Fuel,3
+NEFT/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+AUTO-DEBIT/Vodafone Idea/PhonePe,Bills & Utilities,0
+POS/HPCL/Google Pay,Fuel,3
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/House Rent/PhonePe,Rent,8
+IMPS/Adani Electricity/Google Pay,Bills & Utilities,0
+POS/Dominos/Google Pay,Food Delivery,2
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+NEFT/IOCL/Google Pay,Fuel,3
+NEFT/MedPlus/Paytm,Medical,5
+ATM/Amazon/PhonePe,Shopping,10
+NEFT/Uber/Paytm,Travel,11
+UPI/Uber/Google Pay,Travel,11
+POS/Vodafone Idea/Google Pay,Bills & Utilities,0
+UPI/UPI to Neha/Paytm,Person Transfer,7
+IMPS/Airtel/Paytm,Bills & Utilities,0
+IMPS/KFC/Google Pay,Food Delivery,2
+UPI/Apollo Pharmacy/Google Pay,Medical,5
+ATM/More Supermarket/Google Pay,Groceries,4
+UPI/Redbus/Google Pay,Travel,11
+ATM/House Rent/Paytm,Rent,8
+ATM/Ajio/Google Pay,Shopping,10
+ATM/Ola/Google Pay,Travel,11
+NEFT/UPI to Priya/PhonePe,Person Transfer,7
+POS/House Rent/Google Pay,Rent,8
+POS/Spotify/Paytm,Entertainment,1
+IMPS/House Rent/PhonePe,Rent,8
+POS/House Rent/PhonePe,Rent,8
+UPI/BPCL/Google Pay,Fuel,3
+POS/Faasos/Google Pay,Food Delivery,2
+IMPS/HPCL/PhonePe,Fuel,3
+ATM/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Meesho/Paytm,Shopping,10
+IMPS/KFC/Paytm,Food Delivery,2
+ATM/House Rent/Google Pay,Rent,8
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+IMPS/House Rent/Google Pay,Rent,8
+NEFT/IOCL/Paytm,Fuel,3
+NEFT/Misc Payment/Paytm,Other,6
+POS/Misc Payment/PhonePe,Other,6
+POS/Salary from Employer/Google Pay,Salary,9
+NEFT/BPCL/Google Pay,Fuel,3
+POS/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/McDonalds/PhonePe,Food Delivery,2
+IMPS/Shell/PhonePe,Fuel,3
+IMPS/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+POS/DMart/Google Pay,Groceries,4
+UPI/Misc Payment/Google Pay,Other,6
+UPI/Ola/Paytm,Travel,11
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+ATM/House Rent/Google Pay,Rent,8
+NEFT/Netmeds/Paytm,Medical,5
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+POS/UPI to Priya/Paytm,Person Transfer,7
+IMPS/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+UPI/IRCTC/Google Pay,Travel,11
+NEFT/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/BPCL/PhonePe,Fuel,3
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+NEFT/Big Bazaar/PhonePe,Groceries,4
+IMPS/BookMyShow/Paytm,Entertainment,1
+NEFT/Misc Payment/PhonePe,Other,6
+UPI/Redbus/PhonePe,Travel,11
+UPI/UPI to Priya/Paytm,Person Transfer,7
+ATM/Reliance Fresh/PhonePe,Groceries,4
+UPI/IOCL/PhonePe,Fuel,3
+NEFT/Salary from Employer/PhonePe,Salary,9
+UPI/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/BPCL/Paytm,Fuel,3
+POS/Redbus/PhonePe,Travel,11
+POS/Ajio/Google Pay,Shopping,10
+IMPS/MedPlus/Google Pay,Medical,5
+ATM/Airtel/PhonePe,Bills & Utilities,0
+ATM/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/BookMyShow/PhonePe,Entertainment,1
+ATM/Adani Electricity/Paytm,Bills & Utilities,0
+ATM/Misc Payment/Paytm,Other,6
+POS/KFC/PhonePe,Food Delivery,2
+IMPS/BPCL/Paytm,Fuel,3
+POS/House Rent/Paytm,Rent,8
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+ATM/Misc Payment/PhonePe,Other,6
+ATM/Apollo Pharmacy/Paytm,Medical,5
+UPI/Netflix/Paytm,Entertainment,1
+NEFT/Jio Fiber/PhonePe,Bills & Utilities,0
+ATM/IRCTC/Google Pay,Travel,11
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+ATM/House Rent/PhonePe,Rent,8
+ATM/BookMyShow/PhonePe,Entertainment,1
+POS/House Rent/Google Pay,Rent,8
+ATM/Reliance Fresh/Paytm,Groceries,4
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+NEFT/Misc Payment/Paytm,Other,6
+POS/Airtel/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Vodafone Idea/PhonePe,Bills & Utilities,0
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Salary from Employer/PhonePe,Salary,9
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+UPI/IRCTC/Paytm,Travel,11
+IMPS/Misc Payment/Paytm,Other,6
+IMPS/Uber/Paytm,Travel,11
+IMPS/Faasos/PhonePe,Food Delivery,2
+ATM/House Rent/Google Pay,Rent,8
+NEFT/BPCL/Google Pay,Fuel,3
+IMPS/Hotstar/Paytm,Entertainment,1
+IMPS/Meesho/Google Pay,Shopping,10
+UPI/Netmeds/Google Pay,Medical,5
+IMPS/Shell/Google Pay,Fuel,3
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+IMPS/Faasos/PhonePe,Food Delivery,2
+IMPS/Redbus/Paytm,Travel,11
+UPI/BookMyShow/Paytm,Entertainment,1
+IMPS/Salary from Employer/PhonePe,Salary,9
+ATM/Swiggy/Paytm,Food Delivery,2
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Redbus/Paytm,Travel,11
+UPI/MedPlus/Google Pay,Medical,5
+ATM/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/House Rent/Google Pay,Rent,8
+UPI/Uber/PhonePe,Travel,11
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+UPI/Amazon/Paytm,Shopping,10
+IMPS/Faasos/PhonePe,Food Delivery,2
+UPI/Misc Payment/PhonePe,Other,6
+POS/Salary from Employer/Google Pay,Salary,9
+ATM/Ola/PhonePe,Travel,11
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+ATM/Myntra/Paytm,Shopping,10
+NEFT/Myntra/Google Pay,Shopping,10
+UPI/Netmeds/PhonePe,Medical,5
+POS/Shell/Paytm,Fuel,3
+ATM/DMart/Paytm,Groceries,4
+IMPS/DMart/Paytm,Groceries,4
+UPI/Jio Fiber/PhonePe,Bills & Utilities,0
+ATM/Netflix/Google Pay,Entertainment,1
+NEFT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+UPI/BookMyShow/PhonePe,Entertainment,1
+NEFT/Misc Payment/Paytm,Other,6
+POS/Salary from Employer/Paytm,Salary,9
+POS/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/UPI to Rohan/Paytm,Person Transfer,7
+AUTO-DEBIT/Amazon/Paytm,Shopping,10
+AUTO-DEBIT/HPCL/Google Pay,Fuel,3
+IMPS/More Supermarket/Google Pay,Groceries,4
+UPI/Hotstar/Paytm,Entertainment,1
+ATM/Swiggy/Google Pay,Food Delivery,2
+POS/Amazon/Paytm,Shopping,10
+IMPS/Amazon/Paytm,Shopping,10
+POS/Swiggy/Paytm,Food Delivery,2
+UPI/Misc Payment/Paytm,Other,6
+ATM/Big Bazaar/Paytm,Groceries,4
+ATM/BPCL/PhonePe,Fuel,3
+NEFT/BookMyShow/Paytm,Entertainment,1
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+ATM/Uber/Paytm,Travel,11
+NEFT/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+POS/UPI to Amit/Google Pay,Person Transfer,7
+POS/UPI to Neha/Paytm,Person Transfer,7
+NEFT/Adani Electricity/PhonePe,Bills & Utilities,0
+ATM/Jio Fiber/Paytm,Bills & Utilities,0
+ATM/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Spotify/Google Pay,Entertainment,1
+POS/1mg/Google Pay,Medical,5
+POS/Ola/PhonePe,Travel,11
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+NEFT/HPCL/PhonePe,Fuel,3
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+POS/Redbus/Google Pay,Travel,11
+POS/Reliance Fresh/Paytm,Groceries,4
+IMPS/Flipkart/Google Pay,Shopping,10
+IMPS/Big Bazaar/PhonePe,Groceries,4
+NEFT/Adani Electricity/Paytm,Bills & Utilities,0
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Misc Payment/PhonePe,Other,6
+NEFT/More Supermarket/PhonePe,Groceries,4
+UPI/Vodafone Idea/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/HPCL/Paytm,Fuel,3
+ATM/Shell/Google Pay,Fuel,3
+ATM/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/Netmeds/PhonePe,Medical,5
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+ATM/House Rent/Paytm,Rent,8
+NEFT/Airtel/PhonePe,Bills & Utilities,0
+ATM/Flipkart/PhonePe,Shopping,10
+AUTO-DEBIT/Ajio/PhonePe,Shopping,10
+ATM/DMart/PhonePe,Groceries,4
+POS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Meesho/Google Pay,Shopping,10
+IMPS/KFC/PhonePe,Food Delivery,2
+POS/Vodafone Idea/Google Pay,Bills & Utilities,0
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+UPI/Netmeds/Google Pay,Medical,5
+UPI/Myntra/Paytm,Shopping,10
+IMPS/Misc Payment/Google Pay,Other,6
+UPI/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/Myntra/PhonePe,Shopping,10
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+NEFT/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+ATM/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/HPCL/PhonePe,Fuel,3
+ATM/1mg/PhonePe,Medical,5
+UPI/Misc Payment/Google Pay,Other,6
+POS/Misc Payment/Google Pay,Other,6
+ATM/House Rent/PhonePe,Rent,8
+NEFT/House Rent/PhonePe,Rent,8
+NEFT/Misc Payment/Paytm,Other,6
+UPI/House Rent/Google Pay,Rent,8
+UPI/Big Bazaar/PhonePe,Groceries,4
+NEFT/1mg/Google Pay,Medical,5
+ATM/Misc Payment/PhonePe,Other,6
+POS/IRCTC/PhonePe,Travel,11
+ATM/Myntra/PhonePe,Shopping,10
+POS/BPCL/PhonePe,Fuel,3
+IMPS/Airtel/PhonePe,Bills & Utilities,0
+IMPS/Uber/Paytm,Travel,11
+NEFT/Ola/PhonePe,Travel,11
+NEFT/Amazon/Paytm,Shopping,10
+POS/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+NEFT/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+UPI/BookMyShow/Paytm,Entertainment,1
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+AUTO-DEBIT/Redbus/Google Pay,Travel,11
+IMPS/MedPlus/Paytm,Medical,5
+POS/Big Bazaar/PhonePe,Groceries,4
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+IMPS/Myntra/Paytm,Shopping,10
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+POS/Misc Payment/Google Pay,Other,6
+IMPS/Netmeds/Google Pay,Medical,5
+IMPS/Meesho/Google Pay,Shopping,10
+IMPS/House Rent/PhonePe,Rent,8
+POS/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+IMPS/Hotstar/Google Pay,Entertainment,1
+POS/Spotify/Paytm,Entertainment,1
+UPI/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+POS/More Supermarket/PhonePe,Groceries,4
+AUTO-DEBIT/UPI to Neha/Paytm,Person Transfer,7
+NEFT/Misc Payment/Google Pay,Other,6
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/DMart/Google Pay,Groceries,4
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/House Rent/Paytm,Rent,8
+IMPS/BPCL/Google Pay,Fuel,3
+NEFT/DMart/PhonePe,Groceries,4
+AUTO-DEBIT/BookMyShow/Paytm,Entertainment,1
+POS/Hotstar/Google Pay,Entertainment,1
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+POS/Ajio/Google Pay,Shopping,10
+NEFT/Salary from Employer/PhonePe,Salary,9
+ATM/UPI to Rohan/Google Pay,Person Transfer,7
+POS/BookMyShow/Google Pay,Entertainment,1
+POS/Dominos/Google Pay,Food Delivery,2
+UPI/Netflix/PhonePe,Entertainment,1
+NEFT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+ATM/BPCL/PhonePe,Fuel,3
+NEFT/House Rent/Paytm,Rent,8
+POS/Flipkart/PhonePe,Shopping,10
+ATM/Netflix/PhonePe,Entertainment,1
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/HPCL/Google Pay,Fuel,3
+ATM/Reliance Fresh/Google Pay,Groceries,4
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+AUTO-DEBIT/Airtel/Paytm,Bills & Utilities,0
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+UPI/Salary from Employer/PhonePe,Salary,9
+IMPS/UPI to Rohan/Google Pay,Person Transfer,7
+UPI/Salary from Employer/Paytm,Salary,9
+POS/BPCL/Google Pay,Fuel,3
+UPI/Salary from Employer/PhonePe,Salary,9
+ATM/HPCL/Paytm,Fuel,3
+UPI/Redbus/Paytm,Travel,11
+ATM/Misc Payment/Paytm,Other,6
+IMPS/McDonalds/PhonePe,Food Delivery,2
+NEFT/Zomato/Paytm,Food Delivery,2
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/1mg/Paytm,Medical,5
+NEFT/Spotify/PhonePe,Entertainment,1
+POS/Misc Payment/PhonePe,Other,6
+IMPS/BookMyShow/PhonePe,Entertainment,1
+ATM/IOCL/PhonePe,Fuel,3
+IMPS/Hotstar/Google Pay,Entertainment,1
+IMPS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+NEFT/Salary from Employer/PhonePe,Salary,9
+ATM/More Supermarket/Google Pay,Groceries,4
+AUTO-DEBIT/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/HPCL/Paytm,Fuel,3
+IMPS/IOCL/PhonePe,Fuel,3
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+ATM/Salary from Employer/Google Pay,Salary,9
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+IMPS/House Rent/Google Pay,Rent,8
+IMPS/McDonalds/Google Pay,Food Delivery,2
+POS/Big Bazaar/Google Pay,Groceries,4
+ATM/McDonalds/PhonePe,Food Delivery,2
+POS/Myntra/Paytm,Shopping,10
+ATM/Spotify/Paytm,Entertainment,1
+UPI/House Rent/Google Pay,Rent,8
+ATM/Ola/Paytm,Travel,11
+ATM/House Rent/Paytm,Rent,8
+IMPS/House Rent/PhonePe,Rent,8
+IMPS/House Rent/Google Pay,Rent,8
+UPI/House Rent/Paytm,Rent,8
+ATM/Uber/Google Pay,Travel,11
+IMPS/McDonalds/Paytm,Food Delivery,2
+UPI/Misc Payment/PhonePe,Other,6
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/House Rent/Paytm,Rent,8
+POS/Reliance Fresh/PhonePe,Groceries,4
+UPI/BPCL/Google Pay,Fuel,3
+UPI/Misc Payment/Google Pay,Other,6
+IMPS/Netflix/PhonePe,Entertainment,1
+UPI/House Rent/Google Pay,Rent,8
+UPI/Myntra/PhonePe,Shopping,10
+ATM/House Rent/Paytm,Rent,8
+NEFT/Swiggy/Google Pay,Food Delivery,2
+IMPS/IRCTC/PhonePe,Travel,11
+IMPS/Netflix/Google Pay,Entertainment,1
+UPI/Airtel/Google Pay,Bills & Utilities,0
+ATM/Big Bazaar/Paytm,Groceries,4
+AUTO-DEBIT/HPCL/Google Pay,Fuel,3
+NEFT/Jio Fiber/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+POS/Spotify/Google Pay,Entertainment,1
+ATM/McDonalds/Paytm,Food Delivery,2
+UPI/Swiggy/PhonePe,Food Delivery,2
+IMPS/House Rent/Google Pay,Rent,8
+UPI/Redbus/Google Pay,Travel,11
+NEFT/Flipkart/Paytm,Shopping,10
+UPI/Meesho/Google Pay,Shopping,10
+AUTO-DEBIT/Tata Power/Google Pay,Bills & Utilities,0
+UPI/UPI to Neha/Paytm,Person Transfer,7
+AUTO-DEBIT/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/Ajio/Google Pay,Shopping,10
+NEFT/Salary from Employer/Google Pay,Salary,9
+IMPS/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/Misc Payment/Google Pay,Other,6
+ATM/UPI to Rohan/PhonePe,Person Transfer,7
+AUTO-DEBIT/Big Bazaar/Google Pay,Groceries,4
+NEFT/HPCL/Google Pay,Fuel,3
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+ATM/Reliance Fresh/PhonePe,Groceries,4
+UPI/Salary from Employer/Paytm,Salary,9
+IMPS/Myntra/PhonePe,Shopping,10
+ATM/MedPlus/Paytm,Medical,5
+IMPS/House Rent/PhonePe,Rent,8
+POS/DMart/PhonePe,Groceries,4
+ATM/Netmeds/Paytm,Medical,5
+UPI/IRCTC/PhonePe,Travel,11
+ATM/Netflix/Google Pay,Entertainment,1
+NEFT/McDonalds/Paytm,Food Delivery,2
+ATM/Dominos/Paytm,Food Delivery,2
+IMPS/IOCL/PhonePe,Fuel,3
+UPI/Flipkart/PhonePe,Shopping,10
+NEFT/House Rent/Google Pay,Rent,8
+POS/House Rent/PhonePe,Rent,8
+ATM/Misc Payment/Paytm,Other,6
+POS/Reliance Fresh/PhonePe,Groceries,4
+NEFT/Amazon/Paytm,Shopping,10
+NEFT/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Misc Payment/PhonePe,Other,6
+UPI/More Supermarket/Paytm,Groceries,4
+IMPS/UPI to Priya/Paytm,Person Transfer,7
+POS/Amazon/Paytm,Shopping,10
+POS/Zomato/Paytm,Food Delivery,2
+ATM/BookMyShow/Google Pay,Entertainment,1
+IMPS/BPCL/PhonePe,Fuel,3
+UPI/Redbus/PhonePe,Travel,11
+NEFT/Salary from Employer/Paytm,Salary,9
+ATM/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Faasos/Google Pay,Food Delivery,2
+ATM/Uber/Paytm,Travel,11
+ATM/House Rent/PhonePe,Rent,8
+POS/Hotstar/PhonePe,Entertainment,1
+POS/BookMyShow/Google Pay,Entertainment,1
+IMPS/Ajio/Google Pay,Shopping,10
+POS/Salary from Employer/Google Pay,Salary,9
+NEFT/Netflix/PhonePe,Entertainment,1
+IMPS/IRCTC/PhonePe,Travel,11
+UPI/UPI to Rahul/Paytm,Person Transfer,7
+IMPS/Vodafone Idea/Google Pay,Bills & Utilities,0
+POS/McDonalds/Google Pay,Food Delivery,2
+UPI/UPI to Amit/Paytm,Person Transfer,7
+POS/BPCL/Paytm,Fuel,3
+UPI/Uber/Paytm,Travel,11
+ATM/Uber/Paytm,Travel,11
+UPI/Meesho/Google Pay,Shopping,10
+UPI/KFC/PhonePe,Food Delivery,2
+UPI/Netflix/PhonePe,Entertainment,1
+NEFT/Faasos/PhonePe,Food Delivery,2
+AUTO-DEBIT/Netflix/Paytm,Entertainment,1
+IMPS/DMart/Paytm,Groceries,4
+IMPS/House Rent/Google Pay,Rent,8
+ATM/UPI to Priya/Paytm,Person Transfer,7
+NEFT/KFC/Google Pay,Food Delivery,2
+ATM/1mg/Paytm,Medical,5
+UPI/Misc Payment/Paytm,Other,6
+IMPS/Netflix/PhonePe,Entertainment,1
+UPI/Misc Payment/Paytm,Other,6
+IMPS/McDonalds/PhonePe,Food Delivery,2
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+ATM/McDonalds/Google Pay,Food Delivery,2
+IMPS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/Zomato/Paytm,Food Delivery,2
+NEFT/House Rent/Google Pay,Rent,8
+NEFT/MedPlus/Paytm,Medical,5
+NEFT/Salary from Employer/Google Pay,Salary,9
+UPI/Salary from Employer/PhonePe,Salary,9
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+UPI/Salary from Employer/PhonePe,Salary,9
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+ATM/BookMyShow/PhonePe,Entertainment,1
+POS/Ola/Google Pay,Travel,11
+AUTO-DEBIT/Dominos/PhonePe,Food Delivery,2
+UPI/1mg/Paytm,Medical,5
+UPI/HPCL/PhonePe,Fuel,3
+UPI/Misc Payment/PhonePe,Other,6
+NEFT/Misc Payment/Paytm,Other,6
+ATM/Salary from Employer/Paytm,Salary,9
+UPI/Misc Payment/Google Pay,Other,6
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+ATM/Salary from Employer/Paytm,Salary,9
+ATM/Tata Power/PhonePe,Bills & Utilities,0
+ATM/IRCTC/PhonePe,Travel,11
+NEFT/BPCL/Google Pay,Fuel,3
+UPI/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/Netflix/Paytm,Entertainment,1
+IMPS/Flipkart/Google Pay,Shopping,10
+UPI/Misc Payment/PhonePe,Other,6
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+IMPS/Zomato/Google Pay,Food Delivery,2
+ATM/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/Myntra/PhonePe,Shopping,10
+IMPS/Reliance Fresh/Google Pay,Groceries,4
+UPI/UPI to Neha/Paytm,Person Transfer,7
+POS/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/McDonalds/Google Pay,Food Delivery,2
+NEFT/Netflix/Paytm,Entertainment,1
+POS/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Shell/PhonePe,Fuel,3
+ATM/HPCL/PhonePe,Fuel,3
+POS/Uber/Google Pay,Travel,11
+ATM/Airtel/PhonePe,Bills & Utilities,0
+NEFT/Spotify/Google Pay,Entertainment,1
+POS/UPI to Rohan/Paytm,Person Transfer,7
+IMPS/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+POS/UPI to Amit/PhonePe,Person Transfer,7
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+POS/Apollo Pharmacy/Google Pay,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/Netflix/PhonePe,Entertainment,1
+UPI/House Rent/Google Pay,Rent,8
+IMPS/IOCL/PhonePe,Fuel,3
+UPI/Jio Fiber/PhonePe,Bills & Utilities,0
+POS/More Supermarket/PhonePe,Groceries,4
+ATM/Redbus/Paytm,Travel,11
+IMPS/Netmeds/Google Pay,Medical,5
+ATM/Big Bazaar/Paytm,Groceries,4
+IMPS/House Rent/PhonePe,Rent,8
+UPI/Ola/PhonePe,Travel,11
+NEFT/Dominos/Google Pay,Food Delivery,2
+IMPS/Meesho/Paytm,Shopping,10
+NEFT/BookMyShow/PhonePe,Entertainment,1
+ATM/House Rent/Google Pay,Rent,8
+NEFT/UPI to Priya/Paytm,Person Transfer,7
+NEFT/Meesho/Google Pay,Shopping,10
+NEFT/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+POS/Faasos/Google Pay,Food Delivery,2
+POS/Misc Payment/PhonePe,Other,6
+UPI/Faasos/Google Pay,Food Delivery,2
+POS/Salary from Employer/Paytm,Salary,9
+POS/Reliance Fresh/Google Pay,Groceries,4
+UPI/UPI to Neha/Paytm,Person Transfer,7
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+NEFT/House Rent/Paytm,Rent,8
+POS/House Rent/PhonePe,Rent,8
+UPI/Salary from Employer/PhonePe,Salary,9
+IMPS/More Supermarket/Google Pay,Groceries,4
+ATM/Flipkart/PhonePe,Shopping,10
+IMPS/IRCTC/PhonePe,Travel,11
+UPI/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/BPCL/Google Pay,Fuel,3
+NEFT/Dominos/PhonePe,Food Delivery,2
+NEFT/Reliance Fresh/Paytm,Groceries,4
+POS/BPCL/Paytm,Fuel,3
+POS/Redbus/PhonePe,Travel,11
+IMPS/IOCL/Paytm,Fuel,3
+ATM/Salary from Employer/PhonePe,Salary,9
+ATM/DMart/Google Pay,Groceries,4
+IMPS/1mg/Google Pay,Medical,5
+POS/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Redbus/Google Pay,Travel,11
+IMPS/BPCL/Paytm,Fuel,3
+POS/More Supermarket/PhonePe,Groceries,4
+IMPS/Uber/Paytm,Travel,11
+UPI/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+ATM/Ola/Google Pay,Travel,11
+IMPS/1mg/Google Pay,Medical,5
+IMPS/Meesho/Google Pay,Shopping,10
+AUTO-DEBIT/Big Bazaar/PhonePe,Groceries,4
+POS/UPI to Priya/Google Pay,Person Transfer,7
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/House Rent/Paytm,Rent,8
+AUTO-DEBIT/UPI to Rohan/Paytm,Person Transfer,7
+POS/Misc Payment/Paytm,Other,6
+NEFT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+UPI/Spotify/PhonePe,Entertainment,1
+ATM/IRCTC/PhonePe,Travel,11
+POS/BookMyShow/Paytm,Entertainment,1
+NEFT/Salary from Employer/Paytm,Salary,9
+POS/Spotify/Google Pay,Entertainment,1
+POS/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/1mg/PhonePe,Medical,5
+POS/House Rent/PhonePe,Rent,8
+UPI/Ola/Google Pay,Travel,11
+POS/Tata Power/PhonePe,Bills & Utilities,0
+POS/Spotify/PhonePe,Entertainment,1
+UPI/UPI to Rohan/Paytm,Person Transfer,7
+ATM/DMart/PhonePe,Groceries,4
+POS/HPCL/Paytm,Fuel,3
+IMPS/Jio Fiber/Paytm,Bills & Utilities,0
+NEFT/Misc Payment/PhonePe,Other,6
+NEFT/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/Big Bazaar/PhonePe,Groceries,4
+POS/House Rent/Google Pay,Rent,8
+POS/UPI to Neha/Google Pay,Person Transfer,7
+POS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Spotify/Paytm,Entertainment,1
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+AUTO-DEBIT/Dominos/PhonePe,Food Delivery,2
+UPI/BPCL/Paytm,Fuel,3
+POS/Salary from Employer/Paytm,Salary,9
+ATM/IOCL/Google Pay,Fuel,3
+IMPS/Amazon/Paytm,Shopping,10
+IMPS/1mg/Google Pay,Medical,5
+NEFT/1mg/Google Pay,Medical,5
+IMPS/Meesho/PhonePe,Shopping,10
+IMPS/IOCL/PhonePe,Fuel,3
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+IMPS/MedPlus/Google Pay,Medical,5
+POS/Swiggy/Paytm,Food Delivery,2
+ATM/McDonalds/Paytm,Food Delivery,2
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+POS/Netflix/Paytm,Entertainment,1
+NEFT/Misc Payment/Google Pay,Other,6
+IMPS/IOCL/Google Pay,Fuel,3
+ATM/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/Tata Power/Paytm,Bills & Utilities,0
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+UPI/BPCL/PhonePe,Fuel,3
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/UPI to Amit/PhonePe,Person Transfer,7
+IMPS/Misc Payment/Paytm,Other,6
+IMPS/House Rent/PhonePe,Rent,8
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+POS/Misc Payment/Paytm,Other,6
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/IRCTC/PhonePe,Travel,11
+ATM/1mg/Paytm,Medical,5
+UPI/Misc Payment/Paytm,Other,6
+POS/Apollo Pharmacy/PhonePe,Medical,5
+POS/More Supermarket/Google Pay,Groceries,4
+NEFT/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+IMPS/Adani Electricity/PhonePe,Bills & Utilities,0
+UPI/Redbus/Google Pay,Travel,11
+UPI/Faasos/Google Pay,Food Delivery,2
+IMPS/Netflix/PhonePe,Entertainment,1
+POS/Flipkart/Google Pay,Shopping,10
+ATM/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+UPI/Apollo Pharmacy/Paytm,Medical,5
+POS/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Apollo Pharmacy/Paytm,Medical,5
+POS/1mg/Google Pay,Medical,5
+ATM/Big Bazaar/Paytm,Groceries,4
+IMPS/Salary from Employer/Paytm,Salary,9
+NEFT/Flipkart/Google Pay,Shopping,10
+POS/Jio Fiber/PhonePe,Bills & Utilities,0
+IMPS/Ajio/Google Pay,Shopping,10
+UPI/Salary from Employer/Paytm,Salary,9
+ATM/Meesho/PhonePe,Shopping,10
+IMPS/Netmeds/PhonePe,Medical,5
+UPI/Swiggy/Google Pay,Food Delivery,2
+POS/MedPlus/Google Pay,Medical,5
+IMPS/HPCL/Google Pay,Fuel,3
+ATM/House Rent/Google Pay,Rent,8
+POS/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+UPI/Salary from Employer/PhonePe,Salary,9
+POS/Salary from Employer/PhonePe,Salary,9
+ATM/Zomato/Paytm,Food Delivery,2
+ATM/House Rent/Google Pay,Rent,8
+IMPS/House Rent/Google Pay,Rent,8
+ATM/Ajio/Google Pay,Shopping,10
+AUTO-DEBIT/Reliance Fresh/Paytm,Groceries,4
+ATM/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/Misc Payment/Paytm,Other,6
+POS/DMart/Google Pay,Groceries,4
+ATM/House Rent/Paytm,Rent,8
+AUTO-DEBIT/1mg/Paytm,Medical,5
+UPI/Netflix/Paytm,Entertainment,1
+UPI/UPI to Neha/Google Pay,Person Transfer,7
+UPI/IRCTC/PhonePe,Travel,11
+UPI/Jio Fiber/Google Pay,Bills & Utilities,0
+POS/Salary from Employer/Google Pay,Salary,9
+IMPS/Big Bazaar/PhonePe,Groceries,4
+NEFT/DMart/PhonePe,Groceries,4
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+UPI/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Apollo Pharmacy/Paytm,Medical,5
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+AUTO-DEBIT/Shell/PhonePe,Fuel,3
+ATM/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+IMPS/Amazon/Paytm,Shopping,10
+AUTO-DEBIT/Spotify/PhonePe,Entertainment,1
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+POS/Faasos/PhonePe,Food Delivery,2
+ATM/House Rent/PhonePe,Rent,8
+IMPS/McDonalds/Google Pay,Food Delivery,2
+POS/Salary from Employer/PhonePe,Salary,9
+UPI/House Rent/Google Pay,Rent,8
+UPI/Jio Fiber/Google Pay,Bills & Utilities,0
+IMPS/Salary from Employer/PhonePe,Salary,9
+UPI/UPI to Rohan/PhonePe,Person Transfer,7
+POS/Spotify/Paytm,Entertainment,1
+POS/Meesho/Google Pay,Shopping,10
+AUTO-DEBIT/1mg/Paytm,Medical,5
+UPI/Salary from Employer/Paytm,Salary,9
+NEFT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Uber/Paytm,Travel,11
+UPI/UPI to Priya/PhonePe,Person Transfer,7
+NEFT/MedPlus/PhonePe,Medical,5
+UPI/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+UPI/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/DMart/PhonePe,Groceries,4
+UPI/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Misc Payment/PhonePe,Other,6
+IMPS/HPCL/Google Pay,Fuel,3
+UPI/UPI to Amit/Paytm,Person Transfer,7
+NEFT/Zomato/Paytm,Food Delivery,2
+IMPS/Airtel/PhonePe,Bills & Utilities,0
+POS/UPI to Neha/PhonePe,Person Transfer,7
+ATM/IOCL/Google Pay,Fuel,3
+POS/Spotify/PhonePe,Entertainment,1
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+UPI/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+POS/House Rent/PhonePe,Rent,8
+UPI/Hotstar/Paytm,Entertainment,1
+UPI/Big Bazaar/Paytm,Groceries,4
+NEFT/Airtel/Paytm,Bills & Utilities,0
+UPI/Zomato/PhonePe,Food Delivery,2
+NEFT/Swiggy/PhonePe,Food Delivery,2
+UPI/House Rent/PhonePe,Rent,8
+POS/Jio Fiber/Paytm,Bills & Utilities,0
+NEFT/Salary from Employer/Paytm,Salary,9
+IMPS/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/Vodafone Idea/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/UPI to Neha/Paytm,Person Transfer,7
+NEFT/Ola/Google Pay,Travel,11
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+NEFT/DMart/PhonePe,Groceries,4
+POS/IRCTC/Google Pay,Travel,11
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+UPI/Reliance Fresh/Paytm,Groceries,4
+ATM/Tata Power/Google Pay,Bills & Utilities,0
+ATM/House Rent/Paytm,Rent,8
+ATM/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+ATM/Salary from Employer/Google Pay,Salary,9
+POS/MedPlus/Google Pay,Medical,5
+IMPS/Faasos/PhonePe,Food Delivery,2
+UPI/Apollo Pharmacy/Paytm,Medical,5
+IMPS/Big Bazaar/PhonePe,Groceries,4
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+ATM/Uber/PhonePe,Travel,11
+IMPS/Hotstar/Paytm,Entertainment,1
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+IMPS/DMart/Google Pay,Groceries,4
+UPI/UPI to Rohan/PhonePe,Person Transfer,7
+NEFT/MedPlus/PhonePe,Medical,5
+NEFT/House Rent/Google Pay,Rent,8
+ATM/Airtel/Google Pay,Bills & Utilities,0
+NEFT/Ajio/Google Pay,Shopping,10
+NEFT/KFC/Paytm,Food Delivery,2
+AUTO-DEBIT/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/DMart/Paytm,Groceries,4
+POS/Ola/Paytm,Travel,11
+POS/Apollo Pharmacy/Paytm,Medical,5
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+POS/Misc Payment/PhonePe,Other,6
+ATM/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+UPI/UPI to Rahul/Paytm,Person Transfer,7
+POS/Ajio/Google Pay,Shopping,10
+ATM/House Rent/Google Pay,Rent,8
+UPI/Dominos/Paytm,Food Delivery,2
+NEFT/Meesho/Paytm,Shopping,10
+IMPS/Misc Payment/Google Pay,Other,6
+IMPS/Ola/Google Pay,Travel,11
+AUTO-DEBIT/Swiggy/Paytm,Food Delivery,2
+UPI/Misc Payment/Paytm,Other,6
+UPI/Vodafone Idea/Google Pay,Bills & Utilities,0
+UPI/Big Bazaar/Paytm,Groceries,4
+ATM/Salary from Employer/Paytm,Salary,9
+POS/Uber/PhonePe,Travel,11
+POS/DMart/Google Pay,Groceries,4
+NEFT/IRCTC/Paytm,Travel,11
+UPI/Reliance Fresh/PhonePe,Groceries,4
+IMPS/BPCL/PhonePe,Fuel,3
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+IMPS/BPCL/Paytm,Fuel,3
+IMPS/KFC/Google Pay,Food Delivery,2
+POS/Hotstar/Paytm,Entertainment,1
+IMPS/House Rent/Paytm,Rent,8
+NEFT/Netmeds/Google Pay,Medical,5
+NEFT/Ola/Google Pay,Travel,11
+UPI/Jio Fiber/Paytm,Bills & Utilities,0
+UPI/House Rent/Google Pay,Rent,8
+POS/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/Salary from Employer/Paytm,Salary,9
+IMPS/Hotstar/PhonePe,Entertainment,1
+NEFT/BPCL/Paytm,Fuel,3
+IMPS/MedPlus/PhonePe,Medical,5
+IMPS/McDonalds/Google Pay,Food Delivery,2
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+NEFT/Myntra/Paytm,Shopping,10
+ATM/Spotify/PhonePe,Entertainment,1
+IMPS/More Supermarket/PhonePe,Groceries,4
+POS/IOCL/Google Pay,Fuel,3
+POS/House Rent/Google Pay,Rent,8
+POS/UPI to Rohan/Paytm,Person Transfer,7
+UPI/UPI to Neha/PhonePe,Person Transfer,7
+UPI/Netmeds/PhonePe,Medical,5
+UPI/IRCTC/PhonePe,Travel,11
+ATM/Salary from Employer/Paytm,Salary,9
+ATM/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+IMPS/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+POS/Netflix/PhonePe,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/IRCTC/PhonePe,Travel,11
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+NEFT/BookMyShow/Google Pay,Entertainment,1
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Salary from Employer/PhonePe,Salary,9
+NEFT/Flipkart/Google Pay,Shopping,10
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/Netflix/Google Pay,Entertainment,1
+POS/Salary from Employer/Paytm,Salary,9
+UPI/Netflix/Google Pay,Entertainment,1
+POS/MedPlus/Paytm,Medical,5
+POS/Misc Payment/Google Pay,Other,6
+IMPS/Salary from Employer/Google Pay,Salary,9
+POS/House Rent/Paytm,Rent,8
+UPI/Reliance Fresh/Paytm,Groceries,4
+ATM/Dominos/Paytm,Food Delivery,2
+POS/MedPlus/Google Pay,Medical,5
+IMPS/MedPlus/Paytm,Medical,5
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+NEFT/House Rent/PhonePe,Rent,8
+NEFT/Swiggy/PhonePe,Food Delivery,2
+UPI/Flipkart/Paytm,Shopping,10
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+ATM/Apollo Pharmacy/PhonePe,Medical,5
+ATM/DMart/Google Pay,Groceries,4
+UPI/MedPlus/Paytm,Medical,5
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+ATM/Redbus/Paytm,Travel,11
+UPI/Ajio/Paytm,Shopping,10
+UPI/BPCL/Paytm,Fuel,3
+IMPS/Misc Payment/Google Pay,Other,6
+IMPS/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/Swiggy/PhonePe,Food Delivery,2
+ATM/Tata Power/Paytm,Bills & Utilities,0
+ATM/BPCL/Google Pay,Fuel,3
+UPI/BPCL/Paytm,Fuel,3
+NEFT/Swiggy/Google Pay,Food Delivery,2
+UPI/Faasos/PhonePe,Food Delivery,2
+UPI/1mg/Google Pay,Medical,5
+POS/UPI to Priya/Google Pay,Person Transfer,7
+IMPS/BookMyShow/PhonePe,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+POS/Hotstar/Paytm,Entertainment,1
+NEFT/BPCL/PhonePe,Fuel,3
+UPI/Ola/Google Pay,Travel,11
+POS/More Supermarket/Google Pay,Groceries,4
+IMPS/Meesho/Paytm,Shopping,10
+UPI/IRCTC/Google Pay,Travel,11
+UPI/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+IMPS/Redbus/PhonePe,Travel,11
+IMPS/Netmeds/PhonePe,Medical,5
+AUTO-DEBIT/Adani Electricity/Google Pay,Bills & Utilities,0
+ATM/BPCL/Paytm,Fuel,3
+UPI/Amazon/Google Pay,Shopping,10
+UPI/IOCL/PhonePe,Fuel,3
+ATM/Redbus/Google Pay,Travel,11
+ATM/Shell/Paytm,Fuel,3
+UPI/Reliance Fresh/Google Pay,Groceries,4
+ATM/Redbus/PhonePe,Travel,11
+ATM/Redbus/PhonePe,Travel,11
+POS/Spotify/PhonePe,Entertainment,1
+IMPS/UPI to Priya/PhonePe,Person Transfer,7
+UPI/Misc Payment/PhonePe,Other,6
+ATM/Big Bazaar/Paytm,Groceries,4
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+NEFT/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/UPI to Rohan/Google Pay,Person Transfer,7
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+UPI/House Rent/Paytm,Rent,8
+NEFT/Hotstar/PhonePe,Entertainment,1
+POS/UPI to Priya/Google Pay,Person Transfer,7
+ATM/BookMyShow/Paytm,Entertainment,1
+NEFT/Salary from Employer/PhonePe,Salary,9
+IMPS/Ola/PhonePe,Travel,11
+ATM/Netmeds/Google Pay,Medical,5
+NEFT/Ajio/PhonePe,Shopping,10
+POS/Shell/PhonePe,Fuel,3
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+IMPS/Dominos/Google Pay,Food Delivery,2
+IMPS/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/BPCL/PhonePe,Fuel,3
+IMPS/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+POS/DMart/Google Pay,Groceries,4
+IMPS/Hotstar/Paytm,Entertainment,1
+NEFT/Netmeds/PhonePe,Medical,5
+POS/Misc Payment/PhonePe,Other,6
+UPI/Ola/PhonePe,Travel,11
+POS/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/UPI to Priya/Paytm,Person Transfer,7
+ATM/HPCL/Google Pay,Fuel,3
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/Salary from Employer/PhonePe,Salary,9
+UPI/Adani Electricity/Paytm,Bills & Utilities,0
+POS/Meesho/Paytm,Shopping,10
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+NEFT/House Rent/Paytm,Rent,8
+ATM/Spotify/PhonePe,Entertainment,1
+ATM/UPI to Amit/PhonePe,Person Transfer,7
+NEFT/Uber/PhonePe,Travel,11
+IMPS/Misc Payment/PhonePe,Other,6
+NEFT/IRCTC/Paytm,Travel,11
+IMPS/Airtel/PhonePe,Bills & Utilities,0
+NEFT/Misc Payment/PhonePe,Other,6
+POS/More Supermarket/PhonePe,Groceries,4
+UPI/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/Misc Payment/PhonePe,Other,6
+POS/UPI to Amit/Google Pay,Person Transfer,7
+ATM/Netflix/Google Pay,Entertainment,1
+ATM/IRCTC/PhonePe,Travel,11
+ATM/Myntra/PhonePe,Shopping,10
+NEFT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Ola/Google Pay,Travel,11
+UPI/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/DMart/Paytm,Groceries,4
+ATM/Faasos/PhonePe,Food Delivery,2
+AUTO-DEBIT/UPI to Amit/Google Pay,Person Transfer,7
+IMPS/Amazon/Paytm,Shopping,10
+ATM/Netmeds/Google Pay,Medical,5
+NEFT/1mg/Paytm,Medical,5
+UPI/Shell/Google Pay,Fuel,3
+POS/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Faasos/Paytm,Food Delivery,2
+IMPS/Spotify/Google Pay,Entertainment,1
+POS/Netmeds/Google Pay,Medical,5
+POS/Zomato/PhonePe,Food Delivery,2
+UPI/Myntra/Google Pay,Shopping,10
+NEFT/Misc Payment/PhonePe,Other,6
+ATM/Apollo Pharmacy/Paytm,Medical,5
+NEFT/Misc Payment/PhonePe,Other,6
+UPI/BPCL/PhonePe,Fuel,3
+IMPS/House Rent/Google Pay,Rent,8
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+POS/Salary from Employer/Paytm,Salary,9
+IMPS/Amazon/Paytm,Shopping,10
+POS/Misc Payment/Google Pay,Other,6
+NEFT/Apollo Pharmacy/Google Pay,Medical,5
+ATM/BPCL/Paytm,Fuel,3
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Salary from Employer/Paytm,Salary,9
+UPI/Meesho/Paytm,Shopping,10
+IMPS/Uber/Paytm,Travel,11
+IMPS/HPCL/PhonePe,Fuel,3
+ATM/KFC/Paytm,Food Delivery,2
+ATM/IRCTC/PhonePe,Travel,11
+UPI/Zomato/Google Pay,Food Delivery,2
+IMPS/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+ATM/Reliance Fresh/Google Pay,Groceries,4
+ATM/UPI to Neha/Google Pay,Person Transfer,7
+IMPS/Netflix/Google Pay,Entertainment,1
+NEFT/Ola/Google Pay,Travel,11
+POS/1mg/Paytm,Medical,5
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Reliance Fresh/Google Pay,Groceries,4
+POS/Flipkart/Paytm,Shopping,10
+IMPS/Myntra/Google Pay,Shopping,10
+ATM/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+NEFT/Meesho/Google Pay,Shopping,10
+POS/Salary from Employer/Paytm,Salary,9
+POS/Netflix/Paytm,Entertainment,1
+AUTO-DEBIT/Amazon/PhonePe,Shopping,10
+IMPS/Big Bazaar/Google Pay,Groceries,4
+NEFT/Uber/PhonePe,Travel,11
+AUTO-DEBIT/BPCL/Google Pay,Fuel,3
+NEFT/Hotstar/Google Pay,Entertainment,1
+IMPS/Big Bazaar/PhonePe,Groceries,4
+ATM/KFC/Google Pay,Food Delivery,2
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/BookMyShow/Google Pay,Entertainment,1
+UPI/IOCL/PhonePe,Fuel,3
+UPI/UPI to Neha/PhonePe,Person Transfer,7
+POS/Salary from Employer/PhonePe,Salary,9
+IMPS/HPCL/Google Pay,Fuel,3
+NEFT/More Supermarket/PhonePe,Groceries,4
+NEFT/McDonalds/Google Pay,Food Delivery,2
+IMPS/MedPlus/Paytm,Medical,5
+ATM/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/IRCTC/PhonePe,Travel,11
+ATM/Netflix/Paytm,Entertainment,1
+POS/Zomato/Paytm,Food Delivery,2
+ATM/Vodafone Idea/Paytm,Bills & Utilities,0
+UPI/House Rent/PhonePe,Rent,8
+ATM/Reliance Fresh/PhonePe,Groceries,4
+UPI/BPCL/PhonePe,Fuel,3
+UPI/Ola/Google Pay,Travel,11
+UPI/Adani Electricity/PhonePe,Bills & Utilities,0
+UPI/Uber/PhonePe,Travel,11
+ATM/Spotify/Paytm,Entertainment,1
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+ATM/Flipkart/Google Pay,Shopping,10
+NEFT/Amazon/Paytm,Shopping,10
+UPI/Netmeds/Paytm,Medical,5
+NEFT/Zomato/Google Pay,Food Delivery,2
+UPI/Salary from Employer/PhonePe,Salary,9
+ATM/More Supermarket/Paytm,Groceries,4
+ATM/Redbus/Google Pay,Travel,11
+ATM/KFC/PhonePe,Food Delivery,2
+ATM/UPI to Amit/Google Pay,Person Transfer,7
+UPI/Tata Power/Paytm,Bills & Utilities,0
+NEFT/Ola/PhonePe,Travel,11
+ATM/Amazon/PhonePe,Shopping,10
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+UPI/DMart/Google Pay,Groceries,4
+UPI/Hotstar/PhonePe,Entertainment,1
+NEFT/House Rent/Paytm,Rent,8
+POS/House Rent/PhonePe,Rent,8
+ATM/UPI to Amit/Paytm,Person Transfer,7
+POS/Dominos/PhonePe,Food Delivery,2
+NEFT/Ajio/Paytm,Shopping,10
+POS/BPCL/Paytm,Fuel,3
+UPI/IRCTC/PhonePe,Travel,11
+IMPS/Big Bazaar/PhonePe,Groceries,4
+POS/Apollo Pharmacy/Google Pay,Medical,5
+NEFT/House Rent/Google Pay,Rent,8
+POS/Misc Payment/PhonePe,Other,6
+UPI/Misc Payment/PhonePe,Other,6
+ATM/Misc Payment/Paytm,Other,6
+NEFT/KFC/Google Pay,Food Delivery,2
+AUTO-DEBIT/HPCL/PhonePe,Fuel,3
+NEFT/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Hotstar/Paytm,Entertainment,1
+IMPS/Misc Payment/PhonePe,Other,6
+UPI/Ola/Paytm,Travel,11
+POS/BPCL/Paytm,Fuel,3
+POS/Airtel/Google Pay,Bills & Utilities,0
+POS/Airtel/Google Pay,Bills & Utilities,0
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+ATM/Amazon/PhonePe,Shopping,10
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/Shell/PhonePe,Fuel,3
+ATM/Reliance Fresh/Google Pay,Groceries,4
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Redbus/Paytm,Travel,11
+POS/DMart/Google Pay,Groceries,4
+POS/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/Amazon/Paytm,Shopping,10
+UPI/Ola/Paytm,Travel,11
+AUTO-DEBIT/Dominos/Google Pay,Food Delivery,2
+POS/Hotstar/Paytm,Entertainment,1
+IMPS/Zomato/PhonePe,Food Delivery,2
+NEFT/Spotify/Google Pay,Entertainment,1
+ATM/Salary from Employer/PhonePe,Salary,9
+UPI/MedPlus/PhonePe,Medical,5
+ATM/Salary from Employer/Google Pay,Salary,9
+ATM/McDonalds/Google Pay,Food Delivery,2
+NEFT/IRCTC/PhonePe,Travel,11
+POS/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Myntra/PhonePe,Shopping,10
+UPI/House Rent/Paytm,Rent,8
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Misc Payment/Google Pay,Other,6
+UPI/House Rent/PhonePe,Rent,8
+UPI/BookMyShow/PhonePe,Entertainment,1
+UPI/More Supermarket/Google Pay,Groceries,4
+NEFT/Reliance Fresh/Paytm,Groceries,4
+UPI/Misc Payment/Paytm,Other,6
+IMPS/Misc Payment/Google Pay,Other,6
+UPI/Zomato/Paytm,Food Delivery,2
+NEFT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+AUTO-DEBIT/Netflix/Paytm,Entertainment,1
+NEFT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/IOCL/Google Pay,Fuel,3
+IMPS/IRCTC/Google Pay,Travel,11
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+ATM/IOCL/PhonePe,Fuel,3
+IMPS/House Rent/PhonePe,Rent,8
+POS/Salary from Employer/PhonePe,Salary,9
+UPI/Adani Electricity/Google Pay,Bills & Utilities,0
+POS/1mg/PhonePe,Medical,5
+POS/Meesho/Paytm,Shopping,10
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+POS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/IOCL/Google Pay,Fuel,3
+NEFT/Vodafone Idea/Paytm,Bills & Utilities,0
+UPI/Salary from Employer/Paytm,Salary,9
+POS/Misc Payment/Google Pay,Other,6
+NEFT/MedPlus/PhonePe,Medical,5
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+NEFT/UPI to Rahul/Paytm,Person Transfer,7
+UPI/IRCTC/Google Pay,Travel,11
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+UPI/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/More Supermarket/Paytm,Groceries,4
+POS/Salary from Employer/PhonePe,Salary,9
+ATM/Netflix/Paytm,Entertainment,1
+ATM/Uber/PhonePe,Travel,11
+POS/Redbus/PhonePe,Travel,11
+POS/Hotstar/PhonePe,Entertainment,1
+ATM/Big Bazaar/Google Pay,Groceries,4
+POS/House Rent/PhonePe,Rent,8
+IMPS/McDonalds/Paytm,Food Delivery,2
+IMPS/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/Amazon/Google Pay,Shopping,10
+ATM/UPI to Neha/PhonePe,Person Transfer,7
+NEFT/Spotify/Google Pay,Entertainment,1
+POS/House Rent/Google Pay,Rent,8
+UPI/BookMyShow/Paytm,Entertainment,1
+ATM/MedPlus/PhonePe,Medical,5
+ATM/Dominos/Google Pay,Food Delivery,2
+UPI/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/Jio Fiber/PhonePe,Bills & Utilities,0
+NEFT/Meesho/PhonePe,Shopping,10
+AUTO-DEBIT/UPI to Amit/PhonePe,Person Transfer,7
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+POS/Spotify/PhonePe,Entertainment,1
+IMPS/Netflix/Paytm,Entertainment,1
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+UPI/IRCTC/Paytm,Travel,11
+POS/IRCTC/PhonePe,Travel,11
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+POS/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+UPI/Misc Payment/PhonePe,Other,6
+NEFT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+UPI/House Rent/PhonePe,Rent,8
+ATM/Uber/PhonePe,Travel,11
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+POS/Myntra/PhonePe,Shopping,10
+IMPS/Spotify/Paytm,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+NEFT/Netmeds/Google Pay,Medical,5
+NEFT/IRCTC/Google Pay,Travel,11
+UPI/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/IOCL/PhonePe,Fuel,3
+IMPS/DMart/Paytm,Groceries,4
+IMPS/UPI to Neha/PhonePe,Person Transfer,7
+AUTO-DEBIT/BookMyShow/PhonePe,Entertainment,1
+POS/Salary from Employer/Paytm,Salary,9
+POS/House Rent/PhonePe,Rent,8
+NEFT/Misc Payment/PhonePe,Other,6
+NEFT/Salary from Employer/Paytm,Salary,9
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+IMPS/McDonalds/Paytm,Food Delivery,2
+ATM/Redbus/Paytm,Travel,11
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/Dominos/PhonePe,Food Delivery,2
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+NEFT/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+ATM/Faasos/PhonePe,Food Delivery,2
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/Swiggy/PhonePe,Food Delivery,2
+POS/Adani Electricity/Google Pay,Bills & Utilities,0
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+ATM/BookMyShow/Paytm,Entertainment,1
+NEFT/IOCL/Paytm,Fuel,3
+NEFT/Misc Payment/PhonePe,Other,6
+ATM/Zomato/Google Pay,Food Delivery,2
+IMPS/Dominos/Paytm,Food Delivery,2
+UPI/Zomato/PhonePe,Food Delivery,2
+ATM/Netflix/Paytm,Entertainment,1
+ATM/Redbus/PhonePe,Travel,11
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+ATM/Tata Power/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Zomato/Paytm,Food Delivery,2
+IMPS/House Rent/PhonePe,Rent,8
+IMPS/MedPlus/Paytm,Medical,5
+POS/House Rent/Google Pay,Rent,8
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+UPI/Amazon/Google Pay,Shopping,10
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+IMPS/Netflix/PhonePe,Entertainment,1
+UPI/House Rent/PhonePe,Rent,8
+POS/IOCL/Google Pay,Fuel,3
+UPI/Ajio/PhonePe,Shopping,10
+IMPS/UPI to Rahul/PhonePe,Person Transfer,7
+NEFT/House Rent/PhonePe,Rent,8
+UPI/Adani Electricity/Paytm,Bills & Utilities,0
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/IRCTC/Paytm,Travel,11
+IMPS/Salary from Employer/PhonePe,Salary,9
+ATM/HPCL/Google Pay,Fuel,3
+IMPS/UPI to Rohan/Paytm,Person Transfer,7
+POS/Misc Payment/Paytm,Other,6
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+POS/Netmeds/Paytm,Medical,5
+IMPS/Adani Electricity/PhonePe,Bills & Utilities,0
+NEFT/Uber/Google Pay,Travel,11
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+POS/McDonalds/PhonePe,Food Delivery,2
+ATM/Redbus/PhonePe,Travel,11
+ATM/UPI to Priya/Paytm,Person Transfer,7
+IMPS/Hotstar/Google Pay,Entertainment,1
+IMPS/IRCTC/Google Pay,Travel,11
+POS/Big Bazaar/Paytm,Groceries,4
+POS/Myntra/Google Pay,Shopping,10
+IMPS/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+UPI/Uber/PhonePe,Travel,11
+ATM/BPCL/Paytm,Fuel,3
+IMPS/Adani Electricity/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+IMPS/Netmeds/Paytm,Medical,5
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+IMPS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Ola/Paytm,Travel,11
+UPI/Zomato/Google Pay,Food Delivery,2
+IMPS/House Rent/Google Pay,Rent,8
+ATM/Swiggy/Paytm,Food Delivery,2
+ATM/Amazon/Google Pay,Shopping,10
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/UPI to Amit/PhonePe,Person Transfer,7
+POS/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/Meesho/Paytm,Shopping,10
+POS/UPI to Rohan/PhonePe,Person Transfer,7
+NEFT/IRCTC/PhonePe,Travel,11
+AUTO-DEBIT/1mg/PhonePe,Medical,5
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+ATM/Salary from Employer/PhonePe,Salary,9
+UPI/More Supermarket/Paytm,Groceries,4
+ATM/More Supermarket/Google Pay,Groceries,4
+UPI/Swiggy/Paytm,Food Delivery,2
+UPI/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/Vodafone Idea/Google Pay,Bills & Utilities,0
+UPI/Meesho/PhonePe,Shopping,10
+ATM/Uber/Paytm,Travel,11
+IMPS/More Supermarket/PhonePe,Groceries,4
+ATM/Zomato/Google Pay,Food Delivery,2
+AUTO-DEBIT/UPI to Rahul/Paytm,Person Transfer,7
+UPI/Spotify/Paytm,Entertainment,1
+NEFT/Misc Payment/Paytm,Other,6
+UPI/House Rent/Paytm,Rent,8
+NEFT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+UPI/Amazon/Paytm,Shopping,10
+ATM/Ola/Google Pay,Travel,11
+POS/Flipkart/PhonePe,Shopping,10
+IMPS/Redbus/Google Pay,Travel,11
+ATM/Big Bazaar/Paytm,Groceries,4
+IMPS/House Rent/Paytm,Rent,8
+POS/Dominos/Paytm,Food Delivery,2
+NEFT/Misc Payment/Google Pay,Other,6
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+POS/House Rent/PhonePe,Rent,8
+ATM/House Rent/PhonePe,Rent,8
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Shell/Paytm,Fuel,3
+ATM/Meesho/Paytm,Shopping,10
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+POS/IRCTC/Google Pay,Travel,11
+POS/Redbus/Paytm,Travel,11
+NEFT/Airtel/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Ajio/PhonePe,Shopping,10
+POS/House Rent/Google Pay,Rent,8
+POS/Uber/Google Pay,Travel,11
+NEFT/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/Flipkart/Google Pay,Shopping,10
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+ATM/Redbus/Google Pay,Travel,11
+IMPS/Jio Fiber/Paytm,Bills & Utilities,0
+UPI/DMart/Google Pay,Groceries,4
+NEFT/BookMyShow/Paytm,Entertainment,1
+NEFT/Salary from Employer/PhonePe,Salary,9
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+UPI/House Rent/Google Pay,Rent,8
+NEFT/Swiggy/PhonePe,Food Delivery,2
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+IMPS/BookMyShow/Google Pay,Entertainment,1
+POS/HPCL/Google Pay,Fuel,3
+ATM/Netmeds/Google Pay,Medical,5
+ATM/Salary from Employer/PhonePe,Salary,9
+UPI/Zomato/Google Pay,Food Delivery,2
+IMPS/Hotstar/Paytm,Entertainment,1
+POS/More Supermarket/Google Pay,Groceries,4
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+UPI/Redbus/PhonePe,Travel,11
+NEFT/House Rent/Google Pay,Rent,8
+IMPS/DMart/Google Pay,Groceries,4
+NEFT/Redbus/PhonePe,Travel,11
+UPI/House Rent/PhonePe,Rent,8
+IMPS/UPI to Rahul/PhonePe,Person Transfer,7
+NEFT/McDonalds/Paytm,Food Delivery,2
+POS/Netmeds/Paytm,Medical,5
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/Redbus/PhonePe,Travel,11
+NEFT/Misc Payment/Paytm,Other,6
+POS/Salary from Employer/Google Pay,Salary,9
+POS/IOCL/Google Pay,Fuel,3
+ATM/IOCL/PhonePe,Fuel,3
+POS/IOCL/Google Pay,Fuel,3
+UPI/Netmeds/Google Pay,Medical,5
+AUTO-DEBIT/Adani Electricity/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/HPCL/Paytm,Fuel,3
+POS/Tata Power/Paytm,Bills & Utilities,0
+ATM/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/BPCL/Google Pay,Fuel,3
+POS/Netmeds/Paytm,Medical,5
+POS/Salary from Employer/Paytm,Salary,9
+UPI/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+POS/Salary from Employer/Google Pay,Salary,9
+POS/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/Big Bazaar/Google Pay,Groceries,4
+IMPS/Myntra/Paytm,Shopping,10
+UPI/MedPlus/PhonePe,Medical,5
+ATM/UPI to Amit/Google Pay,Person Transfer,7
+ATM/Shell/Google Pay,Fuel,3
+ATM/Reliance Fresh/PhonePe,Groceries,4
+NEFT/Spotify/Paytm,Entertainment,1
+UPI/IOCL/Google Pay,Fuel,3
+NEFT/Zomato/Paytm,Food Delivery,2
+AUTO-DEBIT/Flipkart/Google Pay,Shopping,10
+POS/Shell/PhonePe,Fuel,3
+POS/BookMyShow/Paytm,Entertainment,1
+IMPS/Shell/Paytm,Fuel,3
+AUTO-DEBIT/More Supermarket/PhonePe,Groceries,4
+AUTO-DEBIT/More Supermarket/Google Pay,Groceries,4
+POS/UPI to Priya/Google Pay,Person Transfer,7
+AUTO-DEBIT/UPI to Amit/Google Pay,Person Transfer,7
+ATM/Dominos/Paytm,Food Delivery,2
+NEFT/Misc Payment/PhonePe,Other,6
+POS/DMart/Google Pay,Groceries,4
+POS/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+UPI/Spotify/PhonePe,Entertainment,1
+NEFT/House Rent/PhonePe,Rent,8
+POS/Vodafone Idea/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/Netmeds/Paytm,Medical,5
+POS/House Rent/Paytm,Rent,8
+POS/Apollo Pharmacy/PhonePe,Medical,5
+UPI/UPI to Rohan/PhonePe,Person Transfer,7
+POS/Shell/PhonePe,Fuel,3
+AUTO-DEBIT/UPI to Amit/Paytm,Person Transfer,7
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+POS/Apollo Pharmacy/Google Pay,Medical,5
+UPI/IOCL/PhonePe,Fuel,3
+UPI/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/KFC/Google Pay,Food Delivery,2
+ATM/Netflix/Google Pay,Entertainment,1
+UPI/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+UPI/UPI to Priya/Paytm,Person Transfer,7
+IMPS/IRCTC/Paytm,Travel,11
+NEFT/Salary from Employer/PhonePe,Salary,9
+UPI/Redbus/PhonePe,Travel,11
+POS/House Rent/Google Pay,Rent,8
+NEFT/MedPlus/Google Pay,Medical,5
+ATM/More Supermarket/Google Pay,Groceries,4
+ATM/Salary from Employer/PhonePe,Salary,9
+UPI/Ola/PhonePe,Travel,11
+ATM/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/House Rent/Paytm,Rent,8
+UPI/House Rent/Google Pay,Rent,8
+NEFT/Spotify/PhonePe,Entertainment,1
+NEFT/Tata Power/Google Pay,Bills & Utilities,0
+ATM/HPCL/PhonePe,Fuel,3
+POS/BPCL/Google Pay,Fuel,3
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/Zomato/PhonePe,Food Delivery,2
+IMPS/Misc Payment/Paytm,Other,6
+IMPS/UPI to Rahul/Google Pay,Person Transfer,7
+UPI/Apollo Pharmacy/Google Pay,Medical,5
+NEFT/Netflix/PhonePe,Entertainment,1
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+POS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/UPI to Priya/Google Pay,Person Transfer,7
+ATM/Hotstar/Paytm,Entertainment,1
+POS/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+IMPS/Amazon/Google Pay,Shopping,10
+UPI/Jio Fiber/PhonePe,Bills & Utilities,0
+NEFT/BPCL/Google Pay,Fuel,3
+IMPS/Salary from Employer/Google Pay,Salary,9
+UPI/Netflix/PhonePe,Entertainment,1
+IMPS/Misc Payment/Paytm,Other,6
+POS/Airtel/PhonePe,Bills & Utilities,0
+NEFT/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Jio Fiber/PhonePe,Bills & Utilities,0
+POS/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/Redbus/PhonePe,Travel,11
+IMPS/More Supermarket/Google Pay,Groceries,4
+NEFT/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+UPI/McDonalds/PhonePe,Food Delivery,2
+POS/BPCL/Google Pay,Fuel,3
+IMPS/Zomato/Google Pay,Food Delivery,2
+AUTO-DEBIT/More Supermarket/PhonePe,Groceries,4
+POS/IOCL/Google Pay,Fuel,3
+ATM/House Rent/PhonePe,Rent,8
+NEFT/Netmeds/Google Pay,Medical,5
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+NEFT/Netmeds/PhonePe,Medical,5
+UPI/IOCL/PhonePe,Fuel,3
+POS/More Supermarket/Google Pay,Groceries,4
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+UPI/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+ATM/1mg/Paytm,Medical,5
+UPI/UPI to Priya/Paytm,Person Transfer,7
+ATM/Redbus/Paytm,Travel,11
+NEFT/Misc Payment/Paytm,Other,6
+UPI/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+UPI/MedPlus/Paytm,Medical,5
+UPI/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+IMPS/Salary from Employer/Paytm,Salary,9
+UPI/Ola/Paytm,Travel,11
+ATM/Flipkart/PhonePe,Shopping,10
+NEFT/Adani Electricity/Paytm,Bills & Utilities,0
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+ATM/House Rent/Google Pay,Rent,8
+IMPS/Ajio/PhonePe,Shopping,10
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+UPI/Ajio/PhonePe,Shopping,10
+NEFT/Big Bazaar/Google Pay,Groceries,4
+NEFT/IOCL/Paytm,Fuel,3
+POS/Dominos/Paytm,Food Delivery,2
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+POS/UPI to Rahul/Paytm,Person Transfer,7
+NEFT/Reliance Fresh/Paytm,Groceries,4
+POS/IOCL/Paytm,Fuel,3
+UPI/Meesho/Paytm,Shopping,10
+ATM/Netflix/Google Pay,Entertainment,1
+UPI/Swiggy/PhonePe,Food Delivery,2
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+IMPS/Adani Electricity/Paytm,Bills & Utilities,0
+POS/KFC/Google Pay,Food Delivery,2
+ATM/Myntra/Google Pay,Shopping,10
+UPI/UPI to Amit/Google Pay,Person Transfer,7
+ATM/DMart/PhonePe,Groceries,4
+IMPS/Salary from Employer/Paytm,Salary,9
+NEFT/Swiggy/Paytm,Food Delivery,2
+UPI/Netmeds/PhonePe,Medical,5
+NEFT/Jio Fiber/Paytm,Bills & Utilities,0
+POS/IOCL/PhonePe,Fuel,3
+POS/Meesho/Google Pay,Shopping,10
+NEFT/Swiggy/Google Pay,Food Delivery,2
+AUTO-DEBIT/Ola/Google Pay,Travel,11
+UPI/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/UPI to Priya/Paytm,Person Transfer,7
+NEFT/Hotstar/Google Pay,Entertainment,1
+NEFT/Flipkart/PhonePe,Shopping,10
+ATM/House Rent/Paytm,Rent,8
+NEFT/Shell/Paytm,Fuel,3
+UPI/1mg/PhonePe,Medical,5
+NEFT/Airtel/Paytm,Bills & Utilities,0
+IMPS/Airtel/Paytm,Bills & Utilities,0
+ATM/Salary from Employer/PhonePe,Salary,9
+POS/House Rent/PhonePe,Rent,8
+NEFT/1mg/PhonePe,Medical,5
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+IMPS/Misc Payment/Google Pay,Other,6
+POS/Netflix/PhonePe,Entertainment,1
+NEFT/Swiggy/Paytm,Food Delivery,2
+AUTO-DEBIT/BPCL/PhonePe,Fuel,3
+NEFT/House Rent/Paytm,Rent,8
+UPI/Reliance Fresh/Paytm,Groceries,4
+IMPS/Meesho/PhonePe,Shopping,10
+IMPS/House Rent/PhonePe,Rent,8
+ATM/BPCL/Paytm,Fuel,3
+POS/Faasos/PhonePe,Food Delivery,2
+UPI/1mg/Paytm,Medical,5
+POS/Swiggy/Paytm,Food Delivery,2
+IMPS/BookMyShow/Google Pay,Entertainment,1
+POS/Spotify/Google Pay,Entertainment,1
+NEFT/Meesho/Google Pay,Shopping,10
+IMPS/House Rent/PhonePe,Rent,8
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+AUTO-DEBIT/Flipkart/Google Pay,Shopping,10
+POS/Big Bazaar/Paytm,Groceries,4
+UPI/Uber/PhonePe,Travel,11
+NEFT/Spotify/PhonePe,Entertainment,1
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+AUTO-DEBIT/Flipkart/PhonePe,Shopping,10
+NEFT/Misc Payment/Google Pay,Other,6
+IMPS/Salary from Employer/Google Pay,Salary,9
+ATM/House Rent/Paytm,Rent,8
+POS/Salary from Employer/Google Pay,Salary,9
+NEFT/KFC/Paytm,Food Delivery,2
+NEFT/Ola/Google Pay,Travel,11
+POS/Hotstar/Google Pay,Entertainment,1
+NEFT/BookMyShow/Google Pay,Entertainment,1
+UPI/Redbus/Paytm,Travel,11
+UPI/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Jio Fiber/PhonePe,Bills & Utilities,0
+NEFT/Adani Electricity/Paytm,Bills & Utilities,0
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+NEFT/Misc Payment/PhonePe,Other,6
+IMPS/Ola/Paytm,Travel,11
+ATM/1mg/PhonePe,Medical,5
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+ATM/Faasos/Paytm,Food Delivery,2
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+ATM/Misc Payment/Paytm,Other,6
+ATM/Misc Payment/Paytm,Other,6
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/Airtel/Paytm,Bills & Utilities,0
+POS/IOCL/PhonePe,Fuel,3
+NEFT/Faasos/Google Pay,Food Delivery,2
+UPI/Hotstar/Google Pay,Entertainment,1
+POS/Spotify/PhonePe,Entertainment,1
+IMPS/Salary from Employer/Google Pay,Salary,9
+UPI/Ola/PhonePe,Travel,11
+AUTO-DEBIT/Zomato/Google Pay,Food Delivery,2
+AUTO-DEBIT/Myntra/Google Pay,Shopping,10
+POS/Spotify/Google Pay,Entertainment,1
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+IMPS/Ola/Google Pay,Travel,11
+IMPS/Misc Payment/Google Pay,Other,6
+POS/House Rent/PhonePe,Rent,8
+IMPS/Misc Payment/Paytm,Other,6
+POS/Myntra/Paytm,Shopping,10
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+POS/Amazon/PhonePe,Shopping,10
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Misc Payment/Google Pay,Other,6
+NEFT/KFC/PhonePe,Food Delivery,2
+UPI/Faasos/Paytm,Food Delivery,2
+UPI/McDonalds/Paytm,Food Delivery,2
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+NEFT/McDonalds/PhonePe,Food Delivery,2
+POS/Misc Payment/Google Pay,Other,6
+NEFT/Flipkart/PhonePe,Shopping,10
+ATM/Misc Payment/Paytm,Other,6
+POS/Shell/Google Pay,Fuel,3
+IMPS/Redbus/PhonePe,Travel,11
+IMPS/Apollo Pharmacy/Google Pay,Medical,5
+POS/McDonalds/Google Pay,Food Delivery,2
+ATM/Netflix/Google Pay,Entertainment,1
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+POS/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/1mg/Paytm,Medical,5
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+POS/UPI to Rohan/PhonePe,Person Transfer,7
+NEFT/Redbus/Google Pay,Travel,11
+NEFT/Faasos/Paytm,Food Delivery,2
+UPI/Jio Fiber/Paytm,Bills & Utilities,0
+NEFT/House Rent/Google Pay,Rent,8
+NEFT/Uber/Paytm,Travel,11
+AUTO-DEBIT/UPI to Priya/Paytm,Person Transfer,7
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+UPI/Spotify/PhonePe,Entertainment,1
+UPI/DMart/Paytm,Groceries,4
+NEFT/DMart/Paytm,Groceries,4
+NEFT/Misc Payment/PhonePe,Other,6
+UPI/IOCL/Google Pay,Fuel,3
+UPI/Misc Payment/Paytm,Other,6
+UPI/MedPlus/Google Pay,Medical,5
+POS/Flipkart/PhonePe,Shopping,10
+ATM/UPI to Rohan/Google Pay,Person Transfer,7
+IMPS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Jio Fiber/Paytm,Bills & Utilities,0
+ATM/House Rent/Paytm,Rent,8
+ATM/Myntra/Paytm,Shopping,10
+AUTO-DEBIT/BPCL/Google Pay,Fuel,3
+POS/Apollo Pharmacy/PhonePe,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+IMPS/Misc Payment/Paytm,Other,6
+POS/Spotify/Google Pay,Entertainment,1
+UPI/IRCTC/Paytm,Travel,11
+AUTO-DEBIT/Apollo Pharmacy/Paytm,Medical,5
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Amazon/PhonePe,Shopping,10
+UPI/Hotstar/PhonePe,Entertainment,1
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+NEFT/Spotify/PhonePe,Entertainment,1
+IMPS/Misc Payment/Google Pay,Other,6
+POS/IRCTC/Google Pay,Travel,11
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+POS/UPI to Amit/PhonePe,Person Transfer,7
+NEFT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/HPCL/Google Pay,Fuel,3
+IMPS/House Rent/Paytm,Rent,8
+POS/IOCL/Google Pay,Fuel,3
+ATM/Adani Electricity/Paytm,Bills & Utilities,0
+POS/BookMyShow/Google Pay,Entertainment,1
+IMPS/Misc Payment/PhonePe,Other,6
+ATM/Spotify/Paytm,Entertainment,1
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/House Rent/Google Pay,Rent,8
+NEFT/BookMyShow/Paytm,Entertainment,1
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+POS/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/IOCL/Google Pay,Fuel,3
+NEFT/House Rent/PhonePe,Rent,8
+IMPS/IOCL/PhonePe,Fuel,3
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+IMPS/HPCL/PhonePe,Fuel,3
+POS/Uber/PhonePe,Travel,11
+AUTO-DEBIT/More Supermarket/PhonePe,Groceries,4
+POS/House Rent/Paytm,Rent,8
+NEFT/Myntra/Paytm,Shopping,10
+ATM/Apollo Pharmacy/Google Pay,Medical,5
+NEFT/Misc Payment/Paytm,Other,6
+UPI/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/House Rent/Google Pay,Rent,8
+IMPS/Netflix/Paytm,Entertainment,1
+IMPS/DMart/Paytm,Groceries,4
+POS/Misc Payment/PhonePe,Other,6
+UPI/BookMyShow/Google Pay,Entertainment,1
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+POS/UPI to Rohan/Paytm,Person Transfer,7
+NEFT/1mg/PhonePe,Medical,5
+UPI/Redbus/PhonePe,Travel,11
+NEFT/DMart/Paytm,Groceries,4
+NEFT/KFC/Google Pay,Food Delivery,2
+ATM/DMart/PhonePe,Groceries,4
+NEFT/DMart/Google Pay,Groceries,4
+IMPS/DMart/PhonePe,Groceries,4
+AUTO-DEBIT/Vodafone Idea/PhonePe,Bills & Utilities,0
+IMPS/Dominos/Paytm,Food Delivery,2
+POS/McDonalds/Google Pay,Food Delivery,2
+POS/UPI to Rahul/Google Pay,Person Transfer,7
+POS/BPCL/Paytm,Fuel,3
+POS/KFC/Google Pay,Food Delivery,2
+IMPS/Swiggy/Google Pay,Food Delivery,2
+POS/Netflix/Paytm,Entertainment,1
+POS/Netmeds/Google Pay,Medical,5
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+UPI/Misc Payment/Google Pay,Other,6
+IMPS/Netmeds/PhonePe,Medical,5
+ATM/Hotstar/Paytm,Entertainment,1
+POS/MedPlus/Google Pay,Medical,5
+UPI/IRCTC/PhonePe,Travel,11
+NEFT/IRCTC/Google Pay,Travel,11
+IMPS/IRCTC/PhonePe,Travel,11
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+POS/Big Bazaar/Google Pay,Groceries,4
+ATM/MedPlus/Paytm,Medical,5
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+IMPS/Big Bazaar/PhonePe,Groceries,4
+UPI/Shell/Paytm,Fuel,3
+POS/Flipkart/Paytm,Shopping,10
+IMPS/Salary from Employer/Google Pay,Salary,9
+POS/Dominos/Paytm,Food Delivery,2
+UPI/IRCTC/Paytm,Travel,11
+IMPS/Salary from Employer/Paytm,Salary,9
+UPI/Netmeds/Paytm,Medical,5
+IMPS/Salary from Employer/Paytm,Salary,9
+IMPS/Misc Payment/PhonePe,Other,6
+ATM/Faasos/Paytm,Food Delivery,2
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/IOCL/PhonePe,Fuel,3
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+POS/Airtel/PhonePe,Bills & Utilities,0
+NEFT/McDonalds/Paytm,Food Delivery,2
+IMPS/Salary from Employer/Google Pay,Salary,9
+POS/UPI to Rohan/Paytm,Person Transfer,7
+NEFT/Salary from Employer/Paytm,Salary,9
+IMPS/Big Bazaar/Google Pay,Groceries,4
+IMPS/Netflix/Paytm,Entertainment,1
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/KFC/Google Pay,Food Delivery,2
+ATM/Dominos/Paytm,Food Delivery,2
+POS/House Rent/Paytm,Rent,8
+AUTO-DEBIT/IOCL/Google Pay,Fuel,3
+UPI/BookMyShow/Paytm,Entertainment,1
+POS/UPI to Neha/PhonePe,Person Transfer,7
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+ATM/IRCTC/PhonePe,Travel,11
+AUTO-DEBIT/1mg/PhonePe,Medical,5
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+POS/DMart/Paytm,Groceries,4
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+NEFT/Spotify/PhonePe,Entertainment,1
+POS/HPCL/Google Pay,Fuel,3
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+IMPS/Salary from Employer/Google Pay,Salary,9
+IMPS/Meesho/Paytm,Shopping,10
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+UPI/Amazon/PhonePe,Shopping,10
+IMPS/Shell/Paytm,Fuel,3
+ATM/Misc Payment/Google Pay,Other,6
+UPI/HPCL/Paytm,Fuel,3
+AUTO-DEBIT/Netflix/Paytm,Entertainment,1
+POS/Uber/PhonePe,Travel,11
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Hotstar/PhonePe,Entertainment,1
+ATM/Salary from Employer/Paytm,Salary,9
+NEFT/MedPlus/Paytm,Medical,5
+ATM/Big Bazaar/Paytm,Groceries,4
+UPI/KFC/PhonePe,Food Delivery,2
+IMPS/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+ATM/Misc Payment/Google Pay,Other,6
+ATM/1mg/Paytm,Medical,5
+AUTO-DEBIT/UPI to Rohan/Paytm,Person Transfer,7
+ATM/House Rent/Paytm,Rent,8
+UPI/IRCTC/Google Pay,Travel,11
+NEFT/Misc Payment/PhonePe,Other,6
+NEFT/Salary from Employer/Google Pay,Salary,9
+ATM/Misc Payment/PhonePe,Other,6
+UPI/Amazon/Google Pay,Shopping,10
+POS/Salary from Employer/Paytm,Salary,9
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/Misc Payment/Google Pay,Other,6
+ATM/Amazon/Paytm,Shopping,10
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+NEFT/Hotstar/PhonePe,Entertainment,1
+UPI/More Supermarket/PhonePe,Groceries,4
+IMPS/House Rent/Google Pay,Rent,8
+POS/Ola/Google Pay,Travel,11
+NEFT/Airtel/PhonePe,Bills & Utilities,0
+NEFT/IOCL/Paytm,Fuel,3
+POS/BookMyShow/Paytm,Entertainment,1
+NEFT/Netflix/Google Pay,Entertainment,1
+ATM/House Rent/Google Pay,Rent,8
+ATM/Dominos/Paytm,Food Delivery,2
+POS/Apollo Pharmacy/Google Pay,Medical,5
+UPI/KFC/Google Pay,Food Delivery,2
+AUTO-DEBIT/More Supermarket/Paytm,Groceries,4
+NEFT/UPI to Rohan/Google Pay,Person Transfer,7
+POS/Spotify/PhonePe,Entertainment,1
+UPI/MedPlus/PhonePe,Medical,5
+UPI/Misc Payment/Paytm,Other,6
+NEFT/Salary from Employer/Paytm,Salary,9
+NEFT/1mg/PhonePe,Medical,5
+POS/Misc Payment/PhonePe,Other,6
+IMPS/Vodafone Idea/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Meesho/PhonePe,Shopping,10
+POS/More Supermarket/Google Pay,Groceries,4
+UPI/House Rent/Paytm,Rent,8
+ATM/Uber/PhonePe,Travel,11
+ATM/MedPlus/Paytm,Medical,5
+NEFT/UPI to Amit/Paytm,Person Transfer,7
+AUTO-DEBIT/Tata Power/Paytm,Bills & Utilities,0
+IMPS/Amazon/Google Pay,Shopping,10
+NEFT/BPCL/Paytm,Fuel,3
+POS/DMart/Google Pay,Groceries,4
+ATM/IOCL/Paytm,Fuel,3
+NEFT/DMart/Paytm,Groceries,4
+AUTO-DEBIT/Shell/Google Pay,Fuel,3
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/Adani Electricity/Paytm,Bills & Utilities,0
+UPI/Misc Payment/Google Pay,Other,6
+NEFT/Swiggy/Google Pay,Food Delivery,2
+POS/Myntra/Google Pay,Shopping,10
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+NEFT/House Rent/Paytm,Rent,8
+IMPS/Redbus/PhonePe,Travel,11
+IMPS/Hotstar/Google Pay,Entertainment,1
+IMPS/McDonalds/PhonePe,Food Delivery,2
+POS/Shell/PhonePe,Fuel,3
+ATM/Spotify/Paytm,Entertainment,1
+NEFT/More Supermarket/Paytm,Groceries,4
+UPI/House Rent/Google Pay,Rent,8
+IMPS/BookMyShow/PhonePe,Entertainment,1
+UPI/1mg/Google Pay,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+POS/House Rent/PhonePe,Rent,8
+ATM/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/DMart/PhonePe,Groceries,4
+POS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+POS/Reliance Fresh/PhonePe,Groceries,4
+ATM/Swiggy/Google Pay,Food Delivery,2
+POS/UPI to Rahul/Google Pay,Person Transfer,7
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+POS/BPCL/Paytm,Fuel,3
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+UPI/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Reliance Fresh/Google Pay,Groceries,4
+ATM/DMart/Google Pay,Groceries,4
+IMPS/Swiggy/Paytm,Food Delivery,2
+NEFT/Netflix/PhonePe,Entertainment,1
+POS/IOCL/Google Pay,Fuel,3
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/BookMyShow/Paytm,Entertainment,1
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+NEFT/Redbus/Paytm,Travel,11
+NEFT/Netmeds/Paytm,Medical,5
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Uber/Google Pay,Travel,11
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/Salary from Employer/PhonePe,Salary,9
+NEFT/UPI to Priya/Google Pay,Person Transfer,7
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Netmeds/PhonePe,Medical,5
+AUTO-DEBIT/Dominos/Paytm,Food Delivery,2
+NEFT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Hotstar/PhonePe,Entertainment,1
+ATM/DMart/Google Pay,Groceries,4
+UPI/HPCL/PhonePe,Fuel,3
+ATM/Zomato/PhonePe,Food Delivery,2
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/UPI to Rohan/PhonePe,Person Transfer,7
+ATM/House Rent/Paytm,Rent,8
+UPI/Myntra/Google Pay,Shopping,10
+ATM/Jio Fiber/Paytm,Bills & Utilities,0
+POS/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Myntra/PhonePe,Shopping,10
+POS/Big Bazaar/Google Pay,Groceries,4
+POS/Spotify/Google Pay,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Adani Electricity/Paytm,Bills & Utilities,0
+POS/IOCL/PhonePe,Fuel,3
+POS/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Myntra/PhonePe,Shopping,10
+UPI/Swiggy/Google Pay,Food Delivery,2
+IMPS/Redbus/Paytm,Travel,11
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+ATM/Dominos/Google Pay,Food Delivery,2
+UPI/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Swiggy/Google Pay,Food Delivery,2
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Hotstar/PhonePe,Entertainment,1
+POS/HPCL/Paytm,Fuel,3
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+NEFT/House Rent/PhonePe,Rent,8
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/House Rent/PhonePe,Rent,8
+UPI/Meesho/Paytm,Shopping,10
+POS/Shell/Google Pay,Fuel,3
+NEFT/UPI to Rahul/Paytm,Person Transfer,7
+POS/Shell/PhonePe,Fuel,3
+IMPS/Ajio/Paytm,Shopping,10
+UPI/Hotstar/Paytm,Entertainment,1
+NEFT/Spotify/Google Pay,Entertainment,1
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/Hotstar/PhonePe,Entertainment,1
+UPI/IRCTC/PhonePe,Travel,11
+ATM/Spotify/Paytm,Entertainment,1
+NEFT/Zomato/PhonePe,Food Delivery,2
+UPI/Meesho/PhonePe,Shopping,10
+IMPS/Adani Electricity/Google Pay,Bills & Utilities,0
+POS/Amazon/PhonePe,Shopping,10
+POS/Airtel/Paytm,Bills & Utilities,0
+NEFT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Airtel/Google Pay,Bills & Utilities,0
+POS/Uber/Paytm,Travel,11
+IMPS/BPCL/Google Pay,Fuel,3
+IMPS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Spotify/Google Pay,Entertainment,1
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+NEFT/Amazon/PhonePe,Shopping,10
+POS/House Rent/Paytm,Rent,8
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+NEFT/Ajio/PhonePe,Shopping,10
+POS/1mg/Paytm,Medical,5
+NEFT/Big Bazaar/Paytm,Groceries,4
+ATM/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+ATM/Vodafone Idea/PhonePe,Bills & Utilities,0
+POS/BPCL/PhonePe,Fuel,3
+ATM/UPI to Priya/Paytm,Person Transfer,7
+ATM/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/Myntra/PhonePe,Shopping,10
+ATM/Dominos/PhonePe,Food Delivery,2
+AUTO-DEBIT/Jio Fiber/PhonePe,Bills & Utilities,0
+UPI/Redbus/Paytm,Travel,11
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+POS/Shell/Google Pay,Fuel,3
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+NEFT/Flipkart/Google Pay,Shopping,10
+UPI/BPCL/Google Pay,Fuel,3
+AUTO-DEBIT/KFC/PhonePe,Food Delivery,2
+NEFT/Shell/Google Pay,Fuel,3
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+POS/UPI to Amit/PhonePe,Person Transfer,7
+ATM/Salary from Employer/Google Pay,Salary,9
+NEFT/Amazon/PhonePe,Shopping,10
+IMPS/Uber/Google Pay,Travel,11
+UPI/Netmeds/Google Pay,Medical,5
+IMPS/Spotify/PhonePe,Entertainment,1
+NEFT/Meesho/PhonePe,Shopping,10
+UPI/Hotstar/Google Pay,Entertainment,1
+ATM/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/BPCL/Google Pay,Fuel,3
+UPI/BookMyShow/Google Pay,Entertainment,1
+POS/KFC/Google Pay,Food Delivery,2
+NEFT/Flipkart/Paytm,Shopping,10
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+ATM/KFC/Paytm,Food Delivery,2
+ATM/Misc Payment/PhonePe,Other,6
+POS/Meesho/Google Pay,Shopping,10
+UPI/1mg/Paytm,Medical,5
+POS/IOCL/Google Pay,Fuel,3
+UPI/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/McDonalds/Google Pay,Food Delivery,2
+IMPS/UPI to Neha/PhonePe,Person Transfer,7
+POS/House Rent/PhonePe,Rent,8
+POS/House Rent/PhonePe,Rent,8
+POS/More Supermarket/PhonePe,Groceries,4
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+UPI/House Rent/Paytm,Rent,8
+UPI/MedPlus/Paytm,Medical,5
+IMPS/Meesho/Paytm,Shopping,10
+UPI/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+AUTO-DEBIT/UPI to Amit/Google Pay,Person Transfer,7
+ATM/UPI to Rohan/PhonePe,Person Transfer,7
+AUTO-DEBIT/DMart/Paytm,Groceries,4
+IMPS/Big Bazaar/Paytm,Groceries,4
+UPI/MedPlus/Paytm,Medical,5
+ATM/Reliance Fresh/Paytm,Groceries,4
+UPI/Salary from Employer/Paytm,Salary,9
+POS/1mg/Paytm,Medical,5
+AUTO-DEBIT/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+IMPS/Swiggy/PhonePe,Food Delivery,2
+ATM/More Supermarket/PhonePe,Groceries,4
+NEFT/UPI to Neha/Google Pay,Person Transfer,7
+ATM/Vodafone Idea/PhonePe,Bills & Utilities,0
+POS/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/MedPlus/PhonePe,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+UPI/Amazon/Google Pay,Shopping,10
+POS/Misc Payment/Google Pay,Other,6
+ATM/Myntra/Paytm,Shopping,10
+NEFT/More Supermarket/PhonePe,Groceries,4
+NEFT/BookMyShow/PhonePe,Entertainment,1
+POS/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/Netflix/Paytm,Entertainment,1
+ATM/Netmeds/Google Pay,Medical,5
+NEFT/Shell/Google Pay,Fuel,3
+IMPS/Salary from Employer/Paytm,Salary,9
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+AUTO-DEBIT/McDonalds/Paytm,Food Delivery,2
+POS/Zomato/Paytm,Food Delivery,2
+ATM/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+IMPS/Spotify/Paytm,Entertainment,1
+IMPS/Ajio/PhonePe,Shopping,10
+POS/Apollo Pharmacy/Google Pay,Medical,5
+NEFT/Redbus/Paytm,Travel,11
+AUTO-DEBIT/UPI to Neha/Paytm,Person Transfer,7
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Amazon/Paytm,Shopping,10
+AUTO-DEBIT/Netflix/Paytm,Entertainment,1
+POS/UPI to Amit/Paytm,Person Transfer,7
+IMPS/Redbus/PhonePe,Travel,11
+POS/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+UPI/Hotstar/Google Pay,Entertainment,1
+NEFT/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/Meesho/PhonePe,Shopping,10
+NEFT/1mg/Google Pay,Medical,5
+ATM/Airtel/PhonePe,Bills & Utilities,0
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/1mg/PhonePe,Medical,5
+UPI/Misc Payment/Google Pay,Other,6
+NEFT/More Supermarket/PhonePe,Groceries,4
+IMPS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+IMPS/McDonalds/PhonePe,Food Delivery,2
+IMPS/Misc Payment/PhonePe,Other,6
+IMPS/Reliance Fresh/Paytm,Groceries,4
+NEFT/Netflix/Google Pay,Entertainment,1
+ATM/HPCL/Paytm,Fuel,3
+UPI/Misc Payment/Paytm,Other,6
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+ATM/Apollo Pharmacy/Google Pay,Medical,5
+UPI/Ola/Google Pay,Travel,11
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Hotstar/Google Pay,Entertainment,1
+IMPS/McDonalds/Google Pay,Food Delivery,2
+IMPS/Misc Payment/Paytm,Other,6
+POS/Spotify/Paytm,Entertainment,1
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+NEFT/Big Bazaar/Paytm,Groceries,4
+ATM/IRCTC/Paytm,Travel,11
+IMPS/Apollo Pharmacy/Google Pay,Medical,5
+UPI/Salary from Employer/Google Pay,Salary,9
+IMPS/Salary from Employer/Google Pay,Salary,9
+ATM/McDonalds/Paytm,Food Delivery,2
+IMPS/Hotstar/PhonePe,Entertainment,1
+NEFT/DMart/Google Pay,Groceries,4
+IMPS/Netflix/PhonePe,Entertainment,1
+IMPS/Swiggy/Google Pay,Food Delivery,2
+AUTO-DEBIT/Hotstar/PhonePe,Entertainment,1
+IMPS/McDonalds/Google Pay,Food Delivery,2
+POS/Big Bazaar/Paytm,Groceries,4
+UPI/Zomato/Google Pay,Food Delivery,2
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+POS/Spotify/Google Pay,Entertainment,1
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+UPI/Meesho/PhonePe,Shopping,10
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+NEFT/BookMyShow/Google Pay,Entertainment,1
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+POS/House Rent/PhonePe,Rent,8
+NEFT/Big Bazaar/Paytm,Groceries,4
+UPI/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/Uber/Paytm,Travel,11
+POS/House Rent/Paytm,Rent,8
+ATM/Tata Power/PhonePe,Bills & Utilities,0
+POS/UPI to Neha/Paytm,Person Transfer,7
+POS/Netmeds/PhonePe,Medical,5
+ATM/BookMyShow/PhonePe,Entertainment,1
+UPI/Shell/Paytm,Fuel,3
+ATM/Flipkart/Paytm,Shopping,10
+UPI/McDonalds/PhonePe,Food Delivery,2
+ATM/UPI to Rohan/PhonePe,Person Transfer,7
+IMPS/BookMyShow/Paytm,Entertainment,1
+NEFT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/IRCTC/PhonePe,Travel,11
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/Jio Fiber/PhonePe,Bills & Utilities,0
+UPI/Salary from Employer/PhonePe,Salary,9
+ATM/Redbus/PhonePe,Travel,11
+UPI/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+IMPS/More Supermarket/PhonePe,Groceries,4
+ATM/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/HPCL/PhonePe,Fuel,3
+ATM/HPCL/PhonePe,Fuel,3
+ATM/House Rent/Google Pay,Rent,8
+IMPS/Ajio/PhonePe,Shopping,10
+ATM/IOCL/Paytm,Fuel,3
+IMPS/Misc Payment/Paytm,Other,6
+IMPS/Myntra/PhonePe,Shopping,10
+POS/House Rent/PhonePe,Rent,8
+ATM/KFC/Google Pay,Food Delivery,2
+AUTO-DEBIT/1mg/Paytm,Medical,5
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/1mg/Google Pay,Medical,5
+IMPS/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/UPI to Neha/PhonePe,Person Transfer,7
+AUTO-DEBIT/Adani Electricity/Google Pay,Bills & Utilities,0
+NEFT/Jio Fiber/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+IMPS/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+IMPS/Netmeds/Paytm,Medical,5
+NEFT/IOCL/Google Pay,Fuel,3
+NEFT/DMart/Google Pay,Groceries,4
+NEFT/Big Bazaar/Paytm,Groceries,4
+UPI/Netflix/PhonePe,Entertainment,1
+ATM/Reliance Fresh/Paytm,Groceries,4
+NEFT/Netflix/Paytm,Entertainment,1
+ATM/UPI to Amit/PhonePe,Person Transfer,7
+UPI/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+ATM/Misc Payment/Google Pay,Other,6
+UPI/House Rent/Google Pay,Rent,8
+POS/Hotstar/Paytm,Entertainment,1
+NEFT/IOCL/Google Pay,Fuel,3
+AUTO-DEBIT/Vodafone Idea/Google Pay,Bills & Utilities,0
+POS/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/McDonalds/Google Pay,Food Delivery,2
+POS/House Rent/Paytm,Rent,8
+NEFT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/HPCL/PhonePe,Fuel,3
+NEFT/Uber/PhonePe,Travel,11
+IMPS/Uber/PhonePe,Travel,11
+UPI/Uber/PhonePe,Travel,11
+UPI/Tata Power/Google Pay,Bills & Utilities,0
+UPI/HPCL/PhonePe,Fuel,3
+IMPS/UPI to Rahul/Paytm,Person Transfer,7
+POS/More Supermarket/PhonePe,Groceries,4
+NEFT/House Rent/Paytm,Rent,8
+UPI/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+POS/Salary from Employer/Paytm,Salary,9
+POS/Flipkart/Google Pay,Shopping,10
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+AUTO-DEBIT/Ola/Paytm,Travel,11
+ATM/House Rent/PhonePe,Rent,8
+IMPS/Adani Electricity/Paytm,Bills & Utilities,0
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+ATM/House Rent/Google Pay,Rent,8
+POS/Meesho/PhonePe,Shopping,10
+NEFT/House Rent/Paytm,Rent,8
+NEFT/McDonalds/Paytm,Food Delivery,2
+NEFT/Meesho/PhonePe,Shopping,10
+POS/Netflix/PhonePe,Entertainment,1
+POS/IOCL/Paytm,Fuel,3
+UPI/Netflix/Paytm,Entertainment,1
+POS/Netflix/Paytm,Entertainment,1
+IMPS/House Rent/Google Pay,Rent,8
+UPI/Dominos/Paytm,Food Delivery,2
+ATM/Ajio/Paytm,Shopping,10
+NEFT/Salary from Employer/Google Pay,Salary,9
+POS/BPCL/Google Pay,Fuel,3
+IMPS/Airtel/Google Pay,Bills & Utilities,0
+POS/Uber/Paytm,Travel,11
+IMPS/IRCTC/PhonePe,Travel,11
+NEFT/Hotstar/Paytm,Entertainment,1
+UPI/BookMyShow/Paytm,Entertainment,1
+POS/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Airtel/Paytm,Bills & Utilities,0
+POS/BPCL/PhonePe,Fuel,3
+ATM/Apollo Pharmacy/Paytm,Medical,5
+IMPS/Adani Electricity/Google Pay,Bills & Utilities,0
+UPI/MedPlus/Paytm,Medical,5
+IMPS/Ajio/Google Pay,Shopping,10
+POS/Uber/Paytm,Travel,11
+AUTO-DEBIT/Ola/Paytm,Travel,11
+ATM/Meesho/Paytm,Shopping,10
+UPI/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/Salary from Employer/PhonePe,Salary,9
+POS/Zomato/Paytm,Food Delivery,2
+UPI/Netmeds/Paytm,Medical,5
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+IMPS/House Rent/Google Pay,Rent,8
+POS/Misc Payment/PhonePe,Other,6
+ATM/Myntra/PhonePe,Shopping,10
+NEFT/Spotify/Google Pay,Entertainment,1
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+IMPS/Big Bazaar/Google Pay,Groceries,4
+UPI/BPCL/Paytm,Fuel,3
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+ATM/DMart/Paytm,Groceries,4
+IMPS/Meesho/PhonePe,Shopping,10
+ATM/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+IMPS/Big Bazaar/PhonePe,Groceries,4
+POS/Salary from Employer/Google Pay,Salary,9
+UPI/Shell/Paytm,Fuel,3
+AUTO-DEBIT/Uber/Paytm,Travel,11
+NEFT/Salary from Employer/PhonePe,Salary,9
+NEFT/IOCL/Paytm,Fuel,3
+UPI/Zomato/Paytm,Food Delivery,2
+ATM/MedPlus/Google Pay,Medical,5
+POS/Redbus/Paytm,Travel,11
+UPI/Uber/Paytm,Travel,11
+POS/House Rent/Paytm,Rent,8
+IMPS/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+UPI/Salary from Employer/PhonePe,Salary,9
+UPI/Uber/PhonePe,Travel,11
+NEFT/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+ATM/Misc Payment/Paytm,Other,6
+POS/Spotify/Google Pay,Entertainment,1
+IMPS/IRCTC/Paytm,Travel,11
+IMPS/Ola/Google Pay,Travel,11
+UPI/UPI to Amit/Paytm,Person Transfer,7
+ATM/Ola/Paytm,Travel,11
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+IMPS/More Supermarket/Paytm,Groceries,4
+POS/Myntra/Paytm,Shopping,10
+IMPS/Salary from Employer/PhonePe,Salary,9
+IMPS/UPI to Rohan/Paytm,Person Transfer,7
+ATM/Reliance Fresh/PhonePe,Groceries,4
+NEFT/BookMyShow/Google Pay,Entertainment,1
+POS/Zomato/Paytm,Food Delivery,2
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/KFC/Paytm,Food Delivery,2
+NEFT/Salary from Employer/PhonePe,Salary,9
+POS/Jio Fiber/Google Pay,Bills & Utilities,0
+ATM/More Supermarket/Paytm,Groceries,4
+NEFT/1mg/PhonePe,Medical,5
+ATM/Netflix/PhonePe,Entertainment,1
+ATM/BookMyShow/Paytm,Entertainment,1
+POS/Salary from Employer/Google Pay,Salary,9
+ATM/House Rent/Google Pay,Rent,8
+ATM/Salary from Employer/Paytm,Salary,9
+POS/Faasos/Google Pay,Food Delivery,2
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+POS/House Rent/Google Pay,Rent,8
+NEFT/Uber/Paytm,Travel,11
+ATM/Misc Payment/Google Pay,Other,6
+ATM/BPCL/Google Pay,Fuel,3
+NEFT/Shell/Paytm,Fuel,3
+NEFT/Tata Power/Google Pay,Bills & Utilities,0
+POS/Netflix/PhonePe,Entertainment,1
+POS/Airtel/Google Pay,Bills & Utilities,0
+UPI/Shell/Google Pay,Fuel,3
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/Shell/PhonePe,Fuel,3
+ATM/More Supermarket/Google Pay,Groceries,4
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+IMPS/Zomato/Google Pay,Food Delivery,2
+POS/Myntra/Google Pay,Shopping,10
+ATM/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Jio Fiber/PhonePe,Bills & Utilities,0
+UPI/Netmeds/Google Pay,Medical,5
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+AUTO-DEBIT/1mg/Paytm,Medical,5
+IMPS/Netmeds/Google Pay,Medical,5
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Faasos/Google Pay,Food Delivery,2
+IMPS/Shell/Google Pay,Fuel,3
+UPI/Ola/PhonePe,Travel,11
+ATM/Misc Payment/Paytm,Other,6
+UPI/Shell/PhonePe,Fuel,3
+NEFT/BPCL/Google Pay,Fuel,3
+NEFT/Meesho/PhonePe,Shopping,10
+UPI/House Rent/Paytm,Rent,8
+AUTO-DEBIT/IOCL/Google Pay,Fuel,3
+NEFT/Big Bazaar/Google Pay,Groceries,4
+IMPS/House Rent/PhonePe,Rent,8
+NEFT/Swiggy/PhonePe,Food Delivery,2
+NEFT/Amazon/Paytm,Shopping,10
+NEFT/More Supermarket/Google Pay,Groceries,4
+IMPS/BPCL/PhonePe,Fuel,3
+ATM/Netflix/Paytm,Entertainment,1
+NEFT/Misc Payment/Google Pay,Other,6
+IMPS/Netflix/PhonePe,Entertainment,1
+NEFT/Ajio/Paytm,Shopping,10
+NEFT/Misc Payment/Paytm,Other,6
+POS/Salary from Employer/Google Pay,Salary,9
+NEFT/Hotstar/Google Pay,Entertainment,1
+IMPS/Adani Electricity/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+NEFT/HPCL/PhonePe,Fuel,3
+UPI/Adani Electricity/Paytm,Bills & Utilities,0
+ATM/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+POS/UPI to Neha/Paytm,Person Transfer,7
+IMPS/House Rent/PhonePe,Rent,8
+IMPS/Swiggy/Google Pay,Food Delivery,2
+POS/More Supermarket/Google Pay,Groceries,4
+UPI/Amazon/Paytm,Shopping,10
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/Misc Payment/PhonePe,Other,6
+ATM/Netflix/Google Pay,Entertainment,1
+POS/HPCL/Google Pay,Fuel,3
+NEFT/Ola/PhonePe,Travel,11
+IMPS/IOCL/Google Pay,Fuel,3
+ATM/Ajio/Google Pay,Shopping,10
+ATM/Misc Payment/Paytm,Other,6
+NEFT/Redbus/PhonePe,Travel,11
+POS/BPCL/PhonePe,Fuel,3
+POS/McDonalds/Google Pay,Food Delivery,2
+ATM/Hotstar/PhonePe,Entertainment,1
+ATM/Reliance Fresh/Paytm,Groceries,4
+NEFT/IRCTC/Paytm,Travel,11
+UPI/HPCL/Paytm,Fuel,3
+NEFT/Dominos/PhonePe,Food Delivery,2
+ATM/Misc Payment/Google Pay,Other,6
+UPI/Reliance Fresh/Paytm,Groceries,4
+ATM/Netflix/Paytm,Entertainment,1
+ATM/Reliance Fresh/Paytm,Groceries,4
+ATM/Zomato/Google Pay,Food Delivery,2
+UPI/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+ATM/DMart/Paytm,Groceries,4
+UPI/More Supermarket/Google Pay,Groceries,4
+NEFT/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Shell/Google Pay,Fuel,3
+IMPS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+POS/Swiggy/PhonePe,Food Delivery,2
+NEFT/Airtel/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+UPI/IRCTC/PhonePe,Travel,11
+IMPS/Ola/Google Pay,Travel,11
+UPI/1mg/Paytm,Medical,5
+UPI/Adani Electricity/Google Pay,Bills & Utilities,0
+ATM/Misc Payment/Paytm,Other,6
+POS/KFC/Google Pay,Food Delivery,2
+AUTO-DEBIT/UPI to Neha/Google Pay,Person Transfer,7
+NEFT/Apollo Pharmacy/Paytm,Medical,5
+UPI/Misc Payment/Paytm,Other,6
+POS/Meesho/Paytm,Shopping,10
+NEFT/Shell/Google Pay,Fuel,3
+NEFT/Meesho/Paytm,Shopping,10
+AUTO-DEBIT/Shell/Google Pay,Fuel,3
+POS/Jio Fiber/PhonePe,Bills & Utilities,0
+POS/Amazon/PhonePe,Shopping,10
+ATM/Salary from Employer/Google Pay,Salary,9
+ATM/Misc Payment/PhonePe,Other,6
+NEFT/Meesho/Paytm,Shopping,10
+IMPS/Misc Payment/Paytm,Other,6
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Meesho/Paytm,Shopping,10
+AUTO-DEBIT/BookMyShow/Paytm,Entertainment,1
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/IOCL/Paytm,Fuel,3
+UPI/DMart/Paytm,Groceries,4
+AUTO-DEBIT/Airtel/Paytm,Bills & Utilities,0
+ATM/HPCL/Paytm,Fuel,3
+POS/House Rent/Paytm,Rent,8
+ATM/House Rent/Google Pay,Rent,8
+ATM/MedPlus/PhonePe,Medical,5
+POS/Reliance Fresh/Paytm,Groceries,4
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+NEFT/HPCL/Paytm,Fuel,3
+NEFT/Apollo Pharmacy/Paytm,Medical,5
+UPI/Vodafone Idea/PhonePe,Bills & Utilities,0
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+IMPS/House Rent/Paytm,Rent,8
+POS/BPCL/PhonePe,Fuel,3
+NEFT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/UPI to Amit/PhonePe,Person Transfer,7
+IMPS/Spotify/Paytm,Entertainment,1
+IMPS/Shell/PhonePe,Fuel,3
+UPI/Ola/Paytm,Travel,11
+NEFT/1mg/PhonePe,Medical,5
+UPI/UPI to Rahul/Google Pay,Person Transfer,7
+NEFT/Swiggy/Paytm,Food Delivery,2
+POS/UPI to Amit/Paytm,Person Transfer,7
+ATM/Salary from Employer/Google Pay,Salary,9
+ATM/DMart/Google Pay,Groceries,4
+UPI/Jio Fiber/Paytm,Bills & Utilities,0
+NEFT/Salary from Employer/PhonePe,Salary,9
+UPI/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+IMPS/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/Uber/PhonePe,Travel,11
+UPI/Ajio/Google Pay,Shopping,10
+IMPS/DMart/PhonePe,Groceries,4
+AUTO-DEBIT/Spotify/Paytm,Entertainment,1
+ATM/Swiggy/PhonePe,Food Delivery,2
+NEFT/DMart/PhonePe,Groceries,4
+NEFT/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Netmeds/PhonePe,Medical,5
+AUTO-DEBIT/Uber/PhonePe,Travel,11
+ATM/Misc Payment/Paytm,Other,6
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/McDonalds/Paytm,Food Delivery,2
+ATM/IOCL/PhonePe,Fuel,3
+ATM/House Rent/Paytm,Rent,8
+UPI/House Rent/Paytm,Rent,8
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+IMPS/UPI to Rahul/Google Pay,Person Transfer,7
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/More Supermarket/Paytm,Groceries,4
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Flipkart/PhonePe,Shopping,10
+POS/House Rent/Paytm,Rent,8
+NEFT/Apollo Pharmacy/Paytm,Medical,5
+IMPS/Swiggy/PhonePe,Food Delivery,2
+NEFT/Faasos/PhonePe,Food Delivery,2
+UPI/More Supermarket/Paytm,Groceries,4
+IMPS/IOCL/Google Pay,Fuel,3
+UPI/Redbus/Google Pay,Travel,11
+IMPS/Myntra/Paytm,Shopping,10
+NEFT/Hotstar/PhonePe,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/Misc Payment/Paytm,Other,6
+POS/McDonalds/PhonePe,Food Delivery,2
+IMPS/DMart/PhonePe,Groceries,4
+POS/Amazon/Paytm,Shopping,10
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+ATM/Salary from Employer/PhonePe,Salary,9
+IMPS/Salary from Employer/Paytm,Salary,9
+POS/UPI to Neha/PhonePe,Person Transfer,7
+NEFT/House Rent/Google Pay,Rent,8
+NEFT/Shell/PhonePe,Fuel,3
+ATM/Ajio/Google Pay,Shopping,10
+UPI/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Netmeds/Paytm,Medical,5
+UPI/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Myntra/Google Pay,Shopping,10
+ATM/Misc Payment/Google Pay,Other,6
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+ATM/MedPlus/Google Pay,Medical,5
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+ATM/Jio Fiber/Paytm,Bills & Utilities,0
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+POS/Reliance Fresh/Paytm,Groceries,4
+POS/UPI to Rohan/PhonePe,Person Transfer,7
+AUTO-DEBIT/Netmeds/Paytm,Medical,5
+UPI/HPCL/Google Pay,Fuel,3
+ATM/Amazon/Google Pay,Shopping,10
+UPI/House Rent/Google Pay,Rent,8
+ATM/Misc Payment/PhonePe,Other,6
+IMPS/Misc Payment/PhonePe,Other,6
+UPI/More Supermarket/Paytm,Groceries,4
+IMPS/Ajio/Paytm,Shopping,10
+UPI/MedPlus/Paytm,Medical,5
+NEFT/House Rent/Paytm,Rent,8
+ATM/Salary from Employer/Google Pay,Salary,9
+POS/Salary from Employer/PhonePe,Salary,9
+IMPS/Salary from Employer/Google Pay,Salary,9
+IMPS/Misc Payment/Paytm,Other,6
+NEFT/Tata Power/Google Pay,Bills & Utilities,0
+ATM/House Rent/Google Pay,Rent,8
+NEFT/Netmeds/Paytm,Medical,5
+POS/Spotify/Paytm,Entertainment,1
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+NEFT/Flipkart/PhonePe,Shopping,10
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+NEFT/UPI to Neha/PhonePe,Person Transfer,7
+NEFT/Faasos/Paytm,Food Delivery,2
+IMPS/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/1mg/Paytm,Medical,5
+NEFT/Flipkart/Google Pay,Shopping,10
+ATM/KFC/Google Pay,Food Delivery,2
+IMPS/Uber/PhonePe,Travel,11
+NEFT/Dominos/Paytm,Food Delivery,2
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+IMPS/Meesho/Paytm,Shopping,10
+IMPS/DMart/Google Pay,Groceries,4
+ATM/Spotify/Google Pay,Entertainment,1
+POS/1mg/PhonePe,Medical,5
+NEFT/1mg/Paytm,Medical,5
+IMPS/Netmeds/Paytm,Medical,5
+UPI/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+POS/BPCL/Google Pay,Fuel,3
+ATM/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+ATM/DMart/Google Pay,Groceries,4
+NEFT/More Supermarket/Paytm,Groceries,4
+NEFT/Misc Payment/Google Pay,Other,6
+ATM/More Supermarket/PhonePe,Groceries,4
+POS/Big Bazaar/Paytm,Groceries,4
+POS/MedPlus/PhonePe,Medical,5
+IMPS/House Rent/PhonePe,Rent,8
+NEFT/Amazon/PhonePe,Shopping,10
+IMPS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/1mg/PhonePe,Medical,5
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+IMPS/House Rent/Google Pay,Rent,8
+UPI/DMart/PhonePe,Groceries,4
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+ATM/Misc Payment/Paytm,Other,6
+NEFT/House Rent/Google Pay,Rent,8
+NEFT/1mg/Google Pay,Medical,5
+POS/Ajio/PhonePe,Shopping,10
+NEFT/McDonalds/Google Pay,Food Delivery,2
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+ATM/UPI to Rohan/Google Pay,Person Transfer,7
+UPI/HPCL/PhonePe,Fuel,3
+IMPS/Vodafone Idea/Google Pay,Bills & Utilities,0
+UPI/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+UPI/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+IMPS/More Supermarket/Paytm,Groceries,4
+NEFT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+POS/Ajio/PhonePe,Shopping,10
+UPI/IOCL/Paytm,Fuel,3
+UPI/Uber/Google Pay,Travel,11
+IMPS/House Rent/Google Pay,Rent,8
+POS/Flipkart/Paytm,Shopping,10
+AUTO-DEBIT/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/DMart/Paytm,Groceries,4
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+IMPS/DMart/PhonePe,Groceries,4
+ATM/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/Faasos/PhonePe,Food Delivery,2
+IMPS/Redbus/Google Pay,Travel,11
+NEFT/Shell/Google Pay,Fuel,3
+POS/Meesho/PhonePe,Shopping,10
+AUTO-DEBIT/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Zomato/Google Pay,Food Delivery,2
+AUTO-DEBIT/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/Misc Payment/Paytm,Other,6
+UPI/1mg/PhonePe,Medical,5
+POS/IRCTC/Paytm,Travel,11
+POS/Shell/Google Pay,Fuel,3
+NEFT/Uber/PhonePe,Travel,11
+IMPS/Spotify/PhonePe,Entertainment,1
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+IMPS/Spotify/Google Pay,Entertainment,1
+POS/McDonalds/Paytm,Food Delivery,2
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+UPI/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/IRCTC/Google Pay,Travel,11
+ATM/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+NEFT/House Rent/Google Pay,Rent,8
+ATM/1mg/PhonePe,Medical,5
+UPI/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Ola/Paytm,Travel,11
+NEFT/Zomato/PhonePe,Food Delivery,2
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+ATM/House Rent/Google Pay,Rent,8
+POS/Vodafone Idea/PhonePe,Bills & Utilities,0
+IMPS/KFC/Paytm,Food Delivery,2
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+ATM/Redbus/Google Pay,Travel,11
+POS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Netflix/PhonePe,Entertainment,1
+IMPS/IRCTC/Paytm,Travel,11
+ATM/Tata Power/Paytm,Bills & Utilities,0
+ATM/House Rent/Google Pay,Rent,8
+NEFT/McDonalds/Paytm,Food Delivery,2
+IMPS/Redbus/Google Pay,Travel,11
+POS/Netmeds/PhonePe,Medical,5
+NEFT/House Rent/Paytm,Rent,8
+ATM/Shell/Google Pay,Fuel,3
+NEFT/House Rent/Google Pay,Rent,8
+ATM/1mg/Google Pay,Medical,5
+POS/Airtel/Google Pay,Bills & Utilities,0
+NEFT/MedPlus/Google Pay,Medical,5
+ATM/House Rent/Google Pay,Rent,8
+UPI/House Rent/Google Pay,Rent,8
+IMPS/Redbus/Paytm,Travel,11
+IMPS/Zomato/Google Pay,Food Delivery,2
+IMPS/Swiggy/PhonePe,Food Delivery,2
+POS/BookMyShow/Paytm,Entertainment,1
+ATM/Misc Payment/Paytm,Other,6
+UPI/MedPlus/PhonePe,Medical,5
+POS/IOCL/Google Pay,Fuel,3
+POS/Swiggy/Paytm,Food Delivery,2
+UPI/Reliance Fresh/PhonePe,Groceries,4
+ATM/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Shell/PhonePe,Fuel,3
+POS/Apollo Pharmacy/Paytm,Medical,5
+IMPS/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/House Rent/Google Pay,Rent,8
+IMPS/IRCTC/PhonePe,Travel,11
+NEFT/Netflix/Paytm,Entertainment,1
+POS/Myntra/Google Pay,Shopping,10
+POS/BookMyShow/Google Pay,Entertainment,1
+POS/Ajio/PhonePe,Shopping,10
+IMPS/Salary from Employer/Google Pay,Salary,9
+IMPS/Flipkart/Google Pay,Shopping,10
+NEFT/Adani Electricity/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+NEFT/UPI to Neha/Google Pay,Person Transfer,7
+POS/IOCL/Paytm,Fuel,3
+ATM/Zomato/Google Pay,Food Delivery,2
+NEFT/DMart/PhonePe,Groceries,4
+ATM/Swiggy/PhonePe,Food Delivery,2
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/HPCL/Paytm,Fuel,3
+ATM/Ajio/Google Pay,Shopping,10
+UPI/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/MedPlus/Paytm,Medical,5
+NEFT/UPI to Rahul/Paytm,Person Transfer,7
+UPI/Misc Payment/Paytm,Other,6
+POS/Airtel/PhonePe,Bills & Utilities,0
+ATM/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/DMart/Paytm,Groceries,4
+AUTO-DEBIT/UPI to Amit/Google Pay,Person Transfer,7
+ATM/Ola/Google Pay,Travel,11
+UPI/1mg/Google Pay,Medical,5
+AUTO-DEBIT/Dominos/Google Pay,Food Delivery,2
+NEFT/Meesho/Paytm,Shopping,10
+NEFT/McDonalds/Paytm,Food Delivery,2
+POS/Misc Payment/Paytm,Other,6
+ATM/Faasos/Google Pay,Food Delivery,2
+POS/House Rent/Google Pay,Rent,8
+UPI/BPCL/PhonePe,Fuel,3
+AUTO-DEBIT/IOCL/Paytm,Fuel,3
+IMPS/House Rent/PhonePe,Rent,8
+UPI/IRCTC/Google Pay,Travel,11
+IMPS/Tata Power/Google Pay,Bills & Utilities,0
+ATM/1mg/PhonePe,Medical,5
+NEFT/Faasos/PhonePe,Food Delivery,2
+ATM/IOCL/Paytm,Fuel,3
+UPI/Netmeds/Google Pay,Medical,5
+POS/DMart/Paytm,Groceries,4
+NEFT/Swiggy/Google Pay,Food Delivery,2
+POS/DMart/Paytm,Groceries,4
+ATM/Faasos/PhonePe,Food Delivery,2
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+IMPS/Redbus/Paytm,Travel,11
+ATM/KFC/Paytm,Food Delivery,2
+ATM/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/Big Bazaar/Paytm,Groceries,4
+ATM/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Shell/PhonePe,Fuel,3
+UPI/IRCTC/Google Pay,Travel,11
+AUTO-DEBIT/Vodafone Idea/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/BookMyShow/Paytm,Entertainment,1
+ATM/House Rent/PhonePe,Rent,8
+NEFT/BookMyShow/PhonePe,Entertainment,1
+UPI/Salary from Employer/Google Pay,Salary,9
+ATM/Dominos/PhonePe,Food Delivery,2
+ATM/UPI to Neha/Paytm,Person Transfer,7
+POS/Zomato/Google Pay,Food Delivery,2
+POS/UPI to Amit/Google Pay,Person Transfer,7
+POS/Big Bazaar/Google Pay,Groceries,4
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+ATM/Jio Fiber/Paytm,Bills & Utilities,0
+AUTO-DEBIT/More Supermarket/PhonePe,Groceries,4
+IMPS/Uber/Paytm,Travel,11
+NEFT/Misc Payment/PhonePe,Other,6
+IMPS/BookMyShow/Paytm,Entertainment,1
+POS/Redbus/Google Pay,Travel,11
+UPI/Misc Payment/Google Pay,Other,6
+UPI/IOCL/Google Pay,Fuel,3
+POS/Myntra/Paytm,Shopping,10
+NEFT/Netmeds/Paytm,Medical,5
+IMPS/Redbus/Paytm,Travel,11
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Big Bazaar/Google Pay,Groceries,4
+NEFT/Meesho/Google Pay,Shopping,10
+IMPS/Misc Payment/PhonePe,Other,6
+POS/UPI to Rohan/PhonePe,Person Transfer,7
+IMPS/Spotify/Paytm,Entertainment,1
+IMPS/UPI to Amit/Paytm,Person Transfer,7
+IMPS/Dominos/Google Pay,Food Delivery,2
+IMPS/IRCTC/Paytm,Travel,11
+NEFT/Salary from Employer/Paytm,Salary,9
+IMPS/Salary from Employer/PhonePe,Salary,9
+UPI/Salary from Employer/Paytm,Salary,9
+POS/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/IRCTC/Google Pay,Travel,11
+ATM/Ajio/PhonePe,Shopping,10
+UPI/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/IOCL/Google Pay,Fuel,3
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/Amazon/Paytm,Shopping,10
+UPI/Apollo Pharmacy/Paytm,Medical,5
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+POS/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Redbus/Google Pay,Travel,11
+AUTO-DEBIT/1mg/PhonePe,Medical,5
+UPI/House Rent/Google Pay,Rent,8
+UPI/HPCL/PhonePe,Fuel,3
+ATM/Myntra/Google Pay,Shopping,10
+UPI/Salary from Employer/PhonePe,Salary,9
+NEFT/House Rent/Google Pay,Rent,8
+NEFT/Zomato/Paytm,Food Delivery,2
+UPI/Salary from Employer/PhonePe,Salary,9
+IMPS/Spotify/PhonePe,Entertainment,1
+AUTO-DEBIT/Netmeds/PhonePe,Medical,5
+IMPS/Netmeds/Paytm,Medical,5
+ATM/Hotstar/Google Pay,Entertainment,1
+POS/Salary from Employer/PhonePe,Salary,9
+UPI/Reliance Fresh/PhonePe,Groceries,4
+IMPS/BPCL/Paytm,Fuel,3
+NEFT/Flipkart/Google Pay,Shopping,10
+AUTO-DEBIT/More Supermarket/Google Pay,Groceries,4
+UPI/MedPlus/PhonePe,Medical,5
+ATM/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Ola/Google Pay,Travel,11
+NEFT/Shell/Google Pay,Fuel,3
+ATM/Apollo Pharmacy/Google Pay,Medical,5
+UPI/More Supermarket/Google Pay,Groceries,4
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+POS/BPCL/PhonePe,Fuel,3
+UPI/House Rent/PhonePe,Rent,8
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/Ajio/PhonePe,Shopping,10
+UPI/Redbus/PhonePe,Travel,11
+ATM/IRCTC/Google Pay,Travel,11
+POS/UPI to Rahul/Paytm,Person Transfer,7
+UPI/Misc Payment/Paytm,Other,6
+IMPS/HPCL/Google Pay,Fuel,3
+NEFT/House Rent/Paytm,Rent,8
+UPI/Airtel/Paytm,Bills & Utilities,0
+NEFT/Flipkart/Google Pay,Shopping,10
+NEFT/Big Bazaar/Google Pay,Groceries,4
+NEFT/Spotify/PhonePe,Entertainment,1
+POS/Misc Payment/Google Pay,Other,6
+NEFT/Spotify/Google Pay,Entertainment,1
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+AUTO-DEBIT/UPI to Priya/Google Pay,Person Transfer,7
+UPI/BPCL/Google Pay,Fuel,3
+UPI/UPI to Priya/PhonePe,Person Transfer,7
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+UPI/Zomato/Google Pay,Food Delivery,2
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+POS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Hotstar/Google Pay,Entertainment,1
+POS/Tata Power/PhonePe,Bills & Utilities,0
+POS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+UPI/UPI to Amit/Paytm,Person Transfer,7
+POS/BookMyShow/PhonePe,Entertainment,1
+POS/Ola/Paytm,Travel,11
+AUTO-DEBIT/Airtel/Google Pay,Bills & Utilities,0
+POS/House Rent/Google Pay,Rent,8
+IMPS/Reliance Fresh/Google Pay,Groceries,4
+POS/Netmeds/Google Pay,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/UPI to Rohan/Paytm,Person Transfer,7
+UPI/Flipkart/Paytm,Shopping,10
+POS/Misc Payment/Google Pay,Other,6
+POS/Misc Payment/Paytm,Other,6
+POS/Misc Payment/Google Pay,Other,6
+IMPS/Zomato/Google Pay,Food Delivery,2
+AUTO-DEBIT/Tata Power/Paytm,Bills & Utilities,0
+NEFT/Faasos/Paytm,Food Delivery,2
+POS/1mg/PhonePe,Medical,5
+UPI/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+ATM/Salary from Employer/PhonePe,Salary,9
+UPI/1mg/PhonePe,Medical,5
+POS/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+IMPS/Ajio/PhonePe,Shopping,10
+IMPS/Misc Payment/Paytm,Other,6
+NEFT/Misc Payment/Paytm,Other,6
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+ATM/UPI to Neha/Paytm,Person Transfer,7
+NEFT/Vodafone Idea/Google Pay,Bills & Utilities,0
+IMPS/UPI to Rohan/PhonePe,Person Transfer,7
+ATM/Dominos/PhonePe,Food Delivery,2
+UPI/Salary from Employer/PhonePe,Salary,9
+IMPS/Hotstar/Paytm,Entertainment,1
+POS/House Rent/Google Pay,Rent,8
+NEFT/Swiggy/PhonePe,Food Delivery,2
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Spotify/Paytm,Entertainment,1
+POS/Shell/Google Pay,Fuel,3
+POS/1mg/PhonePe,Medical,5
+IMPS/Netflix/Google Pay,Entertainment,1
+NEFT/UPI to Rohan/Google Pay,Person Transfer,7
+AUTO-DEBIT/MedPlus/Google Pay,Medical,5
+UPI/UPI to Priya/Paytm,Person Transfer,7
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Meesho/Google Pay,Shopping,10
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+POS/Salary from Employer/Google Pay,Salary,9
+POS/House Rent/Paytm,Rent,8
+NEFT/Misc Payment/PhonePe,Other,6
+POS/Salary from Employer/PhonePe,Salary,9
+NEFT/BPCL/Paytm,Fuel,3
+POS/Big Bazaar/Paytm,Groceries,4
+NEFT/IOCL/PhonePe,Fuel,3
+IMPS/More Supermarket/Google Pay,Groceries,4
+POS/House Rent/Google Pay,Rent,8
+IMPS/Hotstar/Paytm,Entertainment,1
+UPI/Misc Payment/Paytm,Other,6
+UPI/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Ola/Google Pay,Travel,11
+ATM/House Rent/Google Pay,Rent,8
+UPI/House Rent/Google Pay,Rent,8
+ATM/BPCL/Google Pay,Fuel,3
+ATM/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+IMPS/IOCL/Paytm,Fuel,3
+UPI/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+ATM/UPI to Neha/Paytm,Person Transfer,7
+POS/Hotstar/Paytm,Entertainment,1
+NEFT/KFC/Google Pay,Food Delivery,2
+NEFT/Zomato/PhonePe,Food Delivery,2
+NEFT/Misc Payment/PhonePe,Other,6
+IMPS/Ola/Google Pay,Travel,11
+NEFT/Ola/Paytm,Travel,11
+POS/Shell/Paytm,Fuel,3
+ATM/Amazon/PhonePe,Shopping,10
+POS/DMart/PhonePe,Groceries,4
+ATM/Uber/Paytm,Travel,11
+IMPS/House Rent/Paytm,Rent,8
+IMPS/Tata Power/PhonePe,Bills & Utilities,0
+ATM/House Rent/PhonePe,Rent,8
+ATM/Flipkart/Paytm,Shopping,10
+IMPS/Meesho/Paytm,Shopping,10
+IMPS/Misc Payment/Paytm,Other,6
+ATM/Amazon/Paytm,Shopping,10
+AUTO-DEBIT/Shell/PhonePe,Fuel,3
+AUTO-DEBIT/More Supermarket/PhonePe,Groceries,4
+NEFT/Salary from Employer/Google Pay,Salary,9
+POS/House Rent/Google Pay,Rent,8
+UPI/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/Uber/PhonePe,Travel,11
+POS/UPI to Rohan/Google Pay,Person Transfer,7
+IMPS/Misc Payment/PhonePe,Other,6
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Uber/PhonePe,Travel,11
+NEFT/Flipkart/Paytm,Shopping,10
+ATM/Myntra/Google Pay,Shopping,10
+NEFT/Hotstar/PhonePe,Entertainment,1
+POS/Redbus/Google Pay,Travel,11
+ATM/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Big Bazaar/PhonePe,Groceries,4
+ATM/Misc Payment/Paytm,Other,6
+NEFT/MedPlus/Paytm,Medical,5
+NEFT/Hotstar/PhonePe,Entertainment,1
+POS/Uber/PhonePe,Travel,11
+ATM/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+NEFT/McDonalds/Google Pay,Food Delivery,2
+POS/BookMyShow/Paytm,Entertainment,1
+UPI/Shell/PhonePe,Fuel,3
+IMPS/House Rent/Paytm,Rent,8
+NEFT/Redbus/Paytm,Travel,11
+UPI/UPI to Neha/Google Pay,Person Transfer,7
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+IMPS/Ajio/Google Pay,Shopping,10
+UPI/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/UPI to Priya/Google Pay,Person Transfer,7
+NEFT/House Rent/PhonePe,Rent,8
+POS/Zomato/Google Pay,Food Delivery,2
+POS/Netflix/Paytm,Entertainment,1
+ATM/1mg/Paytm,Medical,5
+POS/Salary from Employer/PhonePe,Salary,9
+ATM/Big Bazaar/Paytm,Groceries,4
+POS/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/Adani Electricity/PhonePe,Bills & Utilities,0
+IMPS/House Rent/Paytm,Rent,8
+UPI/UPI to Priya/PhonePe,Person Transfer,7
+UPI/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+AUTO-DEBIT/Spotify/Paytm,Entertainment,1
+ATM/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/Flipkart/PhonePe,Shopping,10
+POS/Misc Payment/PhonePe,Other,6
+UPI/More Supermarket/PhonePe,Groceries,4
+NEFT/Netmeds/PhonePe,Medical,5
+NEFT/Big Bazaar/Paytm,Groceries,4
+NEFT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Ola/Paytm,Travel,11
+IMPS/Flipkart/Paytm,Shopping,10
+NEFT/House Rent/Google Pay,Rent,8
+ATM/Misc Payment/PhonePe,Other,6
+POS/House Rent/Paytm,Rent,8
+UPI/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/Hotstar/Google Pay,Entertainment,1
+IMPS/Salary from Employer/PhonePe,Salary,9
+IMPS/More Supermarket/Paytm,Groceries,4
+NEFT/Zomato/Paytm,Food Delivery,2
+POS/KFC/Paytm,Food Delivery,2
+NEFT/Apollo Pharmacy/Google Pay,Medical,5
+UPI/Salary from Employer/Paytm,Salary,9
+NEFT/Misc Payment/PhonePe,Other,6
+IMPS/Netflix/PhonePe,Entertainment,1
+AUTO-DEBIT/More Supermarket/Google Pay,Groceries,4
+POS/Redbus/Paytm,Travel,11
+AUTO-DEBIT/IOCL/Google Pay,Fuel,3
+NEFT/Salary from Employer/Google Pay,Salary,9
+POS/House Rent/Google Pay,Rent,8
+POS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/Dominos/PhonePe,Food Delivery,2
+IMPS/DMart/Google Pay,Groceries,4
+UPI/Shell/Paytm,Fuel,3
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/Myntra/Paytm,Shopping,10
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+IMPS/Hotstar/PhonePe,Entertainment,1
+POS/Ajio/Google Pay,Shopping,10
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+ATM/DMart/PhonePe,Groceries,4
+AUTO-DEBIT/Dominos/Paytm,Food Delivery,2
+ATM/UPI to Rohan/Google Pay,Person Transfer,7
+POS/Apollo Pharmacy/Google Pay,Medical,5
+UPI/Misc Payment/PhonePe,Other,6
+UPI/Faasos/PhonePe,Food Delivery,2
+POS/More Supermarket/PhonePe,Groceries,4
+IMPS/Hotstar/Google Pay,Entertainment,1
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+AUTO-DEBIT/Flipkart/Paytm,Shopping,10
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+ATM/Misc Payment/Paytm,Other,6
+UPI/Big Bazaar/Paytm,Groceries,4
+POS/Salary from Employer/Google Pay,Salary,9
+IMPS/Netflix/PhonePe,Entertainment,1
+NEFT/Big Bazaar/Google Pay,Groceries,4
+ATM/Netmeds/Google Pay,Medical,5
+NEFT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/Misc Payment/Paytm,Other,6
+UPI/Jio Fiber/Google Pay,Bills & Utilities,0
+ATM/Ajio/PhonePe,Shopping,10
+IMPS/Myntra/Paytm,Shopping,10
+POS/HPCL/PhonePe,Fuel,3
+IMPS/Misc Payment/PhonePe,Other,6
+ATM/Misc Payment/Google Pay,Other,6
+POS/IRCTC/PhonePe,Travel,11
+ATM/UPI to Priya/Google Pay,Person Transfer,7
+POS/DMart/Google Pay,Groceries,4
+ATM/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Myntra/Google Pay,Shopping,10
+ATM/DMart/Paytm,Groceries,4
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+POS/Netmeds/Paytm,Medical,5
+POS/IRCTC/Google Pay,Travel,11
+IMPS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Dominos/Google Pay,Food Delivery,2
+ATM/Salary from Employer/PhonePe,Salary,9
+IMPS/HPCL/Google Pay,Fuel,3
+POS/Hotstar/Paytm,Entertainment,1
+UPI/Uber/Google Pay,Travel,11
+UPI/DMart/PhonePe,Groceries,4
+IMPS/Vodafone Idea/Paytm,Bills & Utilities,0
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+POS/BPCL/Google Pay,Fuel,3
+NEFT/Adani Electricity/PhonePe,Bills & Utilities,0
+IMPS/Adani Electricity/PhonePe,Bills & Utilities,0
+ATM/Netmeds/PhonePe,Medical,5
+POS/Reliance Fresh/PhonePe,Groceries,4
+NEFT/Ajio/Paytm,Shopping,10
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Redbus/PhonePe,Travel,11
+IMPS/IOCL/Paytm,Fuel,3
+NEFT/Spotify/Google Pay,Entertainment,1
+ATM/Dominos/Paytm,Food Delivery,2
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/KFC/Google Pay,Food Delivery,2
+POS/Jio Fiber/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+IMPS/Misc Payment/Paytm,Other,6
+NEFT/House Rent/Paytm,Rent,8
+NEFT/Shell/Paytm,Fuel,3
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+UPI/UPI to Amit/PhonePe,Person Transfer,7
+UPI/More Supermarket/PhonePe,Groceries,4
+POS/BookMyShow/Google Pay,Entertainment,1
+IMPS/Tata Power/Google Pay,Bills & Utilities,0
+UPI/IOCL/Google Pay,Fuel,3
+IMPS/Ajio/Paytm,Shopping,10
+ATM/Salary from Employer/PhonePe,Salary,9
+ATM/UPI to Priya/PhonePe,Person Transfer,7
+ATM/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+NEFT/Tata Power/Google Pay,Bills & Utilities,0
+POS/Salary from Employer/Google Pay,Salary,9
+ATM/McDonalds/Google Pay,Food Delivery,2
+ATM/IOCL/Google Pay,Fuel,3
+ATM/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+UPI/DMart/Google Pay,Groceries,4
+ATM/Amazon/Google Pay,Shopping,10
+IMPS/Zomato/Google Pay,Food Delivery,2
+IMPS/House Rent/Paytm,Rent,8
+NEFT/Jio Fiber/PhonePe,Bills & Utilities,0
+IMPS/Salary from Employer/PhonePe,Salary,9
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+UPI/UPI to Rahul/Paytm,Person Transfer,7
+ATM/Salary from Employer/Google Pay,Salary,9
+NEFT/Amazon/PhonePe,Shopping,10
+IMPS/McDonalds/Google Pay,Food Delivery,2
+AUTO-DEBIT/Redbus/Paytm,Travel,11
+POS/House Rent/PhonePe,Rent,8
+ATM/UPI to Rohan/PhonePe,Person Transfer,7
+POS/House Rent/PhonePe,Rent,8
+POS/Ola/PhonePe,Travel,11
+IMPS/Faasos/Google Pay,Food Delivery,2
+ATM/Misc Payment/Paytm,Other,6
+NEFT/1mg/PhonePe,Medical,5
+POS/UPI to Amit/PhonePe,Person Transfer,7
+POS/House Rent/Paytm,Rent,8
+UPI/Flipkart/Google Pay,Shopping,10
+UPI/MedPlus/Google Pay,Medical,5
+IMPS/UPI to Priya/Google Pay,Person Transfer,7
+NEFT/Dominos/Google Pay,Food Delivery,2
+NEFT/IOCL/Google Pay,Fuel,3
+NEFT/Salary from Employer/Paytm,Salary,9
+POS/Misc Payment/Google Pay,Other,6
+NEFT/1mg/Google Pay,Medical,5
+UPI/IRCTC/Paytm,Travel,11
+POS/HPCL/PhonePe,Fuel,3
+POS/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/Redbus/Paytm,Travel,11
+POS/Hotstar/PhonePe,Entertainment,1
+IMPS/Netmeds/PhonePe,Medical,5
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+ATM/Swiggy/PhonePe,Food Delivery,2
+UPI/Shell/Google Pay,Fuel,3
+UPI/Salary from Employer/Google Pay,Salary,9
+POS/Misc Payment/Paytm,Other,6
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+ATM/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/Redbus/Google Pay,Travel,11
+POS/UPI to Rahul/Google Pay,Person Transfer,7
+IMPS/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+UPI/HPCL/Paytm,Fuel,3
+POS/McDonalds/Paytm,Food Delivery,2
+NEFT/Airtel/PhonePe,Bills & Utilities,0
+UPI/DMart/Google Pay,Groceries,4
+POS/1mg/Google Pay,Medical,5
+POS/Amazon/Paytm,Shopping,10
+NEFT/MedPlus/PhonePe,Medical,5
+POS/House Rent/Google Pay,Rent,8
+ATM/Salary from Employer/Google Pay,Salary,9
+NEFT/Shell/Google Pay,Fuel,3
+UPI/McDonalds/PhonePe,Food Delivery,2
+IMPS/UPI to Rahul/Google Pay,Person Transfer,7
+IMPS/Tata Power/Google Pay,Bills & Utilities,0
+NEFT/IRCTC/Google Pay,Travel,11
+ATM/HPCL/PhonePe,Fuel,3
+ATM/Big Bazaar/PhonePe,Groceries,4
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/Misc Payment/Paytm,Other,6
+POS/BookMyShow/Google Pay,Entertainment,1
+UPI/Misc Payment/Google Pay,Other,6
+POS/Reliance Fresh/PhonePe,Groceries,4
+AUTO-DEBIT/Meesho/Google Pay,Shopping,10
+NEFT/MedPlus/Paytm,Medical,5
+IMPS/Misc Payment/Google Pay,Other,6
+NEFT/Spotify/PhonePe,Entertainment,1
+ATM/MedPlus/Paytm,Medical,5
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+UPI/Spotify/Google Pay,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+IMPS/UPI to Amit/PhonePe,Person Transfer,7
+NEFT/1mg/Google Pay,Medical,5
+ATM/More Supermarket/Google Pay,Groceries,4
+POS/House Rent/Paytm,Rent,8
+NEFT/Salary from Employer/PhonePe,Salary,9
+UPI/Zomato/Paytm,Food Delivery,2
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+IMPS/Reliance Fresh/PhonePe,Groceries,4
+NEFT/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/UPI to Priya/PhonePe,Person Transfer,7
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+UPI/Ajio/Paytm,Shopping,10
+ATM/Salary from Employer/Paytm,Salary,9
+POS/More Supermarket/PhonePe,Groceries,4
+NEFT/Salary from Employer/PhonePe,Salary,9
+IMPS/Misc Payment/Google Pay,Other,6
+POS/Zomato/PhonePe,Food Delivery,2
+ATM/Hotstar/PhonePe,Entertainment,1
+NEFT/Amazon/PhonePe,Shopping,10
+ATM/Dominos/Paytm,Food Delivery,2
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+POS/House Rent/Paytm,Rent,8
+UPI/Tata Power/Paytm,Bills & Utilities,0
+ATM/House Rent/Paytm,Rent,8
+AUTO-DEBIT/IRCTC/Paytm,Travel,11
+ATM/Salary from Employer/Google Pay,Salary,9
+UPI/Hotstar/Google Pay,Entertainment,1
+POS/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/Apollo Pharmacy/Paytm,Medical,5
+NEFT/Ola/Paytm,Travel,11
+UPI/DMart/Paytm,Groceries,4
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+NEFT/House Rent/Google Pay,Rent,8
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+AUTO-DEBIT/Hotstar/Google Pay,Entertainment,1
+POS/Spotify/Google Pay,Entertainment,1
+ATM/BookMyShow/Paytm,Entertainment,1
+IMPS/IOCL/PhonePe,Fuel,3
+POS/Big Bazaar/Paytm,Groceries,4
+NEFT/Faasos/Google Pay,Food Delivery,2
+NEFT/DMart/PhonePe,Groceries,4
+NEFT/Dominos/PhonePe,Food Delivery,2
+UPI/KFC/Paytm,Food Delivery,2
+POS/Reliance Fresh/Paytm,Groceries,4
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Big Bazaar/Paytm,Groceries,4
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/House Rent/Google Pay,Rent,8
+POS/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/UPI to Neha/PhonePe,Person Transfer,7
+POS/IRCTC/PhonePe,Travel,11
+UPI/Uber/PhonePe,Travel,11
+POS/Salary from Employer/Google Pay,Salary,9
+NEFT/Salary from Employer/Google Pay,Salary,9
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+UPI/IRCTC/Paytm,Travel,11
+NEFT/Dominos/Paytm,Food Delivery,2
+POS/Redbus/Google Pay,Travel,11
+UPI/Flipkart/PhonePe,Shopping,10
+IMPS/HPCL/PhonePe,Fuel,3
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+IMPS/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+POS/Reliance Fresh/Paytm,Groceries,4
+ATM/Misc Payment/Paytm,Other,6
+IMPS/MedPlus/PhonePe,Medical,5
+IMPS/Misc Payment/Paytm,Other,6
+UPI/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/House Rent/Paytm,Rent,8
+POS/Reliance Fresh/Paytm,Groceries,4
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+NEFT/Jio Fiber/Paytm,Bills & Utilities,0
+UPI/Dominos/Paytm,Food Delivery,2
+ATM/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+ATM/Misc Payment/Google Pay,Other,6
+IMPS/Hotstar/Paytm,Entertainment,1
+NEFT/Redbus/Paytm,Travel,11
+POS/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/Big Bazaar/Paytm,Groceries,4
+POS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/IRCTC/PhonePe,Travel,11
+UPI/HPCL/PhonePe,Fuel,3
+ATM/BPCL/Google Pay,Fuel,3
+AUTO-DEBIT/UPI to Rohan/PhonePe,Person Transfer,7
+NEFT/House Rent/PhonePe,Rent,8
+UPI/Big Bazaar/Paytm,Groceries,4
+ATM/House Rent/Paytm,Rent,8
+IMPS/Airtel/PhonePe,Bills & Utilities,0
+POS/Reliance Fresh/Google Pay,Groceries,4
+AUTO-DEBIT/Big Bazaar/Google Pay,Groceries,4
+NEFT/Ola/Google Pay,Travel,11
+ATM/McDonalds/PhonePe,Food Delivery,2
+IMPS/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+POS/House Rent/Paytm,Rent,8
+NEFT/Redbus/Google Pay,Travel,11
+UPI/McDonalds/Paytm,Food Delivery,2
+IMPS/Misc Payment/Paytm,Other,6
+POS/UPI to Priya/PhonePe,Person Transfer,7
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Swiggy/PhonePe,Food Delivery,2
+IMPS/Uber/PhonePe,Travel,11
+POS/House Rent/Google Pay,Rent,8
+POS/Salary from Employer/PhonePe,Salary,9
+NEFT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Meesho/PhonePe,Shopping,10
+POS/DMart/Paytm,Groceries,4
+ATM/BookMyShow/PhonePe,Entertainment,1
+ATM/Misc Payment/Google Pay,Other,6
+ATM/Salary from Employer/Paytm,Salary,9
+NEFT/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/Ola/Paytm,Travel,11
+POS/Spotify/PhonePe,Entertainment,1
+POS/Faasos/Google Pay,Food Delivery,2
+IMPS/Airtel/Google Pay,Bills & Utilities,0
+IMPS/Faasos/Google Pay,Food Delivery,2
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+UPI/Airtel/Paytm,Bills & Utilities,0
+NEFT/Jio Fiber/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+NEFT/DMart/PhonePe,Groceries,4
+ATM/Dominos/Paytm,Food Delivery,2
+AUTO-DEBIT/BookMyShow/Google Pay,Entertainment,1
+POS/Netmeds/Paytm,Medical,5
+NEFT/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/Reliance Fresh/Paytm,Groceries,4
+IMPS/Ola/Google Pay,Travel,11
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+ATM/BPCL/Google Pay,Fuel,3
+ATM/KFC/Google Pay,Food Delivery,2
+NEFT/House Rent/Google Pay,Rent,8
+IMPS/Myntra/Paytm,Shopping,10
+UPI/Redbus/Google Pay,Travel,11
+AUTO-DEBIT/Zomato/Google Pay,Food Delivery,2
+UPI/Ola/PhonePe,Travel,11
+UPI/House Rent/Paytm,Rent,8
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+ATM/Redbus/PhonePe,Travel,11
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+UPI/Reliance Fresh/Paytm,Groceries,4
+POS/Big Bazaar/PhonePe,Groceries,4
+UPI/Apollo Pharmacy/Google Pay,Medical,5
+IMPS/Airtel/Paytm,Bills & Utilities,0
+IMPS/Tata Power/Google Pay,Bills & Utilities,0
+IMPS/Hotstar/Paytm,Entertainment,1
+ATM/UPI to Priya/Google Pay,Person Transfer,7
+NEFT/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/DMart/PhonePe,Groceries,4
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+POS/House Rent/Paytm,Rent,8
+UPI/House Rent/Google Pay,Rent,8
+NEFT/Ola/PhonePe,Travel,11
+IMPS/Big Bazaar/Paytm,Groceries,4
+ATM/Amazon/Paytm,Shopping,10
+POS/Salary from Employer/Google Pay,Salary,9
+NEFT/Hotstar/Paytm,Entertainment,1
+IMPS/Hotstar/Paytm,Entertainment,1
+ATM/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+ATM/Amazon/PhonePe,Shopping,10
+IMPS/Meesho/Paytm,Shopping,10
+AUTO-DEBIT/Big Bazaar/PhonePe,Groceries,4
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+POS/Misc Payment/Paytm,Other,6
+UPI/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+UPI/Misc Payment/PhonePe,Other,6
+NEFT/MedPlus/Paytm,Medical,5
+POS/McDonalds/Paytm,Food Delivery,2
+NEFT/UPI to Neha/PhonePe,Person Transfer,7
+IMPS/HPCL/PhonePe,Fuel,3
+ATM/Netmeds/PhonePe,Medical,5
+AUTO-DEBIT/More Supermarket/Paytm,Groceries,4
+POS/IOCL/PhonePe,Fuel,3
+NEFT/Misc Payment/Paytm,Other,6
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/Myntra/Google Pay,Shopping,10
+UPI/Meesho/Paytm,Shopping,10
+POS/House Rent/Paytm,Rent,8
+UPI/Reliance Fresh/Google Pay,Groceries,4
+POS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Flipkart/PhonePe,Shopping,10
+ATM/Spotify/PhonePe,Entertainment,1
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/Meesho/Google Pay,Shopping,10
+ATM/Apollo Pharmacy/PhonePe,Medical,5
+AUTO-DEBIT/Ola/Paytm,Travel,11
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+ATM/BPCL/Google Pay,Fuel,3
+IMPS/BPCL/PhonePe,Fuel,3
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/Redbus/Google Pay,Travel,11
+ATM/Netflix/Google Pay,Entertainment,1
+IMPS/MedPlus/Paytm,Medical,5
+ATM/BookMyShow/Google Pay,Entertainment,1
+IMPS/UPI to Priya/PhonePe,Person Transfer,7
+UPI/Netmeds/Paytm,Medical,5
+IMPS/Apollo Pharmacy/Paytm,Medical,5
+POS/More Supermarket/PhonePe,Groceries,4
+AUTO-DEBIT/Faasos/Google Pay,Food Delivery,2
+AUTO-DEBIT/Flipkart/PhonePe,Shopping,10
+NEFT/Shell/Paytm,Fuel,3
+IMPS/Tata Power/Google Pay,Bills & Utilities,0
+NEFT/Redbus/Google Pay,Travel,11
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/Misc Payment/Google Pay,Other,6
+NEFT/House Rent/PhonePe,Rent,8
+ATM/Flipkart/Paytm,Shopping,10
+POS/Tata Power/Paytm,Bills & Utilities,0
+POS/Misc Payment/Paytm,Other,6
+NEFT/DMart/Paytm,Groceries,4
+ATM/Salary from Employer/Google Pay,Salary,9
+IMPS/Salary from Employer/PhonePe,Salary,9
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+ATM/Misc Payment/PhonePe,Other,6
+IMPS/Misc Payment/Paytm,Other,6
+UPI/Meesho/Google Pay,Shopping,10
+POS/Apollo Pharmacy/Paytm,Medical,5
+UPI/BookMyShow/Google Pay,Entertainment,1
+POS/UPI to Priya/Google Pay,Person Transfer,7
+IMPS/UPI to Neha/Google Pay,Person Transfer,7
+NEFT/Salary from Employer/Google Pay,Salary,9
+UPI/Uber/PhonePe,Travel,11
+NEFT/Myntra/Google Pay,Shopping,10
+IMPS/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/UPI to Neha/Google Pay,Person Transfer,7
+IMPS/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/BookMyShow/Paytm,Entertainment,1
+ATM/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+AUTO-DEBIT/Spotify/PhonePe,Entertainment,1
+UPI/UPI to Amit/Paytm,Person Transfer,7
+IMPS/Misc Payment/Paytm,Other,6
+IMPS/1mg/Google Pay,Medical,5
+IMPS/Jio Fiber/Paytm,Bills & Utilities,0
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+POS/Salary from Employer/Paytm,Salary,9
+IMPS/Salary from Employer/Google Pay,Salary,9
+ATM/Tata Power/PhonePe,Bills & Utilities,0
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+POS/Adani Electricity/PhonePe,Bills & Utilities,0
+POS/More Supermarket/Google Pay,Groceries,4
+ATM/House Rent/PhonePe,Rent,8
+UPI/BookMyShow/PhonePe,Entertainment,1
+UPI/Meesho/Paytm,Shopping,10
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/BPCL/PhonePe,Fuel,3
+ATM/Big Bazaar/Google Pay,Groceries,4
+UPI/UPI to Rahul/Paytm,Person Transfer,7
+ATM/1mg/Paytm,Medical,5
+IMPS/Hotstar/PhonePe,Entertainment,1
+IMPS/Hotstar/PhonePe,Entertainment,1
+NEFT/UPI to Priya/PhonePe,Person Transfer,7
+NEFT/Shell/Paytm,Fuel,3
+AUTO-DEBIT/UPI to Rohan/Paytm,Person Transfer,7
+UPI/IRCTC/Google Pay,Travel,11
+IMPS/Misc Payment/PhonePe,Other,6
+POS/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+NEFT/MedPlus/Paytm,Medical,5
+IMPS/IOCL/Google Pay,Fuel,3
+POS/UPI to Rohan/PhonePe,Person Transfer,7
+IMPS/Shell/Paytm,Fuel,3
+IMPS/HPCL/PhonePe,Fuel,3
+UPI/Flipkart/PhonePe,Shopping,10
+POS/Spotify/PhonePe,Entertainment,1
+UPI/IRCTC/Google Pay,Travel,11
+NEFT/Big Bazaar/PhonePe,Groceries,4
+POS/MedPlus/PhonePe,Medical,5
+IMPS/UPI to Rohan/Google Pay,Person Transfer,7
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+POS/HPCL/PhonePe,Fuel,3
+UPI/Misc Payment/Google Pay,Other,6
+IMPS/Spotify/Google Pay,Entertainment,1
+ATM/Salary from Employer/PhonePe,Salary,9
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+AUTO-DEBIT/Vodafone Idea/Google Pay,Bills & Utilities,0
+NEFT/Misc Payment/Google Pay,Other,6
+ATM/House Rent/Paytm,Rent,8
+POS/McDonalds/PhonePe,Food Delivery,2
+IMPS/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/DMart/Paytm,Groceries,4
+UPI/Airtel/Paytm,Bills & Utilities,0
+UPI/DMart/Google Pay,Groceries,4
+IMPS/McDonalds/Google Pay,Food Delivery,2
+AUTO-DEBIT/Amazon/Google Pay,Shopping,10
+ATM/Apollo Pharmacy/Paytm,Medical,5
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+IMPS/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Netflix/Paytm,Entertainment,1
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+IMPS/BookMyShow/Google Pay,Entertainment,1
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/BPCL/PhonePe,Fuel,3
+NEFT/Salary from Employer/Google Pay,Salary,9
+NEFT/House Rent/Google Pay,Rent,8
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/Uber/Paytm,Travel,11
+AUTO-DEBIT/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+POS/Shell/Paytm,Fuel,3
+NEFT/Jio Fiber/Google Pay,Bills & Utilities,0
+NEFT/Shell/PhonePe,Fuel,3
+IMPS/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+UPI/Zomato/Paytm,Food Delivery,2
+NEFT/Big Bazaar/Paytm,Groceries,4
+POS/Misc Payment/PhonePe,Other,6
+IMPS/Amazon/Paytm,Shopping,10
+UPI/Salary from Employer/PhonePe,Salary,9
+NEFT/Ajio/Paytm,Shopping,10
+NEFT/Misc Payment/Google Pay,Other,6
+IMPS/IRCTC/PhonePe,Travel,11
+AUTO-DEBIT/Uber/Paytm,Travel,11
+UPI/Hotstar/PhonePe,Entertainment,1
+IMPS/Shell/PhonePe,Fuel,3
+NEFT/Netflix/Google Pay,Entertainment,1
+ATM/Reliance Fresh/Paytm,Groceries,4
+IMPS/Ajio/Paytm,Shopping,10
+NEFT/Misc Payment/PhonePe,Other,6
+IMPS/Salary from Employer/Paytm,Salary,9
+ATM/BPCL/PhonePe,Fuel,3
+IMPS/MedPlus/PhonePe,Medical,5
+NEFT/UPI to Neha/Google Pay,Person Transfer,7
+POS/1mg/Paytm,Medical,5
+ATM/Netflix/PhonePe,Entertainment,1
+ATM/Jio Fiber/PhonePe,Bills & Utilities,0
+POS/Faasos/Google Pay,Food Delivery,2
+ATM/Misc Payment/Google Pay,Other,6
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+AUTO-DEBIT/Uber/Paytm,Travel,11
+AUTO-DEBIT/More Supermarket/Google Pay,Groceries,4
+NEFT/Salary from Employer/Google Pay,Salary,9
+IMPS/Salary from Employer/Google Pay,Salary,9
+IMPS/Dominos/Paytm,Food Delivery,2
+POS/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/Misc Payment/PhonePe,Other,6
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/Redbus/Google Pay,Travel,11
+POS/Reliance Fresh/Google Pay,Groceries,4
+ATM/BPCL/PhonePe,Fuel,3
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Airtel/PhonePe,Bills & Utilities,0
+POS/Meesho/Paytm,Shopping,10
+IMPS/IOCL/Google Pay,Fuel,3
+IMPS/Vodafone Idea/Paytm,Bills & Utilities,0
+IMPS/MedPlus/Paytm,Medical,5
+UPI/KFC/PhonePe,Food Delivery,2
+AUTO-DEBIT/Netflix/PhonePe,Entertainment,1
+NEFT/Vodafone Idea/Paytm,Bills & Utilities,0
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+AUTO-DEBIT/Airtel/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+ATM/House Rent/Google Pay,Rent,8
+IMPS/KFC/Paytm,Food Delivery,2
+POS/Salary from Employer/PhonePe,Salary,9
+ATM/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/UPI to Rohan/Paytm,Person Transfer,7
+UPI/HPCL/Paytm,Fuel,3
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+POS/Myntra/Google Pay,Shopping,10
+AUTO-DEBIT/Reliance Fresh/PhonePe,Groceries,4
+ATM/Netflix/PhonePe,Entertainment,1
+POS/Misc Payment/PhonePe,Other,6
+IMPS/Vodafone Idea/Google Pay,Bills & Utilities,0
+POS/Amazon/PhonePe,Shopping,10
+POS/Tata Power/Google Pay,Bills & Utilities,0
+ATM/Salary from Employer/Paytm,Salary,9
+NEFT/UPI to Rohan/Google Pay,Person Transfer,7
+POS/IOCL/PhonePe,Fuel,3
+NEFT/Uber/Paytm,Travel,11
+NEFT/Misc Payment/PhonePe,Other,6
+POS/Redbus/Google Pay,Travel,11
+IMPS/HPCL/Paytm,Fuel,3
+ATM/Airtel/PhonePe,Bills & Utilities,0
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+UPI/Swiggy/Google Pay,Food Delivery,2
+IMPS/Hotstar/PhonePe,Entertainment,1
+ATM/KFC/Paytm,Food Delivery,2
+NEFT/Salary from Employer/Paytm,Salary,9
+UPI/Salary from Employer/Google Pay,Salary,9
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/More Supermarket/Paytm,Groceries,4
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+IMPS/House Rent/PhonePe,Rent,8
+POS/UPI to Neha/Paytm,Person Transfer,7
+IMPS/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/UPI to Priya/Google Pay,Person Transfer,7
+AUTO-DEBIT/Netmeds/Paytm,Medical,5
+UPI/Big Bazaar/PhonePe,Groceries,4
+UPI/Netmeds/PhonePe,Medical,5
+ATM/Zomato/Google Pay,Food Delivery,2
+IMPS/Big Bazaar/PhonePe,Groceries,4
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+IMPS/McDonalds/Paytm,Food Delivery,2
+POS/Faasos/PhonePe,Food Delivery,2
+ATM/Netmeds/PhonePe,Medical,5
+UPI/IOCL/Paytm,Fuel,3
+UPI/Salary from Employer/Paytm,Salary,9
+ATM/UPI to Priya/Paytm,Person Transfer,7
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+ATM/House Rent/Google Pay,Rent,8
+UPI/Adani Electricity/Paytm,Bills & Utilities,0
+POS/IOCL/PhonePe,Fuel,3
+NEFT/Myntra/Google Pay,Shopping,10
+UPI/DMart/Google Pay,Groceries,4
+POS/Hotstar/PhonePe,Entertainment,1
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/UPI to Rohan/Google Pay,Person Transfer,7
+UPI/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+POS/Reliance Fresh/Paytm,Groceries,4
+ATM/Tata Power/Paytm,Bills & Utilities,0
+IMPS/Salary from Employer/PhonePe,Salary,9
+NEFT/Reliance Fresh/Paytm,Groceries,4
+POS/Vodafone Idea/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/1mg/Paytm,Medical,5
+POS/House Rent/Paytm,Rent,8
+IMPS/Salary from Employer/Google Pay,Salary,9
+UPI/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Amazon/Paytm,Shopping,10
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+ATM/Adani Electricity/Google Pay,Bills & Utilities,0
+IMPS/MedPlus/Google Pay,Medical,5
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+ATM/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+UPI/Misc Payment/PhonePe,Other,6
+POS/Shell/PhonePe,Fuel,3
+POS/1mg/PhonePe,Medical,5
+ATM/Adani Electricity/PhonePe,Bills & Utilities,0
+IMPS/DMart/Paytm,Groceries,4
+ATM/Airtel/Paytm,Bills & Utilities,0
+UPI/IRCTC/PhonePe,Travel,11
+POS/Netflix/Paytm,Entertainment,1
+ATM/Ola/Google Pay,Travel,11
+NEFT/Jio Fiber/Google Pay,Bills & Utilities,0
+POS/Spotify/PhonePe,Entertainment,1
+POS/Tata Power/Paytm,Bills & Utilities,0
+IMPS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Dominos/Paytm,Food Delivery,2
+NEFT/Airtel/Google Pay,Bills & Utilities,0
+POS/UPI to Neha/Paytm,Person Transfer,7
+IMPS/Hotstar/PhonePe,Entertainment,1
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+AUTO-DEBIT/Reliance Fresh/Paytm,Groceries,4
+AUTO-DEBIT/Reliance Fresh/Paytm,Groceries,4
+POS/Ola/PhonePe,Travel,11
+NEFT/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+UPI/House Rent/Google Pay,Rent,8
+ATM/Shell/PhonePe,Fuel,3
+NEFT/Salary from Employer/PhonePe,Salary,9
+NEFT/Myntra/Paytm,Shopping,10
+UPI/Hotstar/PhonePe,Entertainment,1
+IMPS/Apollo Pharmacy/PhonePe,Medical,5
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+NEFT/Amazon/Google Pay,Shopping,10
+UPI/More Supermarket/Google Pay,Groceries,4
+IMPS/House Rent/PhonePe,Rent,8
+ATM/Salary from Employer/Paytm,Salary,9
+IMPS/Salary from Employer/Paytm,Salary,9
+IMPS/Uber/PhonePe,Travel,11
+ATM/Misc Payment/Paytm,Other,6
+NEFT/Reliance Fresh/PhonePe,Groceries,4
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+IMPS/Reliance Fresh/Paytm,Groceries,4
+IMPS/DMart/Paytm,Groceries,4
+IMPS/Netflix/Google Pay,Entertainment,1
+AUTO-DEBIT/Uber/Paytm,Travel,11
+NEFT/Big Bazaar/Paytm,Groceries,4
+AUTO-DEBIT/Swiggy/Paytm,Food Delivery,2
+NEFT/Ajio/PhonePe,Shopping,10
+NEFT/HPCL/PhonePe,Fuel,3
+NEFT/Ola/Google Pay,Travel,11
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+POS/Misc Payment/PhonePe,Other,6
+UPI/Amazon/Google Pay,Shopping,10
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/UPI to Neha/Google Pay,Person Transfer,7
+UPI/House Rent/PhonePe,Rent,8
+UPI/UPI to Rohan/Google Pay,Person Transfer,7
+AUTO-DEBIT/HPCL/PhonePe,Fuel,3
+NEFT/Hotstar/PhonePe,Entertainment,1
+NEFT/Zomato/PhonePe,Food Delivery,2
+IMPS/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+POS/Hotstar/PhonePe,Entertainment,1
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Netmeds/Google Pay,Medical,5
+ATM/DMart/Google Pay,Groceries,4
+UPI/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/IRCTC/Google Pay,Travel,11
+ATM/MedPlus/PhonePe,Medical,5
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+IMPS/Reliance Fresh/Google Pay,Groceries,4
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+UPI/KFC/PhonePe,Food Delivery,2
+UPI/Big Bazaar/Google Pay,Groceries,4
+NEFT/Ajio/Paytm,Shopping,10
+UPI/Tata Power/Google Pay,Bills & Utilities,0
+UPI/Salary from Employer/Google Pay,Salary,9
+NEFT/KFC/Google Pay,Food Delivery,2
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+POS/Salary from Employer/Google Pay,Salary,9
+UPI/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+NEFT/Reliance Fresh/Google Pay,Groceries,4
+IMPS/Airtel/PhonePe,Bills & Utilities,0
+NEFT/More Supermarket/Paytm,Groceries,4
+ATM/UPI to Rohan/PhonePe,Person Transfer,7
+IMPS/Misc Payment/Google Pay,Other,6
+UPI/Airtel/Google Pay,Bills & Utilities,0
+ATM/Ola/Paytm,Travel,11
+AUTO-DEBIT/House Rent/Paytm,Rent,8
+NEFT/Misc Payment/Paytm,Other,6
+UPI/IRCTC/Google Pay,Travel,11
+NEFT/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+NEFT/Myntra/PhonePe,Shopping,10
+UPI/Flipkart/Google Pay,Shopping,10
+UPI/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/IOCL/Paytm,Fuel,3
+UPI/BPCL/Paytm,Fuel,3
+ATM/Zomato/PhonePe,Food Delivery,2
+IMPS/DMart/Paytm,Groceries,4
+IMPS/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Meesho/Paytm,Shopping,10
+NEFT/Redbus/Google Pay,Travel,11
+POS/Big Bazaar/Google Pay,Groceries,4
+ATM/Ajio/PhonePe,Shopping,10
+ATM/HPCL/PhonePe,Fuel,3
+AUTO-DEBIT/More Supermarket/PhonePe,Groceries,4
+AUTO-DEBIT/Faasos/Google Pay,Food Delivery,2
+POS/HPCL/PhonePe,Fuel,3
+IMPS/More Supermarket/Google Pay,Groceries,4
+UPI/Spotify/Google Pay,Entertainment,1
+ATM/Uber/PhonePe,Travel,11
+POS/House Rent/Google Pay,Rent,8
+ATM/UPI to Rahul/PhonePe,Person Transfer,7
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+ATM/1mg/Paytm,Medical,5
+ATM/Zomato/Google Pay,Food Delivery,2
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+IMPS/More Supermarket/Paytm,Groceries,4
+UPI/More Supermarket/Paytm,Groceries,4
+POS/UPI to Amit/Paytm,Person Transfer,7
+POS/Misc Payment/Google Pay,Other,6
+IMPS/IOCL/Paytm,Fuel,3
+POS/Salary from Employer/Google Pay,Salary,9
+POS/Salary from Employer/Google Pay,Salary,9
+IMPS/HPCL/PhonePe,Fuel,3
+UPI/MedPlus/Paytm,Medical,5
+NEFT/Amazon/PhonePe,Shopping,10
+IMPS/Netflix/Paytm,Entertainment,1
+NEFT/BPCL/Paytm,Fuel,3
+IMPS/Misc Payment/Google Pay,Other,6
+POS/UPI to Amit/Google Pay,Person Transfer,7
+NEFT/House Rent/Google Pay,Rent,8
+POS/Salary from Employer/Google Pay,Salary,9
+ATM/Salary from Employer/PhonePe,Salary,9
+NEFT/Myntra/PhonePe,Shopping,10
+AUTO-DEBIT/BPCL/Google Pay,Fuel,3
+IMPS/1mg/Google Pay,Medical,5
+NEFT/Netflix/Paytm,Entertainment,1
+AUTO-DEBIT/UPI to Rahul/Paytm,Person Transfer,7
+ATM/Meesho/PhonePe,Shopping,10
+NEFT/Hotstar/PhonePe,Entertainment,1
+UPI/Netmeds/Google Pay,Medical,5
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/Meesho/Paytm,Shopping,10
+AUTO-DEBIT/UPI to Rohan/PhonePe,Person Transfer,7
+ATM/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/House Rent/Paytm,Rent,8
+AUTO-DEBIT/HPCL/Paytm,Fuel,3
+AUTO-DEBIT/BPCL/PhonePe,Fuel,3
+POS/House Rent/PhonePe,Rent,8
+AUTO-DEBIT/Dominos/Paytm,Food Delivery,2
+POS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Flipkart/PhonePe,Shopping,10
+UPI/Big Bazaar/Google Pay,Groceries,4
+POS/Misc Payment/Paytm,Other,6
+ATM/Misc Payment/Google Pay,Other,6
+ATM/McDonalds/Paytm,Food Delivery,2
+NEFT/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/Spotify/PhonePe,Entertainment,1
+IMPS/UPI to Neha/Paytm,Person Transfer,7
+AUTO-DEBIT/Ajio/Google Pay,Shopping,10
+AUTO-DEBIT/Dominos/Paytm,Food Delivery,2
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+UPI/Misc Payment/Paytm,Other,6
+NEFT/Misc Payment/Google Pay,Other,6
+NEFT/Meesho/Google Pay,Shopping,10
+UPI/MedPlus/PhonePe,Medical,5
+ATM/Salary from Employer/Google Pay,Salary,9
+POS/Airtel/PhonePe,Bills & Utilities,0
+IMPS/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/Apollo Pharmacy/PhonePe,Medical,5
+NEFT/More Supermarket/Google Pay,Groceries,4
+AUTO-DEBIT/Ola/Google Pay,Travel,11
+UPI/IRCTC/Paytm,Travel,11
+ATM/BookMyShow/PhonePe,Entertainment,1
+NEFT/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+POS/BookMyShow/Paytm,Entertainment,1
+POS/IRCTC/PhonePe,Travel,11
+UPI/House Rent/PhonePe,Rent,8
+IMPS/Misc Payment/PhonePe,Other,6
+UPI/Shell/Paytm,Fuel,3
+UPI/Airtel/Google Pay,Bills & Utilities,0
+POS/Salary from Employer/PhonePe,Salary,9
+POS/Salary from Employer/PhonePe,Salary,9
+POS/KFC/PhonePe,Food Delivery,2
+NEFT/Spotify/Paytm,Entertainment,1
+ATM/Flipkart/PhonePe,Shopping,10
+UPI/Apollo Pharmacy/Paytm,Medical,5
+NEFT/Hotstar/Google Pay,Entertainment,1
+POS/Adani Electricity/Paytm,Bills & Utilities,0
+UPI/Misc Payment/PhonePe,Other,6
+NEFT/More Supermarket/PhonePe,Groceries,4
+POS/Misc Payment/Paytm,Other,6
+POS/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/UPI to Amit/PhonePe,Person Transfer,7
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+POS/Apollo Pharmacy/PhonePe,Medical,5
+IMPS/MedPlus/Google Pay,Medical,5
+NEFT/Vodafone Idea/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Jio Fiber/PhonePe,Bills & Utilities,0
+ATM/McDonalds/PhonePe,Food Delivery,2
+AUTO-DEBIT/Adani Electricity/Paytm,Bills & Utilities,0
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+POS/BookMyShow/Google Pay,Entertainment,1
+IMPS/Ola/Google Pay,Travel,11
+AUTO-DEBIT/Redbus/PhonePe,Travel,11
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+NEFT/UPI to Rahul/Paytm,Person Transfer,7
+ATM/Myntra/PhonePe,Shopping,10
+ATM/Hotstar/PhonePe,Entertainment,1
+ATM/Redbus/PhonePe,Travel,11
+POS/Ola/PhonePe,Travel,11
+NEFT/Faasos/Paytm,Food Delivery,2
+AUTO-DEBIT/Spotify/Paytm,Entertainment,1
+ATM/Hotstar/Google Pay,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+NEFT/Redbus/Paytm,Travel,11
+IMPS/Hotstar/Google Pay,Entertainment,1
+ATM/Zomato/Google Pay,Food Delivery,2
+UPI/Amazon/Google Pay,Shopping,10
+IMPS/Reliance Fresh/Google Pay,Groceries,4
+ATM/Redbus/Google Pay,Travel,11
+NEFT/Meesho/PhonePe,Shopping,10
+NEFT/Spotify/Paytm,Entertainment,1
+UPI/IOCL/Paytm,Fuel,3
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+NEFT/Big Bazaar/Google Pay,Groceries,4
+IMPS/McDonalds/PhonePe,Food Delivery,2
+POS/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Faasos/PhonePe,Food Delivery,2
+POS/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/Redbus/PhonePe,Travel,11
+IMPS/IRCTC/Paytm,Travel,11
+AUTO-DEBIT/Salary from Employer/Google Pay,Salary,9
+ATM/UPI to Rahul/Paytm,Person Transfer,7
+AUTO-DEBIT/Adani Electricity/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/1mg/Google Pay,Medical,5
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+ATM/HPCL/Google Pay,Fuel,3
+POS/UPI to Amit/Google Pay,Person Transfer,7
+AUTO-DEBIT/BPCL/PhonePe,Fuel,3
+POS/Dominos/Google Pay,Food Delivery,2
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/More Supermarket/Google Pay,Groceries,4
+IMPS/Flipkart/PhonePe,Shopping,10
+POS/House Rent/Paytm,Rent,8
+IMPS/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Apollo Pharmacy/Paytm,Medical,5
+POS/HPCL/PhonePe,Fuel,3
+UPI/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/Faasos/Google Pay,Food Delivery,2
+POS/Tata Power/PhonePe,Bills & Utilities,0
+NEFT/Tata Power/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Hotstar/PhonePe,Entertainment,1
+NEFT/Shell/PhonePe,Fuel,3
+ATM/DMart/PhonePe,Groceries,4
+IMPS/Uber/PhonePe,Travel,11
+UPI/Tata Power/PhonePe,Bills & Utilities,0
+UPI/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Swiggy/Paytm,Food Delivery,2
+ATM/UPI to Amit/Paytm,Person Transfer,7
+POS/UPI to Neha/Google Pay,Person Transfer,7
+UPI/Redbus/Paytm,Travel,11
+UPI/House Rent/Paytm,Rent,8
+IMPS/BookMyShow/Google Pay,Entertainment,1
+IMPS/IOCL/Google Pay,Fuel,3
+POS/BookMyShow/Paytm,Entertainment,1
+UPI/MedPlus/Google Pay,Medical,5
+IMPS/Salary from Employer/Google Pay,Salary,9
+ATM/Hotstar/Paytm,Entertainment,1
+POS/Salary from Employer/Google Pay,Salary,9
+ATM/Ola/Google Pay,Travel,11
+AUTO-DEBIT/DMart/PhonePe,Groceries,4
+NEFT/House Rent/PhonePe,Rent,8
+POS/Meesho/PhonePe,Shopping,10
+IMPS/BookMyShow/PhonePe,Entertainment,1
+ATM/Netmeds/PhonePe,Medical,5
+IMPS/Uber/PhonePe,Travel,11
+ATM/Netmeds/Paytm,Medical,5
+IMPS/Faasos/Google Pay,Food Delivery,2
+NEFT/Hotstar/PhonePe,Entertainment,1
+UPI/1mg/PhonePe,Medical,5
+NEFT/House Rent/Paytm,Rent,8
+POS/Faasos/Google Pay,Food Delivery,2
+AUTO-DEBIT/UPI to Neha/Paytm,Person Transfer,7
+ATM/MedPlus/Google Pay,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+UPI/Hotstar/PhonePe,Entertainment,1
+NEFT/Salary from Employer/PhonePe,Salary,9
+ATM/Uber/PhonePe,Travel,11
+NEFT/Salary from Employer/Paytm,Salary,9
+NEFT/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Meesho/PhonePe,Shopping,10
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+IMPS/Airtel/Paytm,Bills & Utilities,0
+ATM/IRCTC/Paytm,Travel,11
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Ajio/Google Pay,Shopping,10
+AUTO-DEBIT/BPCL/PhonePe,Fuel,3
+POS/Misc Payment/Google Pay,Other,6
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+UPI/Airtel/Paytm,Bills & Utilities,0
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Zomato/PhonePe,Food Delivery,2
+AUTO-DEBIT/HPCL/Paytm,Fuel,3
+UPI/Reliance Fresh/PhonePe,Groceries,4
+UPI/UPI to Priya/Google Pay,Person Transfer,7
+IMPS/Vodafone Idea/Google Pay,Bills & Utilities,0
+NEFT/Hotstar/PhonePe,Entertainment,1
+NEFT/Faasos/Google Pay,Food Delivery,2
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+ATM/Salary from Employer/Google Pay,Salary,9
+IMPS/House Rent/Paytm,Rent,8
+ATM/McDonalds/Paytm,Food Delivery,2
+NEFT/Netmeds/Paytm,Medical,5
+POS/DMart/Google Pay,Groceries,4
+IMPS/More Supermarket/Google Pay,Groceries,4
+UPI/Swiggy/Paytm,Food Delivery,2
+AUTO-DEBIT/McDonalds/Google Pay,Food Delivery,2
+AUTO-DEBIT/UPI to Neha/Google Pay,Person Transfer,7
+UPI/Shell/Paytm,Fuel,3
+ATM/IRCTC/Google Pay,Travel,11
+NEFT/Uber/PhonePe,Travel,11
+NEFT/Ajio/PhonePe,Shopping,10
+POS/IRCTC/PhonePe,Travel,11
+UPI/Misc Payment/Paytm,Other,6
+ATM/IRCTC/PhonePe,Travel,11
+NEFT/UPI to Amit/Google Pay,Person Transfer,7
+UPI/UPI to Neha/Google Pay,Person Transfer,7
+UPI/BookMyShow/Google Pay,Entertainment,1
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+IMPS/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/UPI to Rohan/PhonePe,Person Transfer,7
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+IMPS/Salary from Employer/Google Pay,Salary,9
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+NEFT/IRCTC/Paytm,Travel,11
+NEFT/Uber/Paytm,Travel,11
+UPI/Spotify/PhonePe,Entertainment,1
+UPI/UPI to Neha/Google Pay,Person Transfer,7
+POS/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/Tata Power/Paytm,Bills & Utilities,0
+UPI/Salary from Employer/Google Pay,Salary,9
+ATM/Faasos/PhonePe,Food Delivery,2
+NEFT/Spotify/Google Pay,Entertainment,1
+AUTO-DEBIT/UPI to Neha/Google Pay,Person Transfer,7
+UPI/House Rent/PhonePe,Rent,8
+NEFT/Myntra/Google Pay,Shopping,10
+ATM/UPI to Priya/PhonePe,Person Transfer,7
+IMPS/More Supermarket/PhonePe,Groceries,4
+ATM/IRCTC/Paytm,Travel,11
+ATM/Salary from Employer/PhonePe,Salary,9
+IMPS/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+ATM/Zomato/PhonePe,Food Delivery,2
+UPI/DMart/Google Pay,Groceries,4
+AUTO-DEBIT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Adani Electricity/PhonePe,Bills & Utilities,0
+ATM/Ajio/Google Pay,Shopping,10
+NEFT/Apollo Pharmacy/PhonePe,Medical,5
+IMPS/Salary from Employer/Google Pay,Salary,9
+UPI/UPI to Neha/PhonePe,Person Transfer,7
+UPI/Salary from Employer/Google Pay,Salary,9
+IMPS/Misc Payment/Paytm,Other,6
+NEFT/HPCL/Paytm,Fuel,3
+ATM/Salary from Employer/PhonePe,Salary,9
+ATM/Ajio/Paytm,Shopping,10
+ATM/House Rent/Google Pay,Rent,8
+IMPS/Faasos/PhonePe,Food Delivery,2
+AUTO-DEBIT/BookMyShow/Google Pay,Entertainment,1
+AUTO-DEBIT/Vodafone Idea/Google Pay,Bills & Utilities,0
+POS/Vodafone Idea/PhonePe,Bills & Utilities,0
+IMPS/Ola/PhonePe,Travel,11
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/Misc Payment/Google Pay,Other,6
+ATM/House Rent/Paytm,Rent,8
+ATM/Big Bazaar/Paytm,Groceries,4
+NEFT/Amazon/PhonePe,Shopping,10
+POS/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/Misc Payment/PhonePe,Other,6
+IMPS/Netmeds/Google Pay,Medical,5
+POS/Dominos/Google Pay,Food Delivery,2
+POS/Tata Power/Google Pay,Bills & Utilities,0
+ATM/Misc Payment/PhonePe,Other,6
+NEFT/HPCL/Google Pay,Fuel,3
+AUTO-DEBIT/Big Bazaar/PhonePe,Groceries,4
+IMPS/Salary from Employer/Paytm,Salary,9
+UPI/Big Bazaar/Google Pay,Groceries,4
+AUTO-DEBIT/Shell/PhonePe,Fuel,3
+POS/UPI to Neha/Google Pay,Person Transfer,7
+IMPS/IOCL/PhonePe,Fuel,3
+UPI/Shell/Paytm,Fuel,3
+AUTO-DEBIT/House Rent/PhonePe,Rent,8
+UPI/1mg/Google Pay,Medical,5
+ATM/UPI to Amit/PhonePe,Person Transfer,7
+NEFT/Netmeds/Paytm,Medical,5
+NEFT/Salary from Employer/Paytm,Salary,9
+POS/Airtel/Paytm,Bills & Utilities,0
+NEFT/UPI to Rohan/PhonePe,Person Transfer,7
+NEFT/Dominos/Paytm,Food Delivery,2
+NEFT/Faasos/PhonePe,Food Delivery,2
+AUTO-DEBIT/Netflix/Google Pay,Entertainment,1
+IMPS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Meesho/PhonePe,Shopping,10
+IMPS/More Supermarket/Paytm,Groceries,4
+POS/Tata Power/PhonePe,Bills & Utilities,0
+ATM/Salary from Employer/Paytm,Salary,9
+UPI/UPI to Rahul/PhonePe,Person Transfer,7
+IMPS/Hotstar/PhonePe,Entertainment,1
+IMPS/Salary from Employer/Paytm,Salary,9
+POS/House Rent/Paytm,Rent,8
+NEFT/BPCL/Paytm,Fuel,3
+UPI/IOCL/Google Pay,Fuel,3
+IMPS/1mg/Google Pay,Medical,5
+POS/Airtel/Paytm,Bills & Utilities,0
+POS/McDonalds/PhonePe,Food Delivery,2
+ATM/Meesho/PhonePe,Shopping,10
+ATM/Salary from Employer/Google Pay,Salary,9
+POS/MedPlus/Paytm,Medical,5
+ATM/Ajio/Google Pay,Shopping,10
+AUTO-DEBIT/Dominos/Google Pay,Food Delivery,2
+POS/HPCL/Paytm,Fuel,3
+UPI/Ajio/Google Pay,Shopping,10
+POS/More Supermarket/Paytm,Groceries,4
+UPI/Spotify/PhonePe,Entertainment,1
+UPI/House Rent/PhonePe,Rent,8
+NEFT/Hotstar/Paytm,Entertainment,1
+AUTO-DEBIT/Big Bazaar/Google Pay,Groceries,4
+NEFT/Redbus/Paytm,Travel,11
+NEFT/MedPlus/PhonePe,Medical,5
+POS/Faasos/Paytm,Food Delivery,2
+IMPS/Tata Power/Paytm,Bills & Utilities,0
+NEFT/Tata Power/PhonePe,Bills & Utilities,0
+POS/Spotify/Paytm,Entertainment,1
+IMPS/Swiggy/PhonePe,Food Delivery,2
+UPI/Tata Power/Paytm,Bills & Utilities,0
+UPI/Dominos/Paytm,Food Delivery,2
+ATM/Jio Fiber/Paytm,Bills & Utilities,0
+IMPS/Misc Payment/Google Pay,Other,6
+NEFT/Redbus/PhonePe,Travel,11
+UPI/IOCL/PhonePe,Fuel,3
+IMPS/Flipkart/Google Pay,Shopping,10
+ATM/Salary from Employer/Paytm,Salary,9
+NEFT/Big Bazaar/Paytm,Groceries,4
+UPI/Spotify/PhonePe,Entertainment,1
+UPI/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/HPCL/PhonePe,Fuel,3
+ATM/BookMyShow/PhonePe,Entertainment,1
+POS/House Rent/PhonePe,Rent,8
+NEFT/More Supermarket/PhonePe,Groceries,4
+POS/IRCTC/PhonePe,Travel,11
+POS/More Supermarket/Google Pay,Groceries,4
+IMPS/UPI to Rahul/PhonePe,Person Transfer,7
+UPI/BPCL/Paytm,Fuel,3
+POS/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/MedPlus/Paytm,Medical,5
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+IMPS/BPCL/PhonePe,Fuel,3
+IMPS/Jio Fiber/Google Pay,Bills & Utilities,0
+UPI/BPCL/Google Pay,Fuel,3
+NEFT/UPI to Rohan/Google Pay,Person Transfer,7
+NEFT/Salary from Employer/Paytm,Salary,9
+NEFT/Apollo Pharmacy/Google Pay,Medical,5
+ATM/House Rent/Google Pay,Rent,8
+IMPS/Misc Payment/Google Pay,Other,6
+POS/DMart/PhonePe,Groceries,4
+ATM/UPI to Amit/Paytm,Person Transfer,7
+POS/Reliance Fresh/Paytm,Groceries,4
+POS/1mg/Paytm,Medical,5
+NEFT/Zomato/PhonePe,Food Delivery,2
+NEFT/Netflix/PhonePe,Entertainment,1
+ATM/Salary from Employer/Google Pay,Salary,9
+IMPS/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+ATM/Meesho/Google Pay,Shopping,10
+NEFT/BookMyShow/Paytm,Entertainment,1
+IMPS/Salary from Employer/Paytm,Salary,9
+POS/Netflix/PhonePe,Entertainment,1
+IMPS/Flipkart/Paytm,Shopping,10
+AUTO-DEBIT/Uber/Google Pay,Travel,11
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+IMPS/Salary from Employer/Google Pay,Salary,9
+UPI/Ola/Paytm,Travel,11
+UPI/Misc Payment/Google Pay,Other,6
+ATM/Shell/Paytm,Fuel,3
+AUTO-DEBIT/Ola/PhonePe,Travel,11
+AUTO-DEBIT/HPCL/Google Pay,Fuel,3
+NEFT/HPCL/PhonePe,Fuel,3
+POS/Misc Payment/Google Pay,Other,6
+UPI/Spotify/Paytm,Entertainment,1
+ATM/Myntra/Google Pay,Shopping,10
+NEFT/UPI to Rahul/Google Pay,Person Transfer,7
+POS/Misc Payment/PhonePe,Other,6
+AUTO-DEBIT/Salary from Employer/PhonePe,Salary,9
+NEFT/Swiggy/Paytm,Food Delivery,2
+ATM/Airtel/Google Pay,Bills & Utilities,0
+NEFT/Salary from Employer/PhonePe,Salary,9
+NEFT/Vodafone Idea/PhonePe,Bills & Utilities,0
+ATM/Myntra/Google Pay,Shopping,10
+NEFT/Myntra/Paytm,Shopping,10
+IMPS/UPI to Rohan/Paytm,Person Transfer,7
+ATM/1mg/Google Pay,Medical,5
+UPI/IOCL/Google Pay,Fuel,3
+UPI/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/KFC/PhonePe,Food Delivery,2
+NEFT/McDonalds/Google Pay,Food Delivery,2
+AUTO-DEBIT/Ajio/PhonePe,Shopping,10
+AUTO-DEBIT/DMart/Google Pay,Groceries,4
+ATM/Uber/PhonePe,Travel,11
+IMPS/Misc Payment/Google Pay,Other,6
+POS/House Rent/Paytm,Rent,8
+NEFT/Shell/PhonePe,Fuel,3
+IMPS/MedPlus/PhonePe,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+ATM/Misc Payment/Google Pay,Other,6
+IMPS/Myntra/Paytm,Shopping,10
+NEFT/UPI to Amit/Paytm,Person Transfer,7
+IMPS/Misc Payment/PhonePe,Other,6
+UPI/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/BPCL/Paytm,Fuel,3
+NEFT/Misc Payment/Google Pay,Other,6
+ATM/Jio Fiber/Google Pay,Bills & Utilities,0
+AUTO-DEBIT/McDonalds/Paytm,Food Delivery,2
+AUTO-DEBIT/Netmeds/Google Pay,Medical,5
+AUTO-DEBIT/UPI to Neha/Google Pay,Person Transfer,7
+UPI/MedPlus/Paytm,Medical,5
+POS/IOCL/PhonePe,Fuel,3
+NEFT/Amazon/Google Pay,Shopping,10
+NEFT/1mg/PhonePe,Medical,5
+ATM/Dominos/PhonePe,Food Delivery,2
+ATM/Misc Payment/Paytm,Other,6
+NEFT/Uber/Paytm,Travel,11
+AUTO-DEBIT/BookMyShow/Google Pay,Entertainment,1
+ATM/UPI to Priya/Paytm,Person Transfer,7
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/UPI to Amit/Google Pay,Person Transfer,7
+UPI/IRCTC/Paytm,Travel,11
+POS/House Rent/PhonePe,Rent,8
+POS/Zomato/Google Pay,Food Delivery,2
+NEFT/Swiggy/PhonePe,Food Delivery,2
+UPI/More Supermarket/Paytm,Groceries,4
+ATM/Ajio/Google Pay,Shopping,10
+POS/HPCL/PhonePe,Fuel,3
+POS/UPI to Priya/Google Pay,Person Transfer,7
+NEFT/More Supermarket/Paytm,Groceries,4
+UPI/Salary from Employer/Paytm,Salary,9
+ATM/IOCL/Paytm,Fuel,3
+NEFT/Salary from Employer/Google Pay,Salary,9
+POS/Big Bazaar/PhonePe,Groceries,4
+NEFT/House Rent/Paytm,Rent,8
+IMPS/House Rent/Google Pay,Rent,8
+NEFT/1mg/Paytm,Medical,5
+ATM/Salary from Employer/Google Pay,Salary,9
+AUTO-DEBIT/UPI to Neha/Google Pay,Person Transfer,7
+AUTO-DEBIT/Ajio/Paytm,Shopping,10
+NEFT/Netmeds/Paytm,Medical,5
+ATM/Misc Payment/Google Pay,Other,6
+POS/BookMyShow/PhonePe,Entertainment,1
+UPI/Apollo Pharmacy/PhonePe,Medical,5
+UPI/UPI to Rohan/Google Pay,Person Transfer,7
+ATM/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/UPI to Amit/PhonePe,Person Transfer,7
+UPI/Myntra/Google Pay,Shopping,10
+POS/Netmeds/Paytm,Medical,5
+AUTO-DEBIT/Salary from Employer/Paytm,Salary,9
+IMPS/Ola/PhonePe,Travel,11
+POS/Faasos/Google Pay,Food Delivery,2
+IMPS/MedPlus/Google Pay,Medical,5
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+UPI/Misc Payment/Paytm,Other,6
+ATM/Tata Power/PhonePe,Bills & Utilities,0
+IMPS/Reliance Fresh/Paytm,Groceries,4
+NEFT/Misc Payment/Paytm,Other,6
+AUTO-DEBIT/Jio Fiber/Google Pay,Bills & Utilities,0
+UPI/Salary from Employer/PhonePe,Salary,9
+POS/Airtel/Google Pay,Bills & Utilities,0
+UPI/House Rent/Paytm,Rent,8
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/Netmeds/Paytm,Medical,5
+POS/DMart/PhonePe,Groceries,4
+POS/Dominos/Google Pay,Food Delivery,2
+POS/Redbus/Google Pay,Travel,11
+NEFT/Airtel/Paytm,Bills & Utilities,0
+ATM/Swiggy/Paytm,Food Delivery,2
+IMPS/Ajio/PhonePe,Shopping,10
+UPI/Swiggy/Google Pay,Food Delivery,2
+IMPS/Salary from Employer/Google Pay,Salary,9
+NEFT/Redbus/Paytm,Travel,11
+POS/Ola/Google Pay,Travel,11
+UPI/Reliance Fresh/Google Pay,Groceries,4
+POS/UPI to Priya/Paytm,Person Transfer,7
+UPI/Shell/PhonePe,Fuel,3
+NEFT/Faasos/PhonePe,Food Delivery,2
+POS/Big Bazaar/Paytm,Groceries,4
+UPI/Misc Payment/PhonePe,Other,6
+IMPS/Misc Payment/Google Pay,Other,6
+ATM/UPI to Rohan/Paytm,Person Transfer,7
+NEFT/BPCL/PhonePe,Fuel,3
+ATM/Netmeds/Google Pay,Medical,5
+ATM/UPI to Rahul/Google Pay,Person Transfer,7
+ATM/House Rent/PhonePe,Rent,8
+IMPS/Netflix/PhonePe,Entertainment,1
+POS/Spotify/Paytm,Entertainment,1
+IMPS/Vodafone Idea/Paytm,Bills & Utilities,0
+ATM/Swiggy/PhonePe,Food Delivery,2
+AUTO-DEBIT/House Rent/Google Pay,Rent,8
+NEFT/Flipkart/Google Pay,Shopping,10
+ATM/Salary from Employer/Paytm,Salary,9
+AUTO-DEBIT/Myntra/Paytm,Shopping,10
+POS/Apollo Pharmacy/Google Pay,Medical,5
+AUTO-DEBIT/Hotstar/Paytm,Entertainment,1
+POS/IOCL/PhonePe,Fuel,3
+NEFT/Shell/Paytm,Fuel,3
+UPI/Myntra/PhonePe,Shopping,10
+UPI/Dominos/Google Pay,Food Delivery,2
+POS/Misc Payment/PhonePe,Other,6
+UPI/Spotify/Paytm,Entertainment,1
+ATM/House Rent/Paytm,Rent,8
+AUTO-DEBIT/Misc Payment/Google Pay,Other,6
+NEFT/Jio Fiber/Paytm,Bills & Utilities,0
+ATM/House Rent/Paytm,Rent,8
+IMPS/BPCL/PhonePe,Fuel,3
+POS/House Rent/Google Pay,Rent,8
+AUTO-DEBIT/IOCL/Paytm,Fuel,3
+ATM/Flipkart/Google Pay,Shopping,10
+IMPS/Salary from Employer/PhonePe,Salary,9
+POS/Misc Payment/Google Pay,Other,6
+POS/Swiggy/Paytm,Food Delivery,2
+NEFT/Netmeds/Paytm,Medical,5
+NEFT/Shell/Paytm,Fuel,3
+IMPS/Big Bazaar/Paytm,Groceries,4
+ATM/Misc Payment/Paytm,Other,6
+IMPS/Uber/Google Pay,Travel,11
+NEFT/Flipkart/Paytm,Shopping,10
+POS/Salary from Employer/PhonePe,Salary,9
+IMPS/KFC/Paytm,Food Delivery,2
+ATM/Spotify/Paytm,Entertainment,1
+UPI/HPCL/Google Pay,Fuel,3
+IMPS/Big Bazaar/Paytm,Groceries,4
+NEFT/Ola/Google Pay,Travel,11
+IMPS/Zomato/PhonePe,Food Delivery,2
+ATM/Misc Payment/Paytm,Other,6
+UPI/Misc Payment/Google Pay,Other,6
+POS/Myntra/Paytm,Shopping,10
+POS/House Rent/PhonePe,Rent,8
+NEFT/UPI to Amit/PhonePe,Person Transfer,7
+AUTO-DEBIT/More Supermarket/Google Pay,Groceries,4
+ATM/Swiggy/Paytm,Food Delivery,2
+NEFT/IOCL/Paytm,Fuel,3
+ATM/Airtel/Paytm,Bills & Utilities,0
+NEFT/Ola/Paytm,Travel,11
+AUTO-DEBIT/Misc Payment/PhonePe,Other,6
+POS/Ajio/Paytm,Shopping,10
+ATM/Netflix/Paytm,Entertainment,1
+UPI/Vodafone Idea/Paytm,Bills & Utilities,0
+POS/Misc Payment/PhonePe,Other,6

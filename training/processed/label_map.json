@@ -1,0 +1,30 @@
+{
+  "label2id": {
+    "Bills & Utilities": 0,
+    "Entertainment": 1,
+    "Food Delivery": 2,
+    "Fuel": 3,
+    "Groceries": 4,
+    "Medical": 5,
+    "Other": 6,
+    "Person Transfer": 7,
+    "Rent": 8,
+    "Salary": 9,
+    "Shopping": 10,
+    "Travel": 11
+  },
+  "id2label": {
+    "0": "Bills & Utilities",
+    "1": "Entertainment",
+    "2": "Food Delivery",
+    "3": "Fuel",
+    "4": "Groceries",
+    "5": "Medical",
+    "6": "Other",
+    "7": "Person Transfer",
+    "8": "Rent",
+    "9": "Salary",
+    "10": "Shopping",
+    "11": "Travel"
+  }
+}

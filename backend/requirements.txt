@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+transformers
+torch
+pandas
+numpy
+pdfplumber
+python-dotenv
+scikit-learn
+joblib
+aiofiles
+PyPDF2
+accelerate
+datasets

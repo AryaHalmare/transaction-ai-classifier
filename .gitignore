@@ -1,0 +1,26 @@
+# Python
+backend/models/
+training/data/
+
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Env files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
